@@ -57,4 +57,4 @@ Outside Nocturnus, few people have heard of the other moons, and fewer still hav
 >
 > **Tithe** · Grey Tithe
 
-Ibadi serves as the primary gateway between the Iron Marches and the wider Bastion civilization.
+Ibadi serves as the primary gateway between the Iron Marches and the wider Bastion civilization. c
