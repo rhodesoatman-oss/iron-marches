@@ -2,7 +2,7 @@
 
 - **Churches and belief** · [[Technochurch *]], [[Church of Flesh *]], [[Church of the Machine God *]], [[Prime Directive *]], [[Thirteen Pillars]], [[Black Books]]
 - **Rule and service** · [[The Tribunal|Tribunal]], [[Tithe *]], [[Black Ships]], [[Sanguine Legions *]]
-- **Money, speech, and time** · [[Currency & Chits *]], [[Languages *]], [[Time & Calendar]]
+- **Money, speech, and time** · [[Currency & Chits *]], [[Languages *]], [[Time & The Hivian Calendar]]
 
 ##### -- The Tribunal and the Czars --
 
