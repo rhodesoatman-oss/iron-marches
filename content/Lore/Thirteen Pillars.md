@@ -1,3 +1,28 @@
+```text
+┌──────────────────────────────────────────────────────────────────┐
+│ << BASTION CENTRAL ARCHIVE >>                                    │
+│ { ARCHIVAL ACCESS TERMINAL }                                     │
+└──────────────────────────────────────────────────────────────────┘
+
+> ESTABLISHING SECURE LINK...
+> MOUNTING COLD STORAGE...
+> VERIFYING RECORD HASH...
+> LOADING REFERENCE ARTICLE...
+>
+> [████████████████████████████████████████████] 100%
+>
+> ARCHIVE MOUNTED.
+
+{FILE ID}.............. BX-REL-XXX
+{SUBJECT}.............. The Thirteen Pillars
+{DOCUMENT TYPE}........ General Reference
+{CLASSIFICATION}....... Civil Reference
+{SECURITY LEVEL}....... Public
+{AUTHORING OFFICE}..... Office of Ecclesiastical Records
+{RECORD STATUS}........ { VERIFIED }
+
+```
+
 1. Life is the Prime Directive.
 2. The Flesh is Sentient. Sentience is communion with Life.
 3. Motion must be directed. Motion is Sentience awakened by the spark of Comprehension.

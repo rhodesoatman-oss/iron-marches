@@ -1,3 +1,34 @@
+```text
+┌──────────────────────────────────────────────────────────────────┐
+│ << BASTION CENTRAL ARCHIVE >>                                    │
+│ { ARCHIVAL ACCESS TERMINAL }                                     │
+└──────────────────────────────────────────────────────────────────┘
+
+> ESTABLISHING SECURE LINK...
+> MOUNTING COLD STORAGE...
+> VERIFYING RECORD HASH...
+> LOADING REFERENCE ARTICLE...
+>
+> [████████████████████████████████████████████] 100%
+>
+> ARCHIVE MOUNTED.
+
+{FILE ID}.............. BX-CIV-XXX
+{SUBJECT}.............. Bastion
+{DOCUMENT TYPE}........ General Reference
+{CLASSIFICATION}....... Civil Reference
+{SECURITY LEVEL}....... Public
+{REVISION}............. ___
+{AUTHORING OFFICE}..... Office of Civil Records
+{PRIMARY COMPILER}..... ______________________________
+{DATE COMPILED}........ ______________________________
+{LAST REVISION}........ ______________________________
+{LAST ACCESSED}........ XXXXXXXXXXX
+{RECORD STATUS}........ { VERIFIED }
+{CHECKSUM}............. <0xXXXXXXXXXXXXXXXXXXXX>
+
+```
+
 **Bastion** began with the union of [[4. IRON MARCHES CODEX/Half Cooked/AI slop/HIVE *|HIVE]] and [[Choleria *]]. It now encompasses more than two hundred inhabited planets, though it is still known as the *Hundred Worlds of Bastion*. It claims the duty of preserving humanity and its works throughout the void.
 
 - **Churches and belief** · [[Technochurch *]], [[Church of Flesh *]], [[Church of the Machine God *]], [[Prime Directive *]], [[Thirteen Pillars]], [[Black Books]]

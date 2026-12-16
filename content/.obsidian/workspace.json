@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore/Bastion.md",
+                "file": "Lore/Black Books.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bastion"
+              "title": "Black Books"
             }
           }
         ],
@@ -233,11 +233,11 @@
   },
   "active": "576a1c4f8fba48ac",
   "lastOpenFiles": [
-    "Lore/Time & The Hivian Calendar.md",
     "Lore/Thirteen Pillars.md",
+    "Lore/Iron Marches.md",
+    "Lore/Time & The Hivian Calendar.md",
     "Lore/Black Books.md",
     "Lore/Bastion.md",
-    "Lore/Iron Marches.md",
     "index.md",
     "02. Warband.md",
     "Basic Shop.md",

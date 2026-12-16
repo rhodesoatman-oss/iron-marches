@@ -1,3 +1,34 @@
+```text
+┌──────────────────────────────────────────────────────────────────┐
+│ << BASTION CENTRAL ARCHIVE >>                                    │
+│ { ARCHIVAL ACCESS TERMINAL }                                     │
+└──────────────────────────────────────────────────────────────────┘
+
+> ESTABLISHING SECURE LINK...
+> MOUNTING COLD STORAGE...
+> VERIFYING RECORD HASH...
+> LOADING REFERENCE ARTICLE...
+>
+> [████████████████████████████████████████████] 100%
+>
+> ARCHIVE MOUNTED.
+
+{FILE ID}.............. BX-IM-XXX
+{SUBJECT}.............. The Iron Marches
+{DOCUMENT TYPE}........ General Reference
+{CLASSIFICATION}....... Civil Reference
+{SECURITY LEVEL}....... Public
+{REVISION}............. ___
+{AUTHORING OFFICE}..... Office of Frontier Studies
+{PRIMARY COMPILER}..... ______________________________
+{DATE COMPILED}........ ______________________________
+{LAST REVISION}........ ______________________________
+{LAST ACCESSED}........ XXXXXXXXXXX
+{RECORD STATUS}........ { VERIFIED }
+{CHECKSUM}............. <0xXXXXXXXXXXXXXXXXXXXX>
+
+```
+
 The **Iron Marches** lie at the outer edge of [[Bastion]]’s [[nocturnus sector *|Nocturnus Sector]], where thirteen inhabited moons orbit the gas giant Xana. One of the more isolated systems in Bastion, each moon here has a unique culture molded to create something for Bastion, but for what has been lost to time. Most cultures in the Marches are and were created to be low-tech, with little Bastion technology in everyday use, but each moon is different.
 
 
