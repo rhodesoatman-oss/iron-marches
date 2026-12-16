@@ -1,0 +1,21 @@
+**Bastion** began with the union of [[4. IRON MARCHES CODEX/Half Cooked/AI slop/HIVE *|HIVE]] and [[Choleria *]]. It now encompasses more than two hundred inhabited planets, though it is still known as the *Hundred Worlds of Bastion*. It claims the duty of preserving humanity and its works throughout the void.
+
+- **Churches and belief** · [[Technochurch *]], [[Church of Flesh *]], [[Church of the Machine God *]], [[Prime Directive *]], [[Thirteen Pillars]], [[Black Books]]
+- **Rule and service** · [[The Tribunal|Tribunal]], [[Tithe *]], [[Black Ships]], [[Sanguine Legions *]]
+- **Money, speech, and time** · [[Currency & Chits *]], [[Languages *]], [[Time & Calendar]]
+
+##### -- The Tribunal and the Czars --
+
+The [[The Tribunal|Tribunal]] sits in the Gunsteel Palace on HIVE, the capital of Bastion. Its twelve seats are held by heads of great orders and societies and by prominent members of the High Synod. Some seats have belonged to the same offices for millennia. The twin popes have always held two. Other seats change hands often, and there is plenty of political backstabbing over who gets to sit in them.
+
+The worlds, however, are run by individual Czars appointed by their local Synods.
+
+A Czar can govern their fief by any laws of their own making, so long as they keep order and deliver the [[Tithe *]]. More often than not, a Czar rules as a tyrant. The sector’s Governor Emeritus holds them to their duties to Bastion, and the Inquisition keeps a harsh eye on their rule.
+
+##### -- Eternal Purpose --
+
+Bastion grew along the routes laid by its Voidbreakers. This still is what connects Bastion and allows its existence, and without them, Bastion could not exist. 
+
+Bastion still sends ships in search of human worlds clustered in sectors. An expedition can arrive after centuries and find people who know the First Pillar from [[Black Books]] of their own. *Life is the [[Prime Directive *]].* Bastion takes this to mean that the future of humanity is THEIR common undertaking. 
+
+Without technology and faith, the people and spirit of the hundred worlds would be lost, as well - or at least that is the message of this immense ship that humanity sails on. The institutions and actions of Bastion, however cruel or unjustified, are said to be justified by there being no other way forward. This is the Bastion of humanity.
