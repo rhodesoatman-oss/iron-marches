@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore/Habitations/Duvall.md",
+                "file": "Lore/Habitations/Ibadi.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Duvall"
+              "title": "Ibadi"
             }
           }
         ],
@@ -246,8 +246,9 @@
       "obsidian-local-images-plus:Local Images Plus  0.20.6\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "b384086823e34334",
+  "active": "45ff391bb03a8bab",
   "lastOpenFiles": [
+    "Lore/Habitations/Duvall.md",
     "z_assets/duvall orbital.jpg",
     "z_assets/duvall surface.jpg",
     "Lore/Habitations/Ibadi.md",
@@ -269,7 +270,6 @@
     "Lore/Habitations/Blackwater.md",
     "Lore/Habitations/Tetehuekan.md",
     "Lore/Habitations/Tsagualsa.md",
-    "Lore/Habitations/Duvall.md",
     "Lore/Habitations",
     "Lore/Ibadi.md",
     "z_assets/ibadi surface.jpg",

@@ -62,7 +62,10 @@ A few times a year the Mother Rain floods the canyons and fills the aquifers ben
 
 Ibadians take great pride in their own technology and understanding of the world, and not religious superstitions. Much of their machinery predates reintegration, and the moon has become the Marches' foremost center for ship repair, salvage and engineering. The [[Church of the Machine God]], usually the undisputed experts on ALL technology, is respected as an institution, but not as integrated as one would expect on such a salvage-based world. Ibadians are practical, not dogmatic. One can find vigorous debates over the [[Prime Directive]] in the same smoky lounges where workers gamble away their chits, not amongst hallowed religious halls.
 
-_"Ask three Ibadians and you'll get four blueprints."_ – A common saying on Ibadi
+_"_Come, Mother of the thirsty stone,_  
+_Come down the red steps of Ibadi._  
+_Even the dead roots beneath our houses_  
+_Have kept a place for you._"_ – poem 
 
 ![[ibadi caverns.jpg|292x412]]
 
