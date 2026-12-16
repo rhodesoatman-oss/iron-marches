@@ -5,6 +5,7 @@ title: Iron Marches
 ## Setting Wiki
 - [[Lore/Bastion|Bastion]]
 - [[Lore/Iron Marches|Iron Marches]]
+- [[Lore/Iron Marches#Habitations|Moons & Habitations]]
 ## Wargame
 - [[01. Battle Rules|Battle Rules]]
 - [[02. Warband|Warbands & Patrons]]

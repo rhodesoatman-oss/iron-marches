@@ -31,6 +31,10 @@
 
 The **Iron Marches** lie at the outer edge of [[Bastion]]’s [[nocturnus sector *|Nocturnus Sector]], where thirteen inhabited moons orbit the gas giant Xana. One of the more isolated systems in Bastion, each moon here has a unique culture molded to create something for Bastion, but for what has been lost to time. Most cultures in the Marches are and were created to be low-tech, with little Bastion technology in everyday use, but each moon is different.
 
+### Habitations
+
+- **The thirteen moons of Xana** · [[Lore/Habitations/Ibadi|Ibadi]], [[Lore/Habitations/Maada|Maada]], [[Lore/Habitations/Duvall|Duvall]], [[Lore/Habitations/Tsagualsa|Tsagualsa]], [[Lore/Habitations/Tetehuekan|Tetehuekan]], [[Lore/Habitations/Blackwater|Blackwater]], [[Lore/Habitations/Ursh|Ursh]], [[Lore/Habitations/Trebizond|Trebizond]], [[Lore/Habitations/Konstantin|Konstantin]], [[Lore/Habitations/Zageshe|Zageshe]], [[Lore/Habitations/Wyldwood|Wyldwood]], [[Lore/Habitations/Brimstone|Brimstone]], [[Lore/Habitations/Antioch|Antioch]]
+- **Other habitations** · [[Lore/Habitations/Phall|Phall]], [[Lore/Habitations/Gheistos|Gheistos]], [[Lore/Habitations/Sarsota|Sarsota]]
 
 ##### -- The Templar fiefs --
 
@@ -40,21 +44,4 @@ The settlements of the Marches outlasted the Templars and their iron fortress, w
 
 Now, many of these moons are kept at their low cultural technological level to keep the societies upon them making these useful laborers, slaves, and soldiers to ship to disparate, far flung worlds that want for them. The tithe-ships of Bastion leave the moons of the Marches packed with more slaves and flesh than resources. 
 
-Outside Nocturnus, few people have heard of the other moons, and fewer still have ever seen Xana.
-
-> [!moon] Ibadi
-> ![[Watercolor concept art of Hayao Miyazaki’s NAUSICAÄ OF THE VALLEY OF T.jpg]]
->
-> **Orbital position** · Inner Ring
->
-> **Climate** · Torrid
->
-> **Population** · 49,500,000
->
-> **Technology** · Late Industrial
->
-> **Czar** · Mezzit Atah III
->
-> **Tithe** · Grey Tithe
-
-Ibadi serves as the primary gateway between the Iron Marches and the wider Bastion civilization. ccc
+Outside the Nocturnus sector (and really only its outer worlds), few have heard of the isolated moons, and fewer still have made a trip past old Xana to go to them. Simply isn't a reason for an outsider to go there, unless they're hiding from Bastion itself...
