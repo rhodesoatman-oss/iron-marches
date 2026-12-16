@@ -4,7 +4,7 @@ title: Iron Marches
 
 ## Setting Wiki
 - [[Lore/Bastion|Bastion]]
-
+## Wargame
 - [[01. Battle Rules|Battle Rules]]
 - [[02. Warband|Warbands & Patrons]]
 - [[03. Scenarios|Scenarios]]
