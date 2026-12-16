@@ -31,8 +31,8 @@
 
 **Bastion** began with the union of [[4. IRON MARCHES CODEX/Half Cooked/AI slop/HIVE *|HIVE]] and [[Choleria *]]. It now encompasses more than two hundred inhabited planets, though it is still known as the *Hundred Worlds of Bastion*. It claims the duty of preserving humanity and its works throughout the void.
 
-- **Churches and belief** · [[Technochurch *]], [[Church of Flesh *]], [[Church of the Machine God *]], [[Prime Directive *]], [[Thirteen Pillars]], [[Black Books]]
-- **Rule and service** · [[The Tribunal|Tribunal]], [[Tithe *]], [[Black Ships]], [[Sanguine Legions *]]
+- **Notes on Bastion & its basic institutions** · [[Technochurch *]], [[Church of Flesh *]], [[Church of the Machine God *]], [[Prime Directive *]], [[Thirteen Pillars]], [[Black Books]]
+- **Rule and service** · [[Tithe *]], [[Black Ships]], [[Sanguine Legions *]]
 - **Money, speech, and time** · [[Currency & Chits *]], [[Languages *]], [[Time & The Hivian Calendar]]
 
 ##### -- The Tribunal and the Czars --
@@ -47,6 +47,6 @@ A Czar can govern their fief by any laws of their own making, so long as they ke
 
 Bastion grew along the routes laid by its Voidbreakers. This still is what connects Bastion and allows its existence, and without them, Bastion could not exist. 
 
-Bastion still sends ships in search of human worlds clustered in sectors. An expedition can arrive after centuries and find people who know the First Pillar from [[Black Books]] of their own. *Life is the [[Prime Directive *]].* Bastion takes this to mean that the future of humanity is THEIR common undertaking. 
+Bastion still sends ships in search of human worlds clustered in sectors. An expedition can arrive after centuries and find people who know the First of the [Thirteen Pillars] from [[Black Books]] of their own. *Life is the [[Prime Directive]].* Bastion takes this to mean that the future of humanity is THEIR common undertaking. 
 
 Without technology and faith, the people and spirit of the hundred worlds would be lost, as well - or at least that is the message of this immense ship that humanity sails on. The institutions and actions of Bastion, however cruel or unjustified, are said to be justified by there being no other way forward. This is the Bastion of humanity.

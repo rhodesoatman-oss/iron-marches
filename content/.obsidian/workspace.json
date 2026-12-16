@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore/Black Books.md",
+                "file": "Lore/Iron Marches.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Black Books"
+              "title": "Iron Marches"
             }
           }
         ],
@@ -228,16 +228,26 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-local-images-plus:Local Images Plus  0.20.6\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "576a1c4f8fba48ac",
+  "active": "b384086823e34334",
   "lastOpenFiles": [
-    "Lore/Thirteen Pillars.md",
+    "z_assets",
+    "z_assets/Watercolor concept art of Hayao Miyazaki’s NAUSICAÄ OF THE VALLEY OF T.jpg",
     "Lore/Iron Marches.md",
+    "Scenarios/Last Lift.md",
+    "Scenarios/Lucky Haul.md",
+    "Scenarios/Night Work.md",
+    "Scenarios/Precious Cargo.md",
+    "Scenarios/Seize the Domain!.md",
+    "Scenarios/Shootout.md",
+    "Lore/Prime Directive.md",
+    "Lore/Bastion.md",
     "Lore/Time & The Hivian Calendar.md",
     "Lore/Black Books.md",
-    "Lore/Bastion.md",
+    "Lore/Thirteen Pillars.md",
     "index.md",
     "02. Warband.md",
     "Basic Shop.md",

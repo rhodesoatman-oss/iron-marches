@@ -16,13 +16,13 @@ Spend an Action in base contact with a crate to pick it up. A fighter can carry 
 
 ### `// Creatures`
 
-**Move 6″ · Melee +1 · Armour 0 · Grit 6**
+**Move 8″ · Melee +1 · Armour 2 · Grit 12
 
 At the end of each Turn, each creature moves toward the nearest fighter and makes a Melee Attack if it reaches them. Roll off if fighters are tied for nearest. Either crew can attack the creatures.
 
 ### `// Collapse`
 
-After the creatures act, every model within 3″ of any battlefield edge gains 1 Exposure and goes Down. Double that distance each Turn. Each model takes the effect once per Turn.
+After the creatures act, every model within 3″ of any battlefield edge goes out of action. Double that distance each Turn. Each model takes the effect once per Turn.
 
 | Turn | Collapse |
 | --- | ---: |

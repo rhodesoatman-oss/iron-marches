@@ -42,3 +42,19 @@ Now, many of these moons are kept at their low cultural technological level to k
 
 Outside Nocturnus, few people have heard of the other moons, and fewer still have ever seen Xana.
 
+> [!moon] Ibadi
+> ![[Watercolor concept art of Hayao Miyazaki’s NAUSICAÄ OF THE VALLEY OF T.jpg]]
+>
+> **Orbital position** · Inner Ring
+>
+> **Climate** · Torrid
+>
+> **Population** · 49,500,000
+>
+> **Technology** · Late Industrial
+>
+> **Czar** · Mezzit Atah III
+>
+> **Tithe** · Grey Tithe
+
+Ibadi serves as the primary gateway between the Iron Marches and the wider Bastion civilization.
