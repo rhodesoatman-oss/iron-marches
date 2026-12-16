@@ -21,10 +21,10 @@ title: "Basic Shop"
 
 ### `// Consumables`
 
-| Item | Use | Fortune |
-| --- | --- | --- |
-| Field Dressing | Spend an Action to remove 1 Exposure from an adjacent ally. | 1 Fortune |
-| Grappling Hook | Spend an Action to climb up to 6″ without a Risky Roll. | 2 Fortune |
-| Signal Flare | At the start of Turn 2 or later, give your warband 1 Boon on Dash rolls for that Turn. | 2 Fortune |
-| Adrenaline Popper | Spend an Action to stand up an adjacent ally, or use it when a hit would put you Down to stay standing. Resolve the rest of the hit as usual. | 2 Fortune |
-| Spare Spring | When your gun jams or Breaks, spend this to keep it working. | 1 Fortune |
+| Item              | Use                                                                                                                                           | Fortune   |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
+| Field Dressing    | Spend an Action to remove 1 Exposure from an adjacent ally.                                                                                   | 1 Fortune |
+| Grappling Hook    | Spend an Action to climb up to 6″ without a Risky Roll.                                                                                       | 2 Fortune |
+| Signal Flare      | At the start of Turn 2 or later, give your warband 1 Boon on Dash rolls for that Turn.                                                        | 2 Fortune |
+| Adrenaline Popper | Spend an Action to stand up an adjacent ally, or use it when a hit would put you Down to stay standing. Resolve the rest of the hit as usual. | 1 Fortune |
+| Spare Spring      | When your gun jams or Breaks, spend this to keep it working.                                                                                  | 1 Fortune |

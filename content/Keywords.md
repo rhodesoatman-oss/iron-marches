@@ -4,7 +4,7 @@ title: "Keywords"
 
 
 
-**AMBUSH + INFILTRATOR** - Keep this fighter off the table at the start of the battle. At any point from Turn 2 onward, you may deploy them anywhere on the table. They can activate as normal at any time after they are deployed. ^ambush-infiltrator
+**INFILTRATOR AND AMBUSH (both)** - Keep this fighter off the table at the start of the battle. At any point from Turn 2 onward, you may deploy them anywhere on the table. They can activate as normal at any time after they are deployed. ^ambush-infiltrator
 
 **AMBUSH** - Keep this fighter off the table at the start of the battle. On Turn 2 or later, when you choose to activate them, place them anywhere more than 3″ from every enemy. They cannot move or take any actions this turn. On later Turns, they activate normally. ^ambush
 
