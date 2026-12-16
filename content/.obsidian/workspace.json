@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore/Iron Marches.md",
+                "file": "Lore/Habitations/Maada.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Iron Marches"
+              "title": "Maada"
             }
           }
         ],
@@ -246,8 +246,11 @@
       "obsidian-local-images-plus:Local Images Plus  0.20.6\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "45ff391bb03a8bab",
+  "active": "b384086823e34334",
   "lastOpenFiles": [
+    "z_assets/Maada Surface.png",
+    "z_assets/maada orbital.jpg",
+    "Lore/Iron Marches.md",
     "index.md",
     "Lore/Habitations/Sarsota.md",
     "Lore/Habitations/Phall.md",
@@ -272,7 +275,6 @@
     "z_assets/Watercolor concept art of Hayao Miyazaki’s NAUSICAÄ OF THE VALLEY OF T.jpg",
     "z_assets/ibadi orbital.jpg",
     "file:/Users/rhodes/Documents/Eporty eagle piccie/Culsu.jpg",
-    "Lore/Iron Marches.md",
     "Lore/Time & The Hivian Calendar.md",
     "04. Campaign.md",
     "03. Scenarios.md",
@@ -280,7 +282,6 @@
     "01. Battle Rules.md",
     "z_assets",
     "Scenarios/Last Lift.md",
-    "Scenarios/Lucky Haul.md",
     "Lore"
   ]
 }
