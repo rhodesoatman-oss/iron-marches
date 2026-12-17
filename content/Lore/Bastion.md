@@ -34,7 +34,7 @@
 - **Notes on Bastion & its basic institutions** · [[Technochurch]], [[Church of Flesh]], [[Church of the Machine God]], [[Prime Directive]], [[Thirteen Pillars]], [[Black Books]]
 - **Money, speech, and time** · [[Currency & Chits]], [[Languages]], [[Time & The Hivian Calendar]]
 
-##### -- Administration --
+##### -- Administration --s
 
 The [[The Tribunal|Tribunal]] sits in the Gunsteel Palace on HIVE, the capital of Bastion. Its twelve seats are held by heads of great orders and societies and by prominent members of the High Synod. Some seats have belonged to the same offices for millennia. The twin popes have always held two. Other seats change hands often, and there is plenty of political backstabbing over who gets to sit in them.
 
