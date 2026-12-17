@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore/Bastion.md",
+                "file": "Lore/Habitations/Tsagualsa.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bastion"
+              "title": "Tsagualsa"
             }
           }
         ],
@@ -246,10 +246,12 @@
       "obsidian-local-images-plus:Local Images Plus  0.20.6\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "45ff391bb03a8bab",
+  "active": "b384086823e34334",
   "lastOpenFiles": [
-    "Languages *.md",
+    "z_assets/Tsagualsaorbital.jpg",
+    "z_assets/Tsagualsasurface.jpg",
     "Lore/Bastion.md",
+    "Languages *.md",
     "Lore/Currency & Chits.md",
     "Lore/Technochurch.md",
     "Lore/Habitations/Maada.md",
@@ -283,7 +285,6 @@
     "file:/Users/rhodes/Documents/Eporty eagle piccie/Culsu.jpg",
     "Lore/Time & The Hivian Calendar.md",
     "04. Campaign.md",
-    "03. Scenarios.md",
     "z_assets",
     "Lore"
   ]
