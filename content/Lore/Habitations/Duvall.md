@@ -33,7 +33,7 @@ title: Duvall
 ```
 
 > [!moon] Duvall  
-> ![[Duvall Orbital.jpg]]
+> ![[duvall orbital.jpg]]
 > 
 > **Designations** · [[Production World]] (Extraction, Labor)
 > 
@@ -63,7 +63,7 @@ The Crag Kings are given to gluttony, violence and petty rivalries. Wars are wag
 
 _"'_Feed ye the rootpig, feed ye the sow, Little'un can wait fer his supper now. King comes down when the bell tolls three, An' if there be no pork, he'll eat you n' me."_ – common hogsong amongst the peasants
 
-![[Duvall Surface.jpg]]
+![[duvall surface.jpg]]
 
 Most Duvallians spend their lives mining, cultivating enormous tubers or raising hogs. They wear heavy woolen cloaks and layered linens, often bearing the colors of their Crag King. Many never leave their crag in their whole misirable lives.
 

@@ -34,7 +34,7 @@ title: Maada
 ```
 
 > [!moon] Maada  
-> ![[Maada Orbital.jpg]]
+> ![[maada orbital.jpg]]
 > 
 > **Designations** · [[Production World]] (Agriculture, Labor)
 > 
@@ -66,7 +66,12 @@ The introduction of industrial machinery has done little to change these old nom
 
 ![[Maada Surface.png|291]]
 
-_"A Maadite will feed you before asking your name."_ – A common saying in the Marches.
+"_Have you brought your bow, sister?_  
+_I have brought it!_  
+_Have you brought my death?_  
+_I have brought it!_  
+_Then shoot it far from me, sister,_  
+_For I have many rivers yet to cross!_" - a recitation of the common farewell ceremony of the missed arrow.
 
 Maadite families grow and change throughout their lives, taking in strangers, exchanging members between clans and raising children communally. Their colorful woven garments and jewelry often carry reminders of the families they have lived with and the journeys they have made. Music accompanies much of the working day, and visitors to even the smallest riverside camp can expect to be invited to eat.
 

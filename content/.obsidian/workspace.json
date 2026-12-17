@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore/Habitations/Ibadi.md",
+                "file": "Lore/Bastion.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Ibadi"
+              "title": "Bastion"
             }
           }
         ],
@@ -248,11 +248,15 @@
   },
   "active": "45ff391bb03a8bab",
   "lastOpenFiles": [
+    "Languages *.md",
+    "Lore/Bastion.md",
+    "Lore/Currency & Chits.md",
+    "Lore/Technochurch.md",
+    "Lore/Habitations/Maada.md",
+    "Lore/Habitations/Ibadi.md",
     "Lore/Habitations/Duvall.md",
     "z_assets/duvall orbital.jpg",
     "z_assets/duvall surface.jpg",
-    "Lore/Habitations/Ibadi.md",
-    "Lore/Habitations/Maada.md",
     "z_assets/Maada Surface.png",
     "z_assets/maada orbital.jpg",
     "Lore/Iron Marches.md",
@@ -280,10 +284,7 @@
     "Lore/Time & The Hivian Calendar.md",
     "04. Campaign.md",
     "03. Scenarios.md",
-    "02. Warband.md",
-    "01. Battle Rules.md",
     "z_assets",
-    "Scenarios/Last Lift.md",
     "Lore"
   ]
 }

@@ -32,16 +32,24 @@
 **Bastion** began with the union of [[4. IRON MARCHES CODEX/Half Cooked/AI slop/HIVE *|HIVE]] and [[Choleria *]]. It now encompasses more than two hundred inhabited planets, though it is still known as the *Hundred Worlds of Bastion*. It claims the duty of preserving humanity and its works throughout the void.
 
 - **Notes on Bastion & its basic institutions** · [[Technochurch *]], [[Church of Flesh *]], [[Church of the Machine God *]], [[Prime Directive *]], [[Thirteen Pillars]], [[Black Books]]
-- **Rule and service** · [[Tithe *]], [[Black Ships]], [[Sanguine Legions *]]
-- **Money, speech, and time** · [[Currency & Chits *]], [[Languages *]], [[Time & The Hivian Calendar]]
+- **Rule and service** · [[Tithe]], [[Black Crowns]], [[Sanguine Legions]]
+- **Money, speech, and time** · [[Currency & Chits]], [[Languages]], [[Time & The Hivian Calendar]]
 
-##### -- The Tribunal and the Czars --
+##### -- Administration --
 
 The [[The Tribunal|Tribunal]] sits in the Gunsteel Palace on HIVE, the capital of Bastion. Its twelve seats are held by heads of great orders and societies and by prominent members of the High Synod. Some seats have belonged to the same offices for millennia. The twin popes have always held two. Other seats change hands often, and there is plenty of political backstabbing over who gets to sit in them.
 
 The worlds, however, are run by individual Czars appointed by their local Synods.
 
 A Czar can govern their fief by any laws of their own making, so long as they keep order and deliver the [[Tithe *]]. More often than not, a Czar rules as a tyrant. The sector’s Governor Emeritus holds them to their duties to Bastion, and the Inquisition keeps a harsh eye on their rule.
+
+##### -- Defense --
+
+The Czar sees to what Bastion takes from their world. Bastion, in turn, sees to its defense. Its orbital [[Black Ships|Black Crowns]] serve as mobile fortresses and often oversee the collection of the Tithe themselves.
+
+Some worlds owe whole regiments as part of their Tithe. Those regiments serve in the Bastion Army, fighting far flung battles all around the galaxy. The Navy carries them to war and guards the routes that keep Bastion’s worlds supplied.
+
+Against the greatest threats to its worlds, Bastion can call on the [[Sanguine Legions]]. Their Angels are superhuman shock troops, the most powerful force Bastion can bring to a war. Bastion holds them up as the defenders of humanity. Every Czar knows they can be sent against a world of Bastion, too.
 
 ##### -- Eternal Purpose --
 
