@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore/Habitations/Tsagualsa.md",
+                "file": "Lore/Habitations/Blackwater.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Tsagualsa"
+              "title": "Blackwater"
             }
           }
         ],
@@ -246,26 +246,34 @@
       "obsidian-local-images-plus:Local Images Plus  0.20.6\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "b384086823e34334",
+  "active": "45ff391bb03a8bab",
   "lastOpenFiles": [
+    "Lore/Habitations/Tsagualsa.md",
+    "Lore/Habitations/Tetehuekan.md",
+    "Lore/Habitations/Maada.md",
+    "Lore/Habitations/Ibadi.md",
+    "Lore/Habitations/Gheistos.md",
+    "Lore/Habitations/Duvall.md",
+    "Lore/Habitations/Blackwater.md",
+    "z_assets/Blackwater Surface.jpg",
+    "z_assets/Blackwater Orbital.jpg",
+    "05. Battlefield Setup.md",
+    "z_assets/tetehuekan-surface.jpg",
+    "z_assets/tetehuekan-orbital.jpg",
+    "z_assets/Tetehuekan Surface.jpg",
+    "z_assets/Tetehuekan Orbital.jpg",
+    "Languages *.md",
     "z_assets/Tsagualsaorbital.jpg",
     "z_assets/Tsagualsasurface.jpg",
     "Lore/Bastion.md",
-    "Languages *.md",
     "Lore/Currency & Chits.md",
     "Lore/Technochurch.md",
-    "Lore/Habitations/Maada.md",
-    "Lore/Habitations/Ibadi.md",
-    "Lore/Habitations/Duvall.md",
     "z_assets/duvall orbital.jpg",
     "z_assets/duvall surface.jpg",
-    "z_assets/Maada Surface.png",
-    "z_assets/maada orbital.jpg",
     "Lore/Iron Marches.md",
     "index.md",
     "Lore/Habitations/Sarsota.md",
     "Lore/Habitations/Phall.md",
-    "Lore/Habitations/Gheistos.md",
     "Lore/Habitations/Antioch.md",
     "Lore/Habitations/Brimstone.md",
     "Lore/Habitations/Wyldwood.md",
@@ -273,18 +281,9 @@
     "Lore/Habitations/Konstantin.md",
     "Lore/Habitations/Trebizond.md",
     "Lore/Habitations/Ursh.md",
-    "Lore/Habitations/Blackwater.md",
-    "Lore/Habitations/Tetehuekan.md",
-    "Lore/Habitations/Tsagualsa.md",
     "Lore/Habitations",
     "Lore/Ibadi.md",
-    "z_assets/ibadi surface.jpg",
-    "z_assets/ibadi caverns.jpg",
-    "z_assets/Watercolor concept art of Hayao Miyazaki’s NAUSICAÄ OF THE VALLEY OF T.jpg",
-    "z_assets/ibadi orbital.jpg",
-    "file:/Users/rhodes/Documents/Eporty eagle piccie/Culsu.jpg",
     "Lore/Time & The Hivian Calendar.md",
-    "04. Campaign.md",
     "z_assets",
     "Lore"
   ]

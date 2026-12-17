@@ -40,7 +40,7 @@ The [[The Tribunal|Tribunal]] sits in the Gunsteel Palace on HIVE, the capital o
 
 The worlds, however, are run by individual Czars appointed by their local Synods.
 
-A Czar can govern their fief by any laws of their own making, so long as they keep order and deliver the [[Tithe]]. More often than not, a Czar rules as a tyrant. The sector’s Governor Emeritus holds them to their duties to Bastion, and the Inquisition keeps a harsh eye on their rule.
+A Czar can govern their fief by any laws of their own making, so long as they keep order and deliver the [[Tithe]]. More often than not, a Czar rules as a tyrant. The sector’s Governor Emeritus holds them to their duties to Bastion, and the [[The Inquisition|Inquisition]] keeps a harsh eye on their rule.
 
 ##### -- Defense --
 
@@ -52,7 +52,7 @@ Against the greatest threats to its worlds, Bastion can call on the [[Sanguine L
 
 ##### -- Eternal Purpose --
 
-Bastion grew along the routes laid by its Voidbreakers. This still is what connects Bastion and allows its existence, and without them, Bastion could not exist. 
+Bastion grew along the [[Void Rail|routes]] laid by its Voidbreakers. This still is what connects Bastion and allows its existence, and without them, Bastion could not exist. 
 
 Bastion still sends ships in search of human worlds clustered in sectors. An expedition can arrive after centuries and find people who know the First of the [[Thirteen Pillars]] from [[Black Books]] of their own. *Life is the [[Prime Directive]].* Bastion takes this to mean that the future of humanity is THEIR common undertaking. 
 

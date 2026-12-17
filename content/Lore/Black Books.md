@@ -21,11 +21,11 @@
 
 ```
 
-The Black Books are the center of all human knowledge and the bedrock of faith. On every human world Bastion has recontacted, people drew the knowledge they built their civilizations on from these ancient databases. The black cubes and monoliths predate the empire and every one of them seems to have once held the same immense horde of knowledge. Every Book's data has been hurt and corrupted by time, and what can still be read differs from one Book to the next. The core is never corrupted, and is the heart of what makes our society. It holds High Cant and the First Pillar.
+The Black Books are the center of all human knowledge and the bedrock of faith. On every human world Bastion has recontacted, people drew the knowledge they built their civilizations on from these ancient databases. The black cubes and monoliths predate the empire and every one of them seems to have once held the same immense horde of knowledge. Every Book's data has been hurt and corrupted by time, and what can still be read differs from one Book to the next. The core is never corrupted, and is the heart of what makes our society. It holds [[Languages|High Cant]] and the First Pillar.
 
 *Life is the Prime Directive.*
 
-Bastion's arms are always reaching more humans, and though fists come out, the shared doctrine and language makes most first contact go more like a smooth hug. On most of these worlds, people already speak a language descended from High Cant and know the founding doctrine of the Technochurch. That makes the gunships and the army seem less threatening when Bastion makes its ‘offer’ to join.
+Bastion's arms are always reaching more humans, and though fists come out, the shared doctrine and language makes most first contact go more like a smooth hug. On most of these worlds, people already speak a language descended from High Cant and know the founding doctrine of the [[Technochurch]]. That makes the gunships and the army seem less threatening when Bastion makes its ‘offer’ to join.
 
 > [!quote]- Iona, citizen of Coyona, recalling Bastion’s first landing
 >

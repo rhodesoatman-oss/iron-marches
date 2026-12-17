@@ -33,7 +33,7 @@ title: Tsagualsa
 ```
 
 > [!moon] Tsagualsa  
-> ![[Tsagualsaorbital.jpg]]
+> ![[Tsagualsaorbital.jpg|453x236]]
 > 
 > **Designations** · [[Eden World]]
 > 

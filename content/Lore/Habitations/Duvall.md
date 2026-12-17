@@ -33,7 +33,7 @@ title: Duvall
 ```
 
 > [!moon] Duvall  
-> ![Duvall from orbit](https://rhodesoatman-oss.github.io/iron-marches/z_assets/duvall-orbital.jpg)
+> ![Duvall from orbit|449x396](https://rhodesoatman-oss.github.io/iron-marches/z_assets/duvall-orbital.jpg)
 > 
 > **Designations** · [[Production World]] (Extraction, Labor)
 > 
@@ -63,7 +63,7 @@ The Crag Kings are given to gluttony, violence and petty rivalries. Wars are wag
 
 _"'_Feed ye the rootpig, feed ye the sow, Little'un can wait fer his supper now. King comes down when the bell tolls three, An' if there be no pork, he'll eat you n' me."_ – common hogsong amongst the peasants
 
-![The surface of Duvall](https://rhodesoatman-oss.github.io/iron-marches/z_assets/duvall-surface.jpg)
+![The surface of Duvall|422](https://rhodesoatman-oss.github.io/iron-marches/z_assets/duvall-surface.jpg)
 
 Most Duvallians spend their lives mining, cultivating enormous tubers or raising hogs. They wear heavy woolen cloaks and layered linens, often bearing the colors of their Crag King. Many never leave their crag in their whole misirable lives.
 
@@ -72,3 +72,6 @@ The Outlander cities of Briarhart and Tovek Canyon are exceptions to the feudal 
 Duvall has significant mineral wealth, but that is not the reason it is by far the most economically important moon in the Iron Marches. Its greatest contribution to Bastion is abhuman population of Oni themselves - nearly all bred and born Ogryn on the world are shipped to slag pits, construction caps, and warfronts all over Bastion. While precious few citizens have heard of the Ion Marches, most have seen an ogre. 
 
 The Crag Kings rule their petty kingdoms, believing that their breeding programs and giving their children up to tithe ships is what keeps them above the puny humans, not knowing the true resource of the world is them.
+
+
+> 

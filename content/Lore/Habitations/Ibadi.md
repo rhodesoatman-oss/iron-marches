@@ -60,7 +60,7 @@
 
 A few times a year the Mother Rain floods the canyons and fills the aquifers beneath them. Much of Ibadi's ingenuity owes itself to the survival need to harness these waters. In the days following the rains, flowers and aromatic plants bloom across the desert, and the gathering of spices draws people out of the cooler cities into the scorching desert.
 
-Ibadians take great pride in their own technology and understanding of the world, and not religious superstitions. Much of their machinery predates reintegration, and the moon has become the Marches' foremost center for ship repair, salvage and engineering. The [[Church of the Machine God]], usually the undisputed experts on ALL technology, is respected as an institution, but not as integrated as one would expect on such a salvage-based world. Ibadians are practical, not dogmatic. One can find vigorous debates over the [[Prime Directive]] in the same smoky lounges where workers gamble away their chits, not amongst hallowed religious halls.
+Ibadians take great pride in their own technology and understanding of the world, and not religious superstitions. Much of their machinery predates reintegration, and the moon has become the Marches' foremost center for ship repair, salvage and engineering. The [[Church of the Machine God]], usually the undisputed experts on ALL technology, is respected as an institution, but not as integrated as one would expect on such a salvage-based world. Ibadians are practical, not dogmatic. One can find vigorous debates over the [[Prime Directive]] in the same smoky lounges where workers gamble away their [[Currency & Chits|chits]], not amongst hallowed religious halls.
 
 _"_Come, Mother of the thirsty stone,_  
 _Come down the red steps of Ibadi._  

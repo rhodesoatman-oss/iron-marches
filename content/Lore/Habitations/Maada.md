@@ -34,7 +34,7 @@ title: Maada
 ```
 
 > [!moon] Maada  
-> ![Maada from orbit](https://rhodesoatman-oss.github.io/iron-marches/z_assets/maada-orbital.jpg)
+> ![Maada from orbit|466x466](https://rhodesoatman-oss.github.io/iron-marches/z_assets/maada-orbital.jpg)
 > 
 > **Designations** · [[Production World]] (Agriculture, Labor)
 > 
