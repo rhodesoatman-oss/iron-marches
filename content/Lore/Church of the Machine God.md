@@ -40,7 +40,7 @@ The Church celebrates invention, and the works of Man continue to improve under 
 
 ##### -- The Six Orders --
 
-**Comprehension** is the principal Order. From [[Choleria]], Bastion’s founding forge world, it teaches the Church’s doctrine and oversees much of its education and administration. Each Order has its own [[World Designations#Planefactorum|Planefactorum]], governed by a **Tech-Messiah** who also serves as First Magos of the Order.
+**Comprehension** is the principal Order. From [[Choleria]], Bastion’s founding forge world, it teaches the Church’s doctrine and oversees much of its education and administration. Each Order has its own [[World Classification#Planefactorum|Planefactorum]], governed by a **Tech-Messiah** who also serves as First Magos of the Order.
 
 The **Machine Pope** speaks for and amongst the leaders of the order, and sits [[The Tribunal]]. To commit an Order to a project, Bastion *needs* its First Magos.
 
@@ -57,7 +57,7 @@ An Order’s checkers mark its people and their work.
 
 The Orders compete for archeotech, industrial contracts and new inventions, and guard much of their Comprehension from one another. What constitutes Tech Heresy can differ considerably between Orders.
 
-Where the [[Church of Flesh|Church of Holy Flesh]] sees the loss of Flesh as a loss of communion with God, the Machine Church sees little holiness in preserving that which the Heretic can so easily corrupt. Conglomeration and Sentience are fierce rivals, each seeking to overcome the weakness of Flesh by different means.
+Where the [[Church of Holy Flesh]] sees the loss of Flesh as a loss of communion with God, the Machine Church sees little holiness in preserving that which the Heretic can so easily corrupt. Conglomeration and Sentience are fierce rivals, each seeking to overcome the weakness of Flesh by different means.
 
 ##### -- Engrammata and Manumata --
 

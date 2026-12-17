@@ -31,7 +31,7 @@
 
 **Bastion** began with the union of [[HIVE]] and [[Choleria]]. It now encompasses more than two hundred inhabited planets, though it is still known as the *Hundred Worlds of Bastion*. It claims the duty of preserving humanity and its works throughout the void.
 
-- **Notes on Bastion & its basic institutions** · [[Technochurch]], [[Church of Flesh]], [[Church of the Machine God]], [[Prime Directive]], [[Thirteen Pillars]], [[Black Books]]
+- **Notes on Bastion & its basic institutions** · [[Technochurch]], [[Church of Holy Flesh|Church of Flesh]], [[Church of the Machine God]], [[Prime Directive]], [[Thirteen Pillars]], [[Black Books]]
 - **Money, speech, and time** · [[Currency & Chits]], [[Languages]], [[Time & The Hivian Calendar]]
 
 ##### -- Administration --

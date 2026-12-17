@@ -32,17 +32,17 @@
 > [!moon] Ibadi  
 > ![[ibadi orbital.jpg]]
 > 
-> **Designations** · [[Production World]] (Manufacture, Labor)
+> **Designations** · [[World Classification#Production World|Production World]] (Manufacture, Labor)
 > 
 > **Orbital position** · Inner Ring
 > 
 > **Satellites** · [[Lore/Habitations/Gheistos|Gheistos]]
 > 
-> **Climate** · [[Torrid]] – Sandstone deserts, deep canyons and seasonal floods
+> **Climate** · [[World Classification#Torrid|Torrid]] – Sandstone deserts, deep canyons and seasonal floods
 > 
 > **Population** · 49,500,000
 > 
-> **Civilization** · Industrial
+> **Civilization** · [[World Classification#Industrial|Industrial]]
 > 
 > **Czar** · Mezzit Atah III
 > 

@@ -35,15 +35,15 @@ title: Blackwater
 > [!moon] Blackwater
 > ![[Blackwater Orbital.jpg|360x360]]
 >
-> **Designations** · [[Production World]] (Extraction)
+> **Designations** · [[World Classification#Production World|Production World]] (Extraction)
 >
 > **Orbital position** · North Ring
 >
-> **Climate** · [[Torrid]] – Shallow muddy seas, mangrove islands and persistent humid weather
+> **Climate** · [[World Classification#Torrid|Torrid]] – Shallow muddy seas, mangrove islands and persistent humid weather
 >
 > **Population** · 5,500,000
 >
-> **Civilization** · [[Civilization|Feudal]]
+> **Civilization** · [[World Classification#Feudal|Feudal]]
 >
 > **Czar** · Halsa Jack'o'
 >

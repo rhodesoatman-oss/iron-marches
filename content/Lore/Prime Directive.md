@@ -25,7 +25,7 @@
 
 _Life is the Prime Directive._
 
-The first of the [[Thirteen Pillars]] is preserved in the core of almost every known [[Black Book]]. Most simply call it _the Plan_. The plan for all of humanity and our future. The [[Technochurch]] reads _Life_ as _human_ life and teaches that humanity, taken together, is divine. Life is humanity, and we are our own God, especially in Conglomeration with each other.
+The first of the [[Thirteen Pillars]] is preserved in the core of almost every known [[Black Books|Black Book]]. Most simply call it _the Plan_. The plan for all of humanity and our future. The [[Technochurch]] reads _Life_ as _human_ life and teaches that humanity, taken together, is divine. Life is humanity, and we are our own God, especially in Conglomeration with each other.
 
 The Prime Directive is what we call the religion and faith that is based on the first and all other Pillars, the faith that is the foundation of the Technochurch. Both the Prime Directive and the Plan are common names for our God.
 

@@ -35,17 +35,17 @@ title: Tsagualsa
 > [!moon] Tsagualsa  
 > ![[Tsagualsaorbital.jpg|453x236]]
 > 
-> **Designations** · [[Eden World]]
+> **Designations** · [[World Classification#Eden World|Eden World]]
 > 
 > **Orbital position** · North Ring
 > 
 > **Orbital installations** · Tsa North Stop
 > 
-> **Climate** · [[Vernal]] – Windswept archipelagos, towering sea cliffs and stormy seas
+> **Climate** · [[World Classification#Vernal|Vernal]] – Windswept archipelagos, towering sea cliffs and stormy seas
 > 
 > **Population** · 500,000
 > 
-> **Civilization** · Feudal
+> **Civilization** · [[World Classification#Feudal|Feudal]]
 > 
 > **Czar** · Tolumune Gaerhart
 > 

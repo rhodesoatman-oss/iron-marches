@@ -35,15 +35,15 @@ title: Duvall
 > [!moon] Duvall  
 > ![Duvall from orbit|449x396](https://rhodesoatman-oss.github.io/iron-marches/z_assets/duvall-orbital.jpg)
 > 
-> **Designations** · [[Production World]] (Extraction, Labor)
+> **Designations** · [[World Classification#Production World|Production World]] (Extraction, Labor)
 > 
 > **Orbital position** · Axial Ring
 > 
-> **Climate** · [[Vernal]] – Rain-soaked crags, barren hills, muddy valleys and Dire Brambles
+> **Climate** · [[World Classification#Vernal|Vernal]] – Rain-soaked crags, barren hills, muddy valleys and Dire Brambles
 > 
 > **Population** · 39,500,000
 > 
-> **Civilization** · Feudal
+> **Civilization** · [[World Classification#Feudal|Feudal]]
 > 
 > **Czar** · Thuratar Mudd
 > 
@@ -59,7 +59,7 @@ title: Duvall
 
 It rains almost incessantly on Duvall. Trees are exceedingly rare, and in their place grow the Dire Brambles, immense forests of woody thorns capable of swallowing entire valleys. Castles and watchtowers rise above the fog, their bells carrying across the countryside. The peasants that work the tubers in the field live short brutal lives, working and dying under the thumb of the childish ogres.
 
-The Crag Kings are given to gluttony, violence and petty rivalries. Wars are wages constantly, over perceived slights and childish beefs. The most brutal war in known history on the moon was over a big pig. Much of the actual administration of their domains falls to human stewards, scribes and Speakers of the [[Church of Flesh]], who must exercise considerable discretion when advising their kings.
+The Crag Kings are given to gluttony, violence and petty rivalries. Wars are wages constantly, over perceived slights and childish beefs. The most brutal war in known history on the moon was over a big pig. Much of the actual administration of their domains falls to human stewards, scribes and Speakers of the [[Church of Holy Flesh|Church of Flesh]], who must exercise considerable discretion when advising their kings.
 
 _"'_Feed ye the rootpig, feed ye the sow, Little'un can wait fer his supper now. King comes down when the bell tolls three, An' if there be no pork, he'll eat you n' me."_ – common hogsong amongst the peasants
 

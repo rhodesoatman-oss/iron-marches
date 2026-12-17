@@ -23,7 +23,7 @@
 
 ```
 
-The Holy Technochurch of the Prime Directive is the dual religious institution that touches every moment of our lives in [[Bastion]], encompassing both aspects of our [[Prime Directive|God]]: the [[Church of Flesh|Church of Holy Flesh]] and the [[Church of the Machine God]]. Both teach the [[Thirteen Pillars]] and follow the Prime Directive, the Plan that is our God, our God that is in all Man. The adherents of Flesh focus on what we are and those of the Holy Machine on what we make.
+The Holy Technochurch of the Prime Directive is the dual religious institution that touches every moment of our lives in [[Bastion]], encompassing both aspects of our [[Prime Directive|God]]: the [[Church of Holy Flesh]] and the [[Church of the Machine God]]. Both teach the [[Thirteen Pillars]] and follow the Prime Directive, the Plan that is our God, our God that is in all Man. The adherents of Flesh focus on what we are and those of the Holy Machine on what we make.
 
 Every world in Bastion has a Technochurch establishment. In bringing worlds into Bastion, the Churches have brought countless local faiths into the worship of Man. They run schools, workshops, fabricators and hospitals, and it is in their halls that most of our children learn their letters and prepare for their working lives.
 

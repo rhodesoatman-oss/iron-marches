@@ -36,15 +36,15 @@ title: Maada
 > [!moon] Maada  
 > ![Maada from orbit|466x466](https://rhodesoatman-oss.github.io/iron-marches/z_assets/maada-orbital.jpg)
 > 
-> **Designations** · [[Production World]] (Agriculture, Labor)
+> **Designations** · [[World Classification#Production World|Production World]] (Agriculture, Labor)
 > 
 > **Orbital position** · Inner Ring
 > 
-> **Climate** · [[Vernal]] – Vast grasslands, seasonal wetlands and immense river systems
+> **Climate** · [[World Classification#Vernal|Vernal]] – Vast grasslands, seasonal wetlands and immense river systems
 > 
 > **Population** · 58,500,000
 > 
-> **Civilization** · Industrial
+> **Civilization** · [[World Classification#Industrial|Industrial]]
 > 
 > **Czar** · Pahswa Ekene
 > 

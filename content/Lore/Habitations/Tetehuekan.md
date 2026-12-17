@@ -35,15 +35,15 @@ title: Tetehuekan
 > [!moon] Tetehuekan
 > ![[tetehuekan-orbital.jpg|362x362]]
 >
-> **Designations** · [[World Designations#Production World|Production World]] (Agriculture, Labor)
+> **Designations** · [[World Classification#Production World|Production World]] (Agriculture, Labor)
 >
 > **Orbital position** · North Ring
 >
-> **Climate** · [[Brumic]] – Glacial fjords, volcanic mountains, temperate forests and storm-lashed seas
+> **Climate** · [[World Classification#Brumic|Brumic]] – Glacial fjords, volcanic mountains, temperate forests and storm-lashed seas
 >
 > **Population** · 9,000,000
 >
-> **Civilization** · Industrial
+> **Civilization** · [[World Classification#Industrial|Industrial]]
 >
 > **Czar** · Ignasio Monterro
 >

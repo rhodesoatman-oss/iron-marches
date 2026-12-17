@@ -47,4 +47,4 @@ The Hivian year runs **234 shifts**. Fourteen months last sixteen shifts each. T
 | **Bhyte**  | Rime, Frostmourn, Dreamhallows, *O’ernight*      |
 
 
-Worlds are classified by their dominant climatic season, and [[Black Ships]] arrive during thier most productive month (tithefall on HIVE, in the past) to collect the [[Tithe]]. Worlds often keep local calendars as well, aligned with their local stars, but seasonal names and many of the month names come from the [[Black Books]], so the calendars often look similar.
+Worlds are classified by their [[World Classification#Climate Classification|dominant climatic season]], and [[Black Ships]] arrive during thier most productive month (tithefall on HIVE, in the past) to collect the [[Tithe]]. Worlds often keep local calendars as well, aligned with their local stars, but seasonal names and many of the month names come from the [[Black Books]], so the calendars often look similar.

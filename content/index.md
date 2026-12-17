@@ -5,6 +5,7 @@ title: Iron Marches
 ## Setting Wiki
 - [[Lore/Bastion|Bastion]]
 - [[Lore/Iron Marches|Iron Marches]]
+- [[Lore/World Classification|World Classification]]
 
 ### Moons & Habitations
 
