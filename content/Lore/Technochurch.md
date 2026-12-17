@@ -23,9 +23,12 @@
 
 ```
 
-The Holy Technochurch of the Prime Directive is the dual religious instiution that touches every moment of our lives in [[Bastion]], encompassing both of the aspects our God - the [[Church of Flesh|Church of Holy Flesh]] and the [[Church of the Machine God]]. Both teach the [[Thirteen Pillars]] and worship different aspects of our god that is Man.
+The Holy Technochurch of the Prime Directive is the dual religious institution that touches every moment of our lives in [[Bastion]], encompassing both aspects of our [[Prime Directive|God]]: the [[Church of Flesh|Church of Holy Flesh]] and the [[Church of the Machine God]]. Both teach the [[Thirteen Pillars]] and follow the Prime Directive, the Plan that is our God, our God that is in all Man. The adherents of Flesh focus on what we are and those of the Holy Machine on what we make.
 
-Every world in all Bastion has a Technochurch establishment. The adherents of flesh worshipping what we are, and those of the holy machine worshipping what we make. Without the church and its' guidance, we would lose our bodies and our hands would still be occupied with bones and starvation rather than reaching out to others amongst the stars.
+Every world in Bastion has a Technochurch establishment. In bringing worlds into Bastion, the Churches have brought countless local faiths into the worship of Man. They run schools, workshops, fabricators and hospitals, and it is in their halls that most of our children learn their letters and prepare for their working lives.
 
-The churches run schools, workshops, fabricators, and hospitals and supply much of the human expertise that goes into building and maintaining all of Bastion. Even the smallest of settlements in Bastion would likely go dark without a Speaker and a Conduit keeping the way. 
+Both Churches teach that through faith in the Prime Directive we may endure the darkness of the [[Wierd]] upon death and become one with the Plan, guiding the rest of humanity forevermore. All of humanity must sit opposed to the Heretic Behind the Curtain.
 
+The two Churches have their differences in doctrine, sometimes bitterly contested, and on many worlds one commands considerably more devotion than the other. Yet even the smallest of settlements in Bastion would likely go dark without a Speaker of the Flesh and a Conduit of the Machine God keeping the way.
+
+*No man is God alone.*
