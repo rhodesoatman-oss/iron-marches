@@ -34,7 +34,7 @@ title: Maada
 ```
 
 > [!moon] Maada  
-> ![[maada orbital.jpg]]
+> ![Maada from orbit](../../z_assets/maada%20orbital.jpg)
 > 
 > **Designations** · [[Production World]] (Agriculture, Labor)
 > 
