@@ -51,7 +51,7 @@ title: Tetehuekan
 >
 > **Primary exports** · Seafood, livestock, salt, expeditionary crews
 >
-> **Tithe** · [[White Tithe]]
+> **Tithe** · [[Tithe#The Colors of the Tithe|White Tithe]]
 >
 > **Void access** · Regular freight traffic; difficult atmospheric approach due to violent weather
 

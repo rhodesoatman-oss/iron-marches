@@ -50,7 +50,7 @@
 > 
 > **Primary exports** · Machinery, skilled labor, refurbished vessels, spices
 > 
-> **Tithe** · [[Grey Tithe]]
+> **Tithe** · [[Tithe#The Colors of the Tithe|Grey Tithe]]
 > 
 > **Void access** · Principal gateway to the Marches; regular passenger and freight traffic
 

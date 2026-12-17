@@ -51,7 +51,7 @@ title: Blackwater
 >
 > **Primary exports** · Black fuel, eel oils, marine products, maritime specialists
 >
-> **Tithe** · [[White Tithe]]
+> **Tithe** · [[Tithe#The Colors of the Tithe|White Tithe]]
 >
 > **Void access** · Regular industrial freight traffic servicing Bastion's fuel installations
 

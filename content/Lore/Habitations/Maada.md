@@ -52,7 +52,7 @@ title: Maada
 > 
 > **Primary exports** · Foodstuffs, livestock, leather, textiles, skilled labor
 > 
-> **Tithe** · [[Grey Tithe]]
+> **Tithe** · [[Tithe#The Colors of the Tithe|Grey Tithe]]
 > 
 > **Void access** · Major commercial crossroads; regular passenger and freight traffic
 

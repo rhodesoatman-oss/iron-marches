@@ -53,7 +53,7 @@ title: Tsagualsa
 > 
 > **Primary exports** · Master stonemasons, decorative stonework
 > 
-> **Tithe** · [[White Tithe]]
+> **Tithe** · [[Tithe#The Colors of the Tithe|White Tithe]]
 > 
 > **Void access** · Orbital refueling station; no established surface voidports
 

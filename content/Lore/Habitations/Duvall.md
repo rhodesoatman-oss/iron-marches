@@ -51,7 +51,7 @@ title: Duvall
 > 
 > **Primary exports** · Oni, heavy metals, rare ores, black fuel, coal
 > 
-> **Tithe** · [[Red Tithe]]
+> **Tithe** · [[Tithe#The Colors of the Tithe|Pink Tithe]]
 > 
 > **Void access** · Established commercial routes; entry through Briarhart and Tovek Canyon
 
