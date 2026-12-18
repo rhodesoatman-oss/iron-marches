@@ -16,10 +16,13 @@ title: Iron Marches
 
 [[Patrons/Archbishop of the Marches|Archbishop of the Marches]] · [[Patrons/Corsair Lord|Corsair Lord]] · [[Patrons/The Beggar Czar|The Beggar Czar]] · [[Patrons/Magos of Illumination|Archmagos of Illumination]]
 
+[[Patrons/Inquisitor of the Marches|Inquisitor of the Marches]]
+
 ## Setting
 
 - [[Lore/Iron Marches|Iron Marches]]
 - [[Lore/Bastion|Bastion]]
+- [[Lore/Lore Index|Lore Index]]
 
 ## Xana System
 

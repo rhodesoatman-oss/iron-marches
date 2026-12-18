@@ -1,0 +1,46 @@
+---
+title: Lore Index
+---
+
+```text
+┌────────────────────────────────────────┐
+│ << BASTION CENTRAL ARCHIVE >>          │
+│ { LORE INDEX }                         │
+└────────────────────────────────────────┘
+```
+
+[[Iron Marches]] · [[Bastion]]
+
+[[#-- Bastion Atlas --|Bastion Atlas]] · [[#-- Government --|Government]] · [[#-- Military --|Military]] · [[#-- Faith --|Faith]] · [[#-- Reference --|Reference]]
+
+##### -- Bastion Atlas --
+
+**Xana System**
+
+- **Inner Ring** · [[Lore/Xana System/Ibadi|Ibadi]] · [[Lore/Xana System/Gheistos|Gheistos]] · [[Lore/Xana System/Maada|Maada]]
+- **Axial Ring** · [[Lore/Xana System/Phall|Phall]] · [[Lore/Xana System/Duvall|Duvall]] · [[Lore/Xana System/Trebizond|Trebizond]]
+- **North Ring** · [[Lore/Xana System/Tsagualsa|Tsagualsa]] · [[Lore/Xana System/Tetehuekan|Tetehuekan]] · [[Lore/Xana System/Sarsota|Sarsota]] · [[Lore/Xana System/Blackwater|Blackwater]]
+- **Orientus Ring** · [[Lore/Xana System/Ursh|Ursh]] · [[Lore/Xana System/Konstantin|Konstantin]] · [[Lore/Xana System/Zageshe|Zageshe]] · [[Lore/Xana System/Wyldwood|Wyldwood]]
+- **Far Ring** · [[Lore/Xana System/Brimstone|Brimstone]] · [[Lore/Xana System/Antioch|Antioch]]
+
+**Urs Sector** · [[HIVE]] · [[Choleria]]
+
+##### -- Government --
+
+[[Tithe|The Tithe]] · [[Tithe#The Ordinariat|The Ordinariat]]
+
+##### -- Military --
+
+[[Militant|The Militant]] · [[Bastion Armada]] · [[Black Crowns]]
+
+##### -- Faith --
+
+**Churches** · [[Technochurch]] · [[Church of Holy Flesh]] · [[Church of the Machine God]]
+
+**Doctrine** · [[Prime Directive]] · [[Thirteen Pillars]] · [[Black Books]]
+
+<!-- Add Technology & Travel and The Wierd as headings when their first articles are ready. -->
+
+##### -- Reference --
+
+[[Currency & Chits]] · [[Time & The Hivian Calendar|Hivian Calendar]] · [[World Classification]]

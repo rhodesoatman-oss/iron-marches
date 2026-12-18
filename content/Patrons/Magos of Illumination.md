@@ -65,7 +65,7 @@ Melee Attacks gain [[Keywords#^knockdown|KNOCKDOWN]]. On a hit, the target goes 
 
 #### Conduit of Illumination
 
-**Equipment** - Simple Weapon.
+**Equipment** - Ithkos Portable Tractor Beam (12″, two hands). On a hit, the target is [[Keywords#^slow|SLOW]]. On their next Activation, halve their Movement and they can’t Dash.
 
 **Command** - Spend an Action. Up to two friendly [[Keywords#^machine|MACHINE]] fighters within 12″ each make one Move, or one takes an Action with 1 Boon on its Roll.
 

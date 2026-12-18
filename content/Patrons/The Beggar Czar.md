@@ -67,7 +67,7 @@ Gain 1 Boon on Melee Attacks against enemies with 2 or more Exposure.
 
 #### House Sniper
 
-**Equipment** - Bolt-rifle (24″).
+**Equipment** - Breach Rifle (24″, two hands). [[Keywords#^penetrating|PENETRATING]]: Treat the target’s cover as one step lighter. If one piece of penetrable terrain completely hides them, treat them as barely visible.
 
 **[[Keywords#^long-shot|LONG SHOT]]** - Ignore the Bane for shooting beyond half range.
 

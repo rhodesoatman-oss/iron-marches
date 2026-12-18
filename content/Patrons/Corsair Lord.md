@@ -71,7 +71,7 @@ Reroll 1s on Melee Attack Rolls.
 
 #### Boarding Master
 
-**Equipment** - Simple Weapon.
+**Equipment** - Boarding axe and cutlass (two Simple Weapons, melee, one hand each). Attack with both in one Action, taking 1 Bane on the second attack.
 
 **Boarding Call** - Spend an Action. One standing, unengaged ally within 6″ may immediately Charge an enemy.
 
@@ -79,7 +79,7 @@ Reroll 1s on Melee Attack Rolls.
 
 #### Deck Boss
 
-**Equipment** - Shield and Simple Weapon.
+**Equipment** - Shield.
 
 **[[Keywords#^bodyguard|BODYGUARD]]** - Once per Turn, when a Melee or Ranged Attack hits an adjacent ally, this fighter may take the hit instead. Resolve Exposure, Down and any Injury Roll against this fighter.
 

@@ -64,7 +64,7 @@ May carry a Shield. Cannot wear Armour.
 
 #### Speaker of the Cult of Blood
 
-**Equipment** - Simple Weapon.
+**Equipment** - Chain Sword (melee, one hand). [[Keywords#^critical|CRITICAL]]: Score a Critical Hit on 11+.
 
 **Sermon** - Use your Move to [[Keywords#^direct|DIRECT (3)]] up to three allies within 6″. Each may move up to 3″.
 
