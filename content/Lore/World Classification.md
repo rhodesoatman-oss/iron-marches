@@ -78,10 +78,9 @@ A world whose natural environment is exceptionally hostile to human habitation.
 
 Bastion classifies human civilizations according to their economic development, productive capacity, technological competence and established infrastructure.
 
-A world's classification reflects the prevailing conditions of its resident civilization. Individual territories and settlements may exhibit considerably different levels of development. The presence of offworld industry, Bastion installations or imported machinery does not necessarily warrant a higher classification.
+A world's classification reflects the prevailing conditions of its resident civilization. Individual territories and settlements may exhibit considerably different levels of development. 
 
-Civilization is an important consideration in determining obligations under the [[Tithe]], the administration of newly contacted worlds and the introduction of offworld technologies.
-
+Civilization is an important consideration in determining obligations under the [[Tithe]] and laws of Bastion, with civilized worlds all being true citizens of Bastion and not legally subject to slavery. (under the Tithe)
 ### Primitive
 
 Civilizations characterized by predominantly subsistence economies, limited specialized production and little permanent productive infrastructure. Communities may possess sophisticated traditions of agriculture, hunting, navigation or craftsmanship, but generally produce little surplus beyond their immediate needs.
@@ -90,13 +89,13 @@ Civilizations characterized by predominantly subsistence economies, limited spec
 
 Civilizations possessing established productive economies, specialized trades and organized systems for the collection and distribution of surplus goods.
 
-Production remains largely dependent upon human and animal labor, though powered machinery and localized industries are not uncommon. The classification does not prescribe any particular form of government or social organization.
+Production remains largely dependent upon human and animal labor, though powered machinery and localized industries are not uncommon. 
 
 ### Industrial
 
 Civilizations in which mechanized production and its associated infrastructure constitute a significant part of the resident economy. Such populations generally possess the technical expertise necessary to operate and maintain industrial machinery.
 
-Industrial worlds exhibit considerable variation in their development. Extensive agricultural economies with modest mechanization and densely populated manufacturing centers may fall within the same classification.
+Industrial worlds exhibit considerable variation in their development. Extensive agricultural economies with modest mechanization AND densely populated manufacturing centers may fall within the same classification.
 
 ### Civilized
 
@@ -104,13 +103,7 @@ Civilizations whose economic, institutional and technological development is suf
 
 Civilized populations generally possess the technical understanding necessary to comprehend, study and adapt offworld technologies. Civilizations may attain this level of development independently of contact with Bastion.
 
-Recognition as Civilized affords a world and its inhabitants additional protections under Tithe law, particularly concerning compulsory labor, the extraction of populations and industrial practices detrimental to the continued welfare of the resident civilization.
-
-### Classification and Reassessment
-
-The distinction between Industrial and Civilized remains a frequent subject of administrative dispute. Recognized planetary authorities may petition for reassessment of their civilization, and existing classifications may be revised following substantial changes in planetary conditions. Revocation of Civilized status is subject to additional legal scrutiny.
-
-Integration into Bastion does not necessitate advancement through the classifications. The introduction of offworld technologies is managed according to the needs of individual worlds, with consideration given to the preservation of established productive economies, social stability and the prevention of technological shock.
+Recognition as Civilized affords a world and its inhabitants unquestioned citizenship in the wider empire, a lax of Bastion control on immigration and emigration, and a military obligation to provide Regiments to the Militant rather than human labor be shipped as a resource
 
 ## Climate Classification
 
@@ -118,7 +111,7 @@ Bastion's climatic classifications derive from the four seasons of the [[Time & 
 
 ### Torrid
 
-Hot climates characterized by prevailing summerlike temperatures, commonly exhibiting extremes of aridity or humidity.
+Hot climates characterized by prevailing torrid temperatures, commonly exhibiting extremes of aridity or humidity.
 
 ### Vernal
 

@@ -9,14 +9,14 @@ title: "Basic Shop"
 | Simple Weapon | Melee | Knife, axe, bayonet, club, or sword. | One hand | 1 Fortune |
 | Issue Pistol | 12″ | You can use it in melee with 1 Bane. | One hand | 3 Fortune |
 | Bolt-rifle | 24″ | - | Two hands | 3 Fortune |
-| Mining Grav Gun | 6″ | [[Keywords#^knockdown\|KNOCKDOWN]] | Two hands | 3 Fortune |
+| Mining Grav Gun | 6″ | On a hit, move the target up to 2″ in any direction. | Two hands | 3 Fortune |
 | Braced Carbine | 18″ | [[Keywords#^braced\|BRACED]] | Two hands | 4 Fortune |
 
 ### `// Armour`
 
 | Item | Effect | Hands | Fortune |
 | --- | --- | --- | --- |
-| Shield | +1 Armour Die | One hand | 3 Fortune |
+| Shield | +1 Armour Die. You can [[Keywords#^bash\|Bash]] using your Move. | One hand | 3 Fortune |
 | Simple Armour | +1 Grit, +1 Armour Die | - | 6 Fortune |
 
 ### `// Consumables`

@@ -34,7 +34,7 @@ The Church celebrates invention, and the works of Man continue to improve under 
 
 ##### -- Clergy --
 
-**Manutechs** are lay engineers of the Church, trained in local Fabricas. Their apprentices, **Manuserfs**, start by watching and take on simple repairs as they learn the work. Though many engineers and mechanics work outside the Church, people often call them Manutechs all the same. Many attend Illuminations and turn to the Church for parts and Comprehension.
+**Manutechs** are lay engineers of the Church, trained in local Fabricas. Their apprentices, **Manuserfs**, start by watching and take on simple repairs as they learn the work. Though many engineers and mechanics work outside the Church, people often call them Manutechs all the same. Even they attend Illuminations and turn to the Church for parts and Comprehension.
 
 **Conduits** are ordained priests. They study engineering and doctrine on the forge world of their Order, then lead worship, oversee large works and examine recovered machinery. A **Magos** may run a temple, factory or expedition. An **Archmagos** oversees several of the Order’s houses across a region, a world or a sector.
 
@@ -46,14 +46,14 @@ The **Machine Pope** speaks for and amongst the leaders of the order, and sits [
 
 An Order’s checkers mark its people and their work.
 
-|Order|Focus|Checkers|Badge|Planefactorum|
-|---|---|---|---|---|
-|**Comprehension**|Doctrine, education and theological understanding of the Prime Directive.|Black and white|An open book|[[Choleria]]|
-|**Illumination**|Recovery of lost Comprehension, archeotech and the works of ancient Man.|Deep blue and white|A lamp with its shutter open|[[Ithkos]]|
-|**Conglomeration**|The union of Man and his creations through cybernetics and automata.|Black and metallic grey|A steel hand bearing an eye|[[Thule]]|
-|**Efficiency**|Administration, logistics and the direction of humanity’s labor towards the Plan.|Black and verdigris|Three arrows passing through a gate|[[Sanctum Sector#Mordenkein\|Mordenkein]]|
-|**Sentience**|The improvement of Flesh through biology, genetic manipulation and augmentation.|Deep red and verdigris|A white vertebra|[[Cerbnograd]]|
-|**Motion**|Invention, engineering and the advancement of humanity through its works.|Yellow and green|A radiant axle|[[Ozmerdus]]|
+| Order              | Focus                                                                             | Checkers                | Badge                               | Planefactorum                             |
+| ------------------ | --------------------------------------------------------------------------------- | ----------------------- | ----------------------------------- | ----------------------------------------- |
+| **Comprehension**  | Doctrine, education and theological understanding of the Prime Directive.         | Black and white         | An open book                        | [[Choleria]]                              |
+| **Illumination**   | Recovery of lost Comprehension, archeotech and the works of ancient Man.          | Deep blue and white     | A lamp with its shutter open        | [[Ithkos]]                                |
+| **Conglomeration** | The union of Man and his creations through cybernetics and automata.              | Black and metallic grey | A steel hand bearing an eye         | [[Thule]]                                 |
+| **Efficiency**     | Administration, logistics and the direction of humanity’s labor towards the Plan. | Black and verdigris     | Three arrows passing through a gate | [[Sanctum Sector#Mordenkein\|Mordenkein]] |
+| **Sentience**      | The improvement of Flesh through biology, genetic manipulation and augmentation.  | Deep red and verdigris  | A white vertebra                    | [[Cerbnograd]]                            |
+| **Motion**         | Invention, engineering and the advancement of humanity through its works.         | Yellow and green        | A radiant axle                      | [[Ozmerdus]]                              |
 
 The Orders compete for archeotech, industrial contracts and new inventions, and guard much of their Comprehension from one another. What constitutes Tech Heresy can differ considerably between Orders.
 

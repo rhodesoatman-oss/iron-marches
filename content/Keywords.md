@@ -12,6 +12,8 @@ title: "Keywords"
 
 **AUTOMATIC (X)** - When you attack with this weapon, you can make X extra Attack Rolls. Aim each one at the same target or at another enemy within 4″ of that target. This all counts as one Attack. ^automatic
 
+**BASH (X)** - On a hit, you may push the target X″ directly away from you. If a rule lets you Bash using your Move, make a Melee Attack Roll. On a hit, resolve BASH (2) instead of the normal effects of the Attack. ^bash
+
 **BEAST** - This fighter can’t equip gear or use consumables unless its profile or the item says it can. ^beast
 
 **BLAST** - Every model more than grazed by the template gains 1 Exposure and goes Down. ^blast
@@ -76,10 +78,10 @@ For example, spending 1 ordinary Exposure and 1 Poisoned Exposure on an Injury R
 
 **STEALTH (X)** - Each Turn, Ranged Attacks against you take X Banes until you make an Attack. A suit with 2 or more Armour Dice reduces X by 1, to a minimum of 0. ^stealth
 
-**STRONG** - This fighter can equip up to 2 [[Keywords#^heavy|HEAVY]] items and can Dash while they’re equipped. ^strong
+**STRONG** - You can equip up to 2 [[Keywords#^heavy|HEAVY]] items and can Dash while they’re equipped. You can [[Keywords#^bash|Bash]] using your Move. ^strong
 
 **UNRELIABLE** - After each Attack Roll with this weapon, roll 1D6. If the weapon uses a template, roll once after resolving the Attack instead. On a 1, the weapon jams for the rest of the battle. ^unreliable
 
 **VICIOUS** - On a Melee Attack Roll of 7+, you can spend the target’s Exposure to make an Injury Roll. ^vicious
 
-**WRENCH (X)** - Spend an Action. Choose a visible enemy within 6″. Move them up to X″ straight toward or away from you. ^wrench
+**WRENCH (X)** - Spend an Action. Choose a visible enemy within 6″ and move them up to X″ in any direction. ^wrench

@@ -34,7 +34,7 @@ The Ordinariat, more commonly known as the Department of Efficiency, is the civi
 
 Whilst many officials of the Ordinariat are secular, its Auditor-Primes are almost invariably Conduits or Magos of the Order. These officials possess extraordinary powers within the remit of an audit and may requisition personnel, seize records and call upon the Militant.
 
-A world may be audited several times within a decade or go centuries without reassessment. Audits are often prompted by suspected discrepancies in a world's records or by petition of its Czar. Assessments are made according to the productive capacity of a world and the needs of Bastion, with little consideration for the hardship they might impose.
+A world may be audited several times within a decade or go centuries without reassessment. Audits are prompted by all sorts of things, like strange reported numbers, a lacking tithe, petition by the Czar, political reasons, outcry, or totally randomly. Assessments are made according to the productive capacity of a world and the needs of Bastion, with little consideration for the hardship they might impose.
 
 Only the Tribunal can overturn an assessment of the Ordinariat.
 

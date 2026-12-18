@@ -71,4 +71,4 @@ _Have kept a place for you._"_ – poem
 
 Beneath the cities of Ibadi are entire districts built into the cool sandstone caverns, with markets, workshops and gambling houses drawing people underground during the hottest shifts. Ibadians dress in colorful robes and elaborate headwraps, and often wear their tools and chits as proudly as jewelry.
 
-Though it seems not far off from being a normal civilized world, Ibadi IS a moon of the Iron Marches, and Ibadians are taken into ships on the Grey Tithe. At the end of every season, Ibadi holds its Triumph. Tens of thousands chosen by dreaded lot compete in public contests, and those who fail are taken as slaves into the waiting Bellships.
+Though it seems not far off from being a normal civilized world, Ibadi IS a moon of the Iron Marches, and Ibadians are taken into ships on the Grey Tithe. At the end of every season, Ibadi holds its Triumph. Tens of thousands chosen by dreaded lot compete in public contests, and those who fail march solemnly into the Bellships, doomed to be slaves for the rest of their lives far from home.

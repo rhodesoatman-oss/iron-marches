@@ -8,8 +8,6 @@ title: "Gaerhart Family"
 
 **Roster limit** - The warband may hire up to 4 Beasts.
 
-**Heroic Deed** - Gain 1 Fame if the enemy warband becomes Shaken before any of your fighters go Out of Action.
-
 ### `// Campaign Ability`
 
 Gain 1 Info during Reinforce.

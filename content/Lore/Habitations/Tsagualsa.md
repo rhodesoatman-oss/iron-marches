@@ -33,7 +33,7 @@ title: Tsagualsa
 ```
 
 > [!moon] Tsagualsa  
-> ![[Tsagualsaorbital.jpg|453x236]]
+> ![[Tsagualsaorbital.jpg|563x293]]
 > 
 > **Designations** · [[World Classification#Eden World|Eden World]]
 > 
@@ -57,7 +57,7 @@ title: Tsagualsa
 > 
 > **Void access** · Orbital refueling station; no established surface voidports
 
-**Tsagualsa** is the least populated of the inhabited moons of Xana. Thousands of little islands and towering sea stacks rise from its cold seas, many crowned by ancient monuments and stone villages. Rainbows are a remarkably common sight beneath the luminous North Ring, and great colonies of seabirds nest along the cliffs overlooking the kelp forests below.
+**Tsagualsa** is the least populated of the inhabited moons of Xana. Thousands of little islands and towering sea stacks rise from its cold seas, many crowned by ancient monuments and stone villages. Rainbows are a remarkably common sight beneath the luminous North Ring, and great colonies of seabirds nest along the cliffs overlooking the kelp forests in the clear deep oceans below.
 
 Most Tsagualsans live and die within sight of the island upon which they were born. They keep goats, fish the coastal waters and cultivate little gardens sheltered behind stone walls. There are no cities on Tsagualsa, and the customs and dialects of neighboring islands can differ considerably. Nearly everyone learns something of masonry, and even the smallest villages are home to beautifully carved stonework.
 
