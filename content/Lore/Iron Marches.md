@@ -29,7 +29,7 @@
 
 ```
 
-The **Iron Marches** lie at the outer edge of [[Bastion]]’s [[nocturnus sector *|Nocturnus Sector]], where thirteen inhabited moons orbit the gas giant Xana. One of the more isolated systems in Bastion, each moon here has a unique culture molded to create something for Bastion, but for what has been lost to time. Most cultures in the Marches are and were created to be low-tech, with little Bastion technology in everyday use, but each moon is different.
+The **Iron Marches** lie at the outer edge of [[Bastion]]’s [[Nocturnus Sector]], where thirteen inhabited moons orbit the gas giant Xana. One of the more isolated systems in Bastion, each moon here has a unique culture molded to create something for Bastion, but for what has been lost to time. Most cultures in the Marches are and were created to be low-tech, with little Bastion technology in everyday use, but each moon is different.
 
 ### Xana System
 

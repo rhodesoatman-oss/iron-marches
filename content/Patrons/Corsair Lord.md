@@ -3,7 +3,7 @@ title: "Corsair Lord"
 ---
 
 > [!patron] Corsair Lord
-> ![[Isolde Rauk.jpg]]
+> ![[Isolde Ratspyke.jpg]]
 >
 > **Name** · Isolde Rauk\
 > **Affiliation** · Corsair Lords of Sarsota\

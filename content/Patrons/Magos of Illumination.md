@@ -3,7 +3,7 @@ title: "Archmagos of Illumination"
 ---
 
 > [!patron] Archmagos of Illumination
-> ![[Archmagos Anaximander.jpg]]
+> ![[Archmagos Anaximander.jpg|338x454]]
 >
 > **Name** · Anaximander\
 > **Affiliation** · Order of Illumination\
