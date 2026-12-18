@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Patrons/Magos of Illumination.md",
+                "file": "Patrons/Gaerhart Family.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Magos of Illumination"
+              "title": "Gaerhart Family"
             }
           }
         ],
@@ -248,6 +248,17 @@
   },
   "active": "45ff391bb03a8bab",
   "lastOpenFiles": [
+    "Patrons/Magos of Illumination.md",
+    "Patrons/Corsair Lord.md",
+    "Patrons/Archbishop of the Marches.md",
+    "Patrons/Gaerhart Family.md",
+    "Keywords.md",
+    "02. Warband.md",
+    "Lore/Bastion Armada.md",
+    "z_assets/Tolumune Gaerhart.jpg",
+    "Lore/Tithe.md",
+    "Lore/Militant.md",
+    "Lore/Bastion.md",
     "Lore/Xana System/Zageshe.md",
     "Lore/Xana System/Wyldwood.md",
     "Lore/Xana System/Ursh.md",
@@ -265,16 +276,6 @@
     "Lore/Xana System/Blackwater.md",
     "Lore/Xana System/Antioch.md",
     "Lore/Xana System",
-    "Keywords.md",
-    "Patrons/Gaerhart Family.md",
-    "Lore/Habitations/Tsagualsa.md",
-    "Lore/Tithe.md",
-    "Lore/Iron Marches.md",
-    "Lore/World Classification.md",
-    "Lore/Habitations/Trebizond.md",
-    "Lore/Habitations/Ibadi.md",
-    "Lore/Habitations/Konstantin.md",
-    "Lore/Church of the Machine God.md",
     "z_assets/Archbishop Severian Malchus.jpg",
     "z_assets/Choleria Surface.jpg",
     "z_assets/maada orbital.jpg",
@@ -284,7 +285,6 @@
     "z_assets/Choleria Orbital.jpg",
     "z_assets/Blackwater Surface.jpg",
     "z_assets/Blackwater Orbital.jpg",
-    "z_assets/tetehuekan-surface.jpg",
     "Lore/Habitations",
     "z_assets",
     "Lore"

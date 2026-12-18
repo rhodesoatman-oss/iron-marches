@@ -46,7 +46,7 @@ A Czar can govern their fief by any laws of their own making, so long as they ke
 
 The Czar sees to what Bastion takes from their world. Bastion, in turn, sees to its defense. Its orbital [[Black Crowns]] serve as mobile fortresses and often oversee the collection of the Tithe themselves.
 
-Some worlds owe whole regiments to Bastion's Militant as part of their Tithe. Those regiments serve in the [[Bastion Army]], fighting far flung battles all around the galaxy. Or they crew the voidships with which the [[Bastion Navy|Navy]] carries its soldiers and guards the routes that keep Bastion’s worlds supplied.
+Some worlds owe whole regiments to Bastion's [[Militant]] as part of their Tithe. Those regiments serve in the [[Bastion Army]], fighting far flung battles all around the galaxy. Or they crew the voidships with which the [[Bastion Armada|Armada]] carries its soldiers and guards the routes that keep Bastion’s worlds supplied.
 
 Against the greatest threats to its worlds, Bastion can call on the [[Sanguine Legions]]. Their Angels are a superhuman elite force, the most powerful Bastion can bring to a war. Bastion holds them up as the defenders of humanity - but every Czar knows they can be sent against a world of Bastion, too.
 

@@ -32,12 +32,12 @@ Malchus sponsors warbands to recover sacred relics and the mortal remains of sai
 
 **Witness to Martyrdom** - When hiring a Henchman, you may pay 3 Apotheosis for this upgrade. Once per Turn, when another friendly fighter within 3″ goes Out of Action, this Henchman may remove 1 Exposure from themself.
 
-| Recruit | Type | Fortune | Movement | Ranged | Melee | Armour | Grit |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [[02. Warband#^tender\|Tender]] | Henchman | 4 | 6″ | −1 | +0 | 0 | 5 |
-| [[02. Warband#^flagellant\|Flagellant]] | Brute | 8 | 5″ | −1 | +0 | 0 | 10 |
-| [[02. Warband#^indentured-labourer\|Indentured Labourer]] | Henchman | 2 | 6″ | −1 | +0 | 0 | 5 |
-| [[02. Warband#^abhuman-labourer\|Abhuman Labourer]] | Brute | 6 | 5″ | −1 | +0 | 0 | 8 |
+| Recruit                                                   | Type     | Fortune | Movement | Ranged | Melee | Armour | Grit |
+| --------------------------------------------------------- | -------- | ------: | -------: | -----: | ----: | -----: | ---: |
+| [[02. Warband#^tender\|Tender]]                           | Henchman |       4 |       6″ |     −1 |    +0 |      0 |    5 |
+| [[02. Warband#^flagellant\|Flagellant]]                   | Brute    |       8 |       5″ |     −1 |    +0 |      0 |   10 |
+| [[02. Warband#^indentured-labourer\|Indentured Labourer]] | Henchman |       2 |       6″ |     −1 |    +0 |      0 |    4 |
+| [[02. Warband#^abhuman-labourer\|Abhuman Labourer]]       | Brute    |       6 |       5″ |     −1 |    +0 |      0 |    8 |
 
 #### Tender
 
@@ -80,7 +80,7 @@ May carry a Shield. Cannot wear Armour.
 
 | Recruit | Type | Fortune | Movement | Ranged | Melee | Armour | Grit |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Penitent Shrine | Monster | 18 | 4″ | — | +2 | 3 | 12 |
+| Penitent Shrine | Monster | 18 | 4″ | - | +2 | 3 | 12 |
 
 #### Penitent Shrine
 

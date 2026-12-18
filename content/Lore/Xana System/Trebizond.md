@@ -17,7 +17,7 @@ title: Trebizond
 >
 > ARCHIVE MOUNTED.
 
-{FILE ID}.............. —
+{FILE ID}.............. -
 {SUBJECT}.............. Trebizond
 {DOCUMENT TYPE}........ General Reference
 {CLASSIFICATION}....... Civil Reference
@@ -35,7 +35,7 @@ title: Trebizond
 > [!moon] Trebizond
 > ![[Trebizond Orbital.jpg]]
 >
-> **Designations** · —
+> **Designations** · -
 >
 > **Climate** · [[World Classification#Cholaric|Cholaric]] – Temperate seas, warm coastlines and alpine highlands
 >

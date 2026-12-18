@@ -17,7 +17,7 @@ title: Konstantin
 >
 > ARCHIVE MOUNTED.
 
-{FILE ID}.............. —
+{FILE ID}.............. -
 {SUBJECT}.............. Konstantin
 {DOCUMENT TYPE}........ General Reference
 {CLASSIFICATION}....... Civil Reference

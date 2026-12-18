@@ -8,7 +8,7 @@ _Life exalts only in Flesh worshipped._
 
 > _Here shall no Flesh be strange to thee._
 > 
-> — Common Congregarium inscription
+> \- Common Congregarium inscription
 
 A Flesh temple has a kitchen, a hospital, rooms to sleep in, and a place for sacrifice. People come to eat, to have a child delivered, to seek the guidance of a Speaker. The Church keeps records of births and deaths and takes in children with nobody to raise them.
 
@@ -32,7 +32,7 @@ Speakers tend the dying with prayer and song. A small bell is rung beside the dy
 
 > _I call the living. I summon the dead. I trouble the darkness._
 > 
-> — Deathbell inscription
+> \- Deathbell inscription
 
 **Chiurgions** are ordained healers trained on the cathedral worlds of the [[Sanctum Sector]]. They take on operations, difficult births, and illnesses ordinary Speakers cannot treat.
 
@@ -57,7 +57,7 @@ Though their practices differ, the Cults generally regard the loss of Flesh as a
 > _Of many voices, one counsel._  
 > _Of many lives, one God._
 > 
-> — Litany of Conglomeration
+> \- Litany of Conglomeration
 
 An Exaltation is an act of worship through Flesh, most often shared with others. It can be a feast or a dance, an athletic contest, public sex, or a gathering to mourn the dead. A Cult decides what its people do and what it means. Under the Cult of Iron, flesh may be marked with scripture, piercings, brands, or scars.
 

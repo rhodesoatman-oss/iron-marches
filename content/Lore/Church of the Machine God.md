@@ -8,7 +8,7 @@ _Let not the weakness of Flesh be the limit of Man._
 
 > _Let every tool be a vessel of God._
 > 
-> — Inscription upon a Fabrica
+> \- Inscription upon a Fabrica
 
 A temple of the Machine Church is called a House of Comprehension. People bring broken machinery to its Fabrica, while lectures, worship and theological debates take place in its Manufane. During Illuminations, people bring their machinery to be repaired together, learning from the Manutechs and one another.
 
@@ -30,7 +30,7 @@ The Church celebrates invention, and the works of Man continue to improve under 
 
 > _By the hands of the dead, for the hands of the unborn._
 > 
-> — Common inscription upon machinery
+> \- Common inscription upon machinery
 
 ##### -- Clergy --
 
@@ -77,4 +77,4 @@ The Heretic also seeks to corrupt the works of Man. Machinery that moves against
 
 > _Let the instrument know its purpose, but never itself._
 > 
-> — Machine Church admonition
+> \- Machine Church admonition

@@ -17,11 +17,11 @@ title: The Tithe
 >
 > ARCHIVE MOUNTED.
 
-{FILE ID}.............. —
+{FILE ID}.............. -
 {SUBJECT}.............. The Tithe
 {DOCUMENT TYPE}........ General Reference
-{CLASSIFICATION}....... —
-{SECURITY LEVEL}....... —
+{CLASSIFICATION}....... -
+{SECURITY LEVEL}....... -
 ```
 
 The Tithe is the tribute owed by the worlds of [[Bastion]]. It may be paid in food, fuel, raw materials, manufactured goods or human lives. Some worlds owe entire regiments to Bastion's [[Militant]], whilst others supply the laborers who build its cities, work its factories and crew its ships.
@@ -42,14 +42,14 @@ Only the Tribunal can overturn an assessment of the Ordinariat.
 
 Every world is assigned a Tithe color according to the terms of its assessment.
 
-- **Gold Tithe** — Exemption from regular tribute.
-- **White Tithe** — Special terms intended to preserve a resource, population or practice of particular value to Bastion.
-- **Green Tithe** — Tribute taken from production exceeding the assessed needs of a world's inhabitants.
-- **Grey Tithe** — A fixed obligation. Shortages, failed harvests and other local misfortunes do not diminish what is owed.
-- **Blue Tithe** — An obligation fulfilled through service, such as the maintenance of fighting forces, dockyards or Void Rail gates.
-- **Pink Tithe** — An assessment of a world's capacity to produce and supply people. Commonly known as the Flesh Tithe.
-- **Red Tithe** — The greatest tribute a world can surrender without permanently diminishing its productive capacity.
-- **Black Tithe** — Extraction without regard for the continued survival of a world or its inhabitants.
+- **Gold Tithe** - Exemption from regular tribute.
+- **White Tithe** - Special terms intended to preserve a resource, population or practice of particular value to Bastion.
+- **Green Tithe** - Tribute taken from production exceeding the assessed needs of a world's inhabitants.
+- **Grey Tithe** - A fixed obligation. Shortages, failed harvests and other local misfortunes do not diminish what is owed.
+- **Blue Tithe** - An obligation fulfilled through service, such as the maintenance of fighting forces, dockyards or Void Rail gates.
+- **Pink Tithe** - An assessment of a world's capacity to produce and supply people. Commonly known as the Flesh Tithe.
+- **Red Tithe** - The greatest tribute a world can surrender without permanently diminishing its productive capacity.
+- **Black Tithe** - Extraction without regard for the continued survival of a world or its inhabitants.
 
 A Black Tithe is rarely imposed except as punishment or in times of extraordinary need. Entire worlds have been sacrificed to sustain distant warfronts or feed the populations of worlds deemed more valuable to Bastion.
 
