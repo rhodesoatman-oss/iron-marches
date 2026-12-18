@@ -14,7 +14,7 @@ title: Iron Marches
 
 ### Patrons
 
-[[Patrons/Archbishop of the Marches|Archbishop of the Marches]] · [[Patrons/Corsair Lord|Corsair Lord]] · [[Patrons/Gaerhart Family|Czar Tolumune Gaerhart]] · [[Patrons/Magos of Illumination|Archmagos of Illumination]]
+[[Patrons/Archbishop of the Marches|Archbishop of the Marches]] · [[Patrons/Corsair Lord|Corsair Lord]] · [[Patrons/The Beggar Czar|The Beggar Czar]] · [[Patrons/Magos of Illumination|Archmagos of Illumination]]
 
 ## Setting
 

@@ -1,14 +1,14 @@
 ---
-title: "Czar Tolumune Gaerhart"
+title: "The Beggar Czar"
 ---
 
-> [!patron] Czar Tolumune Gaerhart
+> [!patron] The Beggar Czar
 > ![[Tolumune Gaerhart.jpg|335x482]]
 >
 > **Name** · Tolumune Gaerhart\
 > **Affiliation** · House Gaerhart\
 > **Seat** · [[Lore/Xana System/Tsagualsa|Tsagualsa]]\
-> **Recruitment Pools** · [[02. Warband#Tithe Enforcers|Tithe Enforcers]] and [[02. Warband#Outlanders|Outlanders]]\
+> **Recruitment Pools** · [[02. Warband#Bastion Armada|Bastion Armada]] and [[02. Warband#Outlanders|Outlanders]]\
 > **Roster Limit** · 4 Beasts
 
 Czar Tolumune Gaerhart rules over Tsagualsa, a beautiful but impoverished fief of scattered islands and ancient stone monuments. As Czar of the second-poorest fief in the Marches, she commands little respect among her peers in the Synod. Unable to match their wealth, Gaerhart has cultivated an extensive network of spies and informants, taking particular interest in the private affairs of her rivals.
@@ -31,12 +31,12 @@ Gaerhart sponsors warbands to supplement the meagre revenues of her fief and adv
 
 | Recruit                                       | Type     | Fortune | Movement | Ranged | Melee | Armour | Grit |
 | --------------------------------------------- | -------- | ------: | -------: | -----: | ----: | -----: | ---: |
-| [[02. Warband#^lineman\|Lineman]]             | Henchman |       5 |       6″ |     +0 |    +0 |      0 |    5 |
+| [[02. Warband#^dragoon\|Dragoon]]             | Henchman |       5 |       6″ |     +0 |    +0 |      0 |    5 |
 | [[02. Warband#^cyber-mastiff\|Cyber-Mastiff]] | Beast    |       5 |       8″ |      - |    +0 |      1 |    4 |
 | [[02. Warband#^trapper\|Trapper]]             | Henchman |       3 |       6″ |     +0 |    +0 |      0 |    4 |
 | [[02. Warband#^hunting-beast\|Hunting Beast]] | Beast    |       4 |       9″ |      - |    +0 |      0 |    4 |
 
-#### Lineman
+#### Dragoon
 
 **Equipment** - Rusted Six-Shooter and one Rusty Armour Die.
 
@@ -46,7 +46,7 @@ Gaerhart sponsors warbands to supplement the meagre revenues of her fief and adv
 
 **[[Keywords#^slippery|SLIPPERY]]** - Enemies do not get a free Melee Attack when this fighter Disengages.
 
-Charging Melee Attacks gain [[Keywords#^knockdown|KNOCKDOWN]]. On a hit, the target goes Down.
+Charging Melee Attackss gain [[Keywords#^knockdown|KNOCKDOWN]]. On a hit, the target goes Down.
 
 #### Trapper
 
