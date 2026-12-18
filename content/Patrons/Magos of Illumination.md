@@ -7,7 +7,7 @@ title: "Archmagos of Illumination"
 >
 > **Name** · Anaximander\
 > **Affiliation** · Order of Illumination\
-> **Seat** · [[Lore/Habitations/Gheistos|Ghesistos]]\
+> **Seat** · [[Lore/Xana System/Gheistos|Ghesistos]]\
 > **Recruitment Pools** · [[02. Warband#Machine Church|Machine Church]] and [[02. Warband#Ratcatchers|Ratcatchers]]\
 > **Roster Limit** · 3 Brutes
 

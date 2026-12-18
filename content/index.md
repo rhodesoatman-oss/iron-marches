@@ -2,16 +2,6 @@
 title: Iron Marches
 ---
 
-## Setting Wiki
-- [[Lore/Bastion|Bastion]]
-- [[Lore/Iron Marches|Iron Marches]]
-- [[Lore/World Classification|World Classification]]
-
-### Moons & Habitations
-
-- **The thirteen moons of Xana** · [[Lore/Habitations/Ibadi|Ibadi]], [[Lore/Habitations/Maada|Maada]], [[Lore/Habitations/Duvall|Duvall]], [[Lore/Habitations/Tsagualsa|Tsagualsa]], [[Lore/Habitations/Tetehuekan|Tetehuekan]], [[Lore/Habitations/Blackwater|Blackwater]], [[Lore/Habitations/Ursh|Ursh]], [[Lore/Habitations/Trebizond|Trebizond]], [[Lore/Habitations/Konstantin|Konstantin]], [[Lore/Habitations/Zageshe|Zageshe]], [[Lore/Habitations/Wyldwood|Wyldwood]], [[Lore/Habitations/Brimstone|Brimstone]], [[Lore/Habitations/Antioch|Antioch]]
-- **Other habitations** · [[Lore/Habitations/Phall|Phall]], [[Lore/Habitations/Gheistos|Gheistos]], [[Lore/Habitations/Sarsota|Sarsota]]
-
 ## Wargame
 - [[01. Battle Rules|Battle Rules]]
 - [[02. Warband|Warbands & Patrons]]
@@ -21,3 +11,20 @@ title: Iron Marches
 - [[Keywords|Keywords]]
 - [[Basic Shop|Basic Shop]]
 - [[Smuggler's Shop|Smuggler's Shop]]
+
+### Patrons
+
+[[Patrons/Archbishop of the Marches|Archbishop of the Marches]] · [[Patrons/Corsair Lord|Corsair Lord]] · [[Patrons/Gaerhart Family|Gaerhart Family]] · [[Patrons/Magos of Illumination|Archmagos of Illumination]]
+
+## Setting
+
+- [[Lore/Iron Marches|Iron Marches]]
+- [[Lore/Bastion|Bastion]]
+
+## Xana System
+
+- **Inner Ring** · [[Lore/Xana System/Ibadi|Ibadi]] · [[Lore/Xana System/Gheistos|Gheistos]] · [[Lore/Xana System/Maada|Maada]]
+- **Axial Ring** · [[Lore/Xana System/Phall|Phall]] · [[Lore/Xana System/Duvall|Duvall]] · [[Lore/Xana System/Trebizond|Trebizond]]
+- **North Ring** · [[Lore/Xana System/Tsagualsa|Tsagualsa]] · [[Lore/Xana System/Tetehuekan|Tetehuekan]] · [[Lore/Xana System/Sarsota|Sarsota]] · [[Lore/Xana System/Blackwater|Blackwater]]
+- **Orientus Ring** · [[Lore/Xana System/Ursh|Ursh]] · [[Lore/Xana System/Konstantin|Konstantin]] · [[Lore/Xana System/Zageshe|Zageshe]] · [[Lore/Xana System/Wyldwood|Wyldwood]]
+- **Far Ring** · [[Lore/Xana System/Brimstone|Brimstone]] · [[Lore/Xana System/Antioch|Antioch]]

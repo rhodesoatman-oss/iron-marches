@@ -31,10 +31,13 @@
 
 The **Iron Marches** lie at the outer edge of [[Bastion]]’s [[nocturnus sector *|Nocturnus Sector]], where thirteen inhabited moons orbit the gas giant Xana. One of the more isolated systems in Bastion, each moon here has a unique culture molded to create something for Bastion, but for what has been lost to time. Most cultures in the Marches are and were created to be low-tech, with little Bastion technology in everyday use, but each moon is different.
 
-### Habitations
+### Xana System
 
-- **The thirteen moons of Xana** · [[Lore/Habitations/Ibadi|Ibadi]], [[Lore/Habitations/Maada|Maada]], [[Lore/Habitations/Duvall|Duvall]], [[Lore/Habitations/Tsagualsa|Tsagualsa]], [[Lore/Habitations/Tetehuekan|Tetehuekan]], [[Lore/Habitations/Blackwater|Blackwater]], [[Lore/Habitations/Ursh|Ursh]], [[Lore/Habitations/Trebizond|Trebizond]], [[Lore/Habitations/Konstantin|Konstantin]], [[Lore/Habitations/Zageshe|Zageshe]], [[Lore/Habitations/Wyldwood|Wyldwood]], [[Lore/Habitations/Brimstone|Brimstone]], [[Lore/Habitations/Antioch|Antioch]]
-- **Other habitations** · [[Lore/Habitations/Phall|Phall]], [[Lore/Habitations/Gheistos|Gheistos]], [[Lore/Habitations/Sarsota|Sarsota]]
+- **Inner Ring** · [[Lore/Xana System/Ibadi|Ibadi]] · [[Lore/Xana System/Gheistos|Gheistos]] · [[Lore/Xana System/Maada|Maada]]
+- **Axial Ring** · [[Lore/Xana System/Phall|Phall]] · [[Lore/Xana System/Duvall|Duvall]] · [[Lore/Xana System/Trebizond|Trebizond]]
+- **North Ring** · [[Lore/Xana System/Tsagualsa|Tsagualsa]] · [[Lore/Xana System/Tetehuekan|Tetehuekan]] · [[Lore/Xana System/Sarsota|Sarsota]] · [[Lore/Xana System/Blackwater|Blackwater]]
+- **Orientus Ring** · [[Lore/Xana System/Ursh|Ursh]] · [[Lore/Xana System/Konstantin|Konstantin]] · [[Lore/Xana System/Zageshe|Zageshe]] · [[Lore/Xana System/Wyldwood|Wyldwood]]
+- **Far Ring** · [[Lore/Xana System/Brimstone|Brimstone]] · [[Lore/Xana System/Antioch|Antioch]]
 
 ##### -- The Templar fiefs --
 

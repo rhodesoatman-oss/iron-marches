@@ -1,5 +1,0 @@
----
-title: Konstantin
----
-
-Article forthcoming.
