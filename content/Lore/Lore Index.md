@@ -31,7 +31,7 @@ title: Lore Index
 
 ##### -- Military --
 
-[[Militant|The Militant]] · [[Bastion Armada]] · [[Black Crowns]]
+[[Militant|The Militant]] · [[Bastion Army]] · [[Bastion Armada]] · [[Black Crowns]]
 
 ##### -- Faith --
 

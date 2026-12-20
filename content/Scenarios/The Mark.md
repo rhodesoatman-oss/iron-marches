@@ -30,7 +30,7 @@ The Attacker wins if the Target goes Out of Action. The Defender wins if the Tar
 
    The Relic cannot move, be moved or go Down. When activated, remove 1 Exposure from the Relic or a Defender within 6″ of it.
 
-4. **The Slime Mutant.** Movement 4″ | Armour 0 | Grit 8.
+4. **The Slime Mutant.** Movement 4″ | Armour 0 | Grit 5.
 
    When it goes Out of Action, replace it with two Lesser Mutants in base contact with each other. Both may take one Move during the Target’s Activation.
 
