@@ -42,7 +42,7 @@ title: HIVE
 > | Civilization | [[World Classification#Civilized\|Civilized]]                                 |
 > | Designation  | [[World Classification#Hive World\|Hive World]], [[World Classification#Gate World\|Gate World]] |
 > | Population   | 550 billion                                                                   |
-> | Satellites   | [[Iron]], [[Ivory]]                                                            |
+> | Satellites   | Iron, Ivory                                                            |
 
 HIVE, the capital of [[Bastion]] and one of its two founding god-planets, is the most populous world known to man. The designation of Hive World owes its name to this ancient seat of human civilization.
 
@@ -58,4 +58,4 @@ The [[The Tribunal|Tribunal]] sits within the Gunsteel Palace, an immense comple
 
 For much of the population, life on the capital is little more comfortable than on the distant worlds from which its wealth is drawn. Gangs command entire neighbourhoods, and outbreaks of violence are commonplace in the lower reaches of the city. Permanent military garrisons are stationed throughout HIVE to suppress the recurring uprisings of its labouring population.
 
-Of HIVE's two moons, [[Iron]] is given largely over to the fortifications, naval installations and mustering grounds of Bastion's military. [[Ivory]] is itself a heavily urbanized world, particularly favoured by the Hivian aristocracy, and houses many of its prestigious institutions and family estates.
+Of HIVE's two moons, Iron is given largely over to the fortifications, naval installations and mustering grounds of Bastion's military. Ivory is itself a heavily urbanized world, particularly favoured by the Hivian aristocracy, and houses many of its prestigious institutions and family estates.

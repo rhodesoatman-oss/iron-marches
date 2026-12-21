@@ -67,7 +67,7 @@ Knowledge of the swamp is passed down through generations of practical instructi
 
 ![[Zageshe Surface.jpg]]
 
-A local sect of the [[Order of Sentience]] understands the biosphere of Zageshe as a great manifestation of the Machine God, which they call the Natural Machine. Its innumerable living components sustain one another, and discovering their workings is considered an act of devotion. Colorful shrines commemorate saints who discovered useful organisms or taught their cultivation, often surrounded by the very species with which they are associated.
+A local sect of the Order of Sentience understands the biosphere of Zageshe as a great manifestation of the Machine God, which they call the Natural Machine. Its innumerable living components sustain one another, and discovering their workings is considered an act of devotion. Colorful shrines commemorate saints who discovered useful organisms or taught their cultivation, often surrounded by the very species with which they are associated.
 
 *How many wings has God?*\
 *How many mouths?*\

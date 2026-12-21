@@ -38,11 +38,11 @@ Ozmerdus of [[Choleria]] devised the Void Rail in 0.312 from knowledge recovered
 
 #### **-- Laying the Rail --**
 
-Only two vessels in the service of Bastion are capable of laying Void Rail: the [[Voidbreakers]] *Far Testament* and *Last Petition*.
+Only two vessels in the service of Bastion are capable of laying Void Rail: the [[Voidbreakers]] *Spark of Comprehension* and *Directed Motion*.
 
 Sanctioned Wierds survey the distant reaches of space for concentrations of human habitation, seeking worlds that would take tens of thousands of years to reach aboard conventional voidships. Even aboard a Voidbreaker these voyages take millennia. Whole generations of settlers are born and buried aboard these continental vessels, accompanied by almost the entire Legion of [[Void Crusaders]], charged with their defense.
 
-At the stern of each Voidbreaker are immense black arms, wound with thick bundles of cable. When unfurled, they curl towards one another to contain a singularity. As the vessel advances, the singularity cuts a passage through the Curtain separating material space from the [[The Wierd|Wierd]]. Through this passage, trains cross in days the distances that took the Voidbreaker centuries to traverse.
+Immense, jointed arms of black steel trail behind each Voidbreaker. When unfurled, they curl towards one another to contain a singularity. As the vessel advances, the singularity cuts a passage through the Curtain separating material space from the [[The Wierd|Wierd]]. Through this passage, trains cross in days the distances that took the Voidbreaker centuries to traverse.
 
 #### **-- Gates --**
 
@@ -64,4 +64,4 @@ Even behind shuttered windows, travellers suffer headaches, nausea and a profoun
 
 Throughout the crossing, bells ring in the carriages and passengers are encouraged to join in the singing of hymns. From the exterior of the train, great speakers blare sacred music into the Wierd.
 
-The great civilization of [[Bastion]] was made possible by the Void Rail. Its lines sustain the populations of the Hive Worlds, carry the [[Tithe]] and permit the [[Militant]] to wage war across the breadth of human habitation. As demonstrated during the recent [[Wars of Envy]], the loss of a single gate can sever an entire sector from Bastion, leaving its worlds separated from the rest of Man by centuries of void travel.
+Without the Void Rail, the worlds of [[Bastion]] would be separated by centuries of void travel. Its lines sustain the populations of the Hive Worlds, carry the [[Tithe]] and permit the [[Militant]] to wage war across the breadth of human habitation.

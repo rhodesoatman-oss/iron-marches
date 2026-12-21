@@ -41,7 +41,7 @@ title: Lore Index
 
 ##### -- Technology & Travel --
 
-[[Void Rail]]
+[[Void Rail]] · [[Voidbreakers]]
 
 <!-- Add The Wierd as a heading when its first article is ready. -->
 

@@ -66,7 +66,7 @@ Beyond Velamentov, most Konstantinians live in small agricultural villages. Hors
 
 ![[Konstantin Surface.jpg]]
 
-Although few Conduits of the [[Order of Conglomeration]] remain on Konstantin, centuries of Thulian influence have left a considerable religious and technological inheritance. Mechanical limbs and artificial organs are commonplace even among the peasantry. The native clergy espouse an unusually severe interpretation of the Order's teachings, holding that the very possession of flesh constitutes a sin against the Machine God.
+Although few Conduits of the Order of Conglomeration remain on Konstantin, centuries of Thulian influence have left a considerable religious and technological inheritance. Mechanical limbs and artificial organs are commonplace even among the peasantry. The native clergy espouse an unusually severe interpretation of the Order's teachings, holding that the very possession of flesh constitutes a sin against the Machine God.
 
 Wealthier landholders and priests possess finely wrought Thulian augmentations, while poorer Konstantinians make do with inherited prosthetics and crude mechanisms fashioned by village craftsmen. A good mechanical limb may be passed down through several generations of a family.
 
