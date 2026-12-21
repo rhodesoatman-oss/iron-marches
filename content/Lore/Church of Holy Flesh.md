@@ -1,3 +1,26 @@
+```text
+┌──────────────────────────────────────────────────────────────────┐
+│ << BASTION CENTRAL ARCHIVE >>                                    │
+│ { ARCHIVAL ACCESS TERMINAL }                                     │
+└──────────────────────────────────────────────────────────────────┘
+
+> ESTABLISHING SECURE LINK...
+> MOUNTING COLD STORAGE...
+> VERIFYING RECORD HASH...
+> LOADING REFERENCE ARTICLE...
+>
+> [████████████████████████████████████████████] 100%
+>
+> ARCHIVE MOUNTED.
+
+{FILE ID}.............. BX-REL-███
+{SUBJECT}.............. Church of Flesh
+{DOCUMENT TYPE}........ General Reference
+{CLASSIFICATION}....... Civil Reference
+{SECURITY LEVEL}....... Public
+
+```
+
 The Church of Holy Flesh, in full liturgy the Church of Holy Flesh and Exaltation, is one of the two churches of the [[Technochurch]]. Through our Flesh we commune with [[Prime Directive|God]].
 
 The Church keeps hospitals, feeds people, and buries the dead. To nourish another person, heal them, celebrate with them, or suffer alongside them is itself an act of worship.

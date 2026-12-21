@@ -11,7 +11,7 @@ title: Lore Index
 
 [[Iron Marches]] · [[Bastion]]
 
-[[#-- Bastion Atlas --|Bastion Atlas]] · [[#-- Government --|Government]] · [[#-- Military --|Military]] · [[#-- Faith --|Faith]] · [[#-- Reference --|Reference]]
+[[#-- Bastion Atlas --|Bastion Atlas]] · [[#-- Government --|Government]] · [[#-- Military --|Military]] · [[#-- Faith --|Faith]] · [[#-- Technology & Travel --|Technology & Travel]] · [[#-- Reference --|Reference]]
 
 ##### -- Bastion Atlas --
 
@@ -39,7 +39,11 @@ title: Lore Index
 
 **Doctrine** · [[Prime Directive]] · [[Thirteen Pillars]] · [[Black Books]]
 
-<!-- Add Technology & Travel and The Wierd as headings when their first articles are ready. -->
+##### -- Technology & Travel --
+
+[[Void Rail]]
+
+<!-- Add The Wierd as a heading when its first article is ready. -->
 
 ##### -- Reference --
 

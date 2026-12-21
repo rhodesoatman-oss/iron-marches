@@ -23,7 +23,7 @@
 
 ```
 
-Bastion dates its records by the Hivian calendar, which counts from the founding of [[Bastion]]
+Bastion dates its records by the Hivian calendar, which counts from the founding of [[Bastion]].
 
 ##### -- Shifts & ticks --
 

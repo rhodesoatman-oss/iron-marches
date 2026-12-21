@@ -27,7 +27,7 @@ The Holy Technochurch of the Prime Directive is the dual religious institution t
 
 Every world in Bastion has a Technochurch establishment. In bringing worlds into Bastion, the Churches have brought countless local faiths into the worship of Man. They run schools, workshops, fabricators and hospitals, and it is in their halls that most of our children learn their letters and prepare for their working lives.
 
-Both Churches teach that through faith in the Prime Directive we may endure the darkness of the [[Wierd]] upon death and become one with the Plan, guiding the rest of humanity forevermore. All of humanity must sit opposed to the Heretic Behind the Curtain.
+Both Churches teach that through faith in the Prime Directive we may endure the darkness of the [[The Wierd|Wierd]] upon death and become one with the Plan, guiding the rest of humanity forevermore. All of humanity must sit opposed to the Heretic Behind the Curtain.
 
 The two Churches have their differences in doctrine, sometimes bitterly contested, and on many worlds one commands considerably more devotion than the other. Yet even the smallest of settlements in Bastion would likely go dark without a Speaker of the Flesh and a Conduit of the Machine God keeping the way.
 

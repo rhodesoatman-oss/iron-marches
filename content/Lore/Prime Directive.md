@@ -31,7 +31,7 @@ The Prime Directive is what we call the religion and faith that is based on the 
 
 Through Sentience we commune with Life, through Comprehension we direct our Motion, and through the teachings of one another we achieve Illumination and draw closer to God.
 
-Through faith in the Plan we may endure the darkness of the [[Wierd]] upon death and become one with God. The faithful dead guide the living, just as we guide one another in life. In Conglomeration we come closer to God and to the fulfillment of the Plan.
+Through faith in the Plan we may endure the darkness of the [[The Wierd|Wierd]] upon death and become one with God. The faithful dead guide the living, just as we guide one another in life. In Conglomeration we come closer to God and to the fulfillment of the Plan.
 
 *The Plan is greater than our knowing.*
 

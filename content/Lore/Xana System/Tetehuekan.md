@@ -70,6 +70,6 @@ Tetehueki drinking halls are renowned for their music, feasts and competitive st
 
 ![[tetehuekan-surface.jpg|340]]
 
-Despite their boisterous reputation, the Tetehueki are a deeply devout and generally conservative people, particularly respectful of the institutions and clergy of Bastion. Aboard a fishing vessel or during a mountain expedition, even bitter rivals will put aside their grievances and heed their captain. Order matters amongst the chaos. It is considered to be disgraceful to be directly insubordinate, especially during a dangerous situation. 
+Despite their boisterous reputation, the Tetehueki are a deeply devout and conservative people, particularly respectful of the institutions and clergy of Bastion. Aboard a fishing vessel or during a mountain expedition, even bitter rivals will put aside their grievances and heed their captain. Order matters amongst the chaos. It is considered to be disgraceful to be directly insubordinate, especially during a dangerous situation. 
 
 The mountaineers, cold-water divers and expeditionary hands of Tetehuekan enjoy an excellent reputation throughout the Marches. The moon's Tithe is comparatively modest, and many of its most accomplished men and women volunteer for service within Bastion, where their departure is often a source of considerable family pride. 

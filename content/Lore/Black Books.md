@@ -25,7 +25,7 @@ The Black Books are the center of all human knowledge and the bedrock of faith. 
 
 *Life is the Prime Directive.*
 
-Bastion's arms are always reaching more humans, and though fists come out, the shared doctrine and language makes most first contact go more like a smooth hug. On most of these worlds, people already speak a language descended from High Cant and know the founding doctrine of the [[Technochurch]]. That makes the gunships and the army seem less threatening when Bastion makes its ‘offer’ to join.
+Bastion's arms are always reaching more humans, and though fists come out, the shared doctrine and language make most first contact go more like a smooth hug. On every human world, people already speak a language descended from High Cant and know the founding doctrine of the [[Technochurch]]. That makes the gunships and the army seem less threatening when Bastion makes its ‘offer’ to join.
 
 > [!quote]- Iona, citizen of Coyona, recalling Bastion’s first landing
 >

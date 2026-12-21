@@ -1,3 +1,26 @@
+```text
+┌──────────────────────────────────────────────────────────────────┐
+│ << BASTION CENTRAL ARCHIVE >>                                    │
+│ { ARCHIVAL ACCESS TERMINAL }                                     │
+└──────────────────────────────────────────────────────────────────┘
+
+> ESTABLISHING SECURE LINK...
+> MOUNTING COLD STORAGE...
+> VERIFYING RECORD HASH...
+> LOADING REFERENCE ARTICLE...
+>
+> [████████████████████████████████████████████] 100%
+>
+> ARCHIVE MOUNTED.
+
+{FILE ID}.............. BX-REL-███
+{SUBJECT}.............. Church of the Machine God
+{DOCUMENT TYPE}........ General Reference
+{CLASSIFICATION}....... Civil Reference
+{SECURITY LEVEL}....... Public
+
+```
+
 The Church of the Machine God, in full liturgy the Church of Our Hallowed Metallic Lord, is one of the two churches of the [[Technochurch]]. It teaches that [[Prime Directive|God]] is an infinitely intricate machine of human souls in Conglomeration. It is the soul that is holy, and not the Flesh to which it is bound.
 
 A machine is a holy vessel through which our soul can express Congomeration. That which man makes and leaves behind will shepherd the rest of us to our Place.
