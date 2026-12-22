@@ -11,7 +11,7 @@ title: Lore Index
 
 [[Iron Marches]] · [[Bastion]]
 
-[[#-- Bastion Atlas --|Bastion Atlas]] · [[#-- Government --|Government]] · [[#-- Military --|Military]] · [[#-- Faith --|Faith]] · [[#-- Technology & Travel --|Technology & Travel]] · [[#-- Reference --|Reference]]
+[[#-- Bastion Atlas --|Bastion Atlas]] · [[#-- Government --|Government]] · [[#-- Military --|Military]] · [[#-- Faith --|Faith]] · [[#-- Technology & Travel --|Technology & Travel]] · [[#-- The Wierd --|The Wierd]] · [[#-- Reference --|Reference]]
 
 ##### -- Bastion Atlas --
 
@@ -43,7 +43,9 @@ title: Lore Index
 
 [[Void Rail]] · [[Voidbreakers]]
 
-<!-- Add The Wierd as a heading when its first article is ready. -->
+##### -- The Wierd --
+
+[[The Wierd]]
 
 ##### -- Reference --
 
