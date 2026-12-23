@@ -57,21 +57,26 @@ title: Duvall
 
 **Duvall**, the largest moon of Xana, is the ancestral home of the Oni, better known throughout Bastion as Ogryn. Their hereditary Crag Kings rule over hundreds of petty feudal domains, each centered upon a castle overlooking the mines, villages and muddy fields of its valley.
 
-It rains almost incessantly on Duvall. Trees are exceedingly rare, and in their place grow the Dire Brambles, immense forests of woody thorns capable of swallowing entire valleys. Castles and watchtowers rise above the fog, their bells carrying across the countryside. The peasants that work the tubers in the field live short brutal lives, working and dying under the thumb of the childish ogres.
+It rains almost incessantly on Duvall. Trees are exceedingly rare, and in their place grow the Dire Brambles, immense forests of woody thorns capable of swallowing entire valleys. Castles and watchtowers rise above the fog, their bells carrying across the countryside.
 
-The Crag Kings are given to gluttony, violence and petty rivalries. Wars are wages constantly, over perceived slights and childish beefs. The most brutal war in known history on the moon was over a big pig. Much of the actual administration of their domains falls to human stewards, scribes and Speakers of the [[Church of Holy Flesh|Church of Flesh]], who must exercise considerable discretion when advising their kings.
+The peasants who work the mines and cultivate the tuber fields live short, brutal lives under their ogryn masters. The Crag Kings are given to gluttony, violence and childish rivalries, and wars are constantly waged over perceived slights. The bloodiest war in the moon's recorded history began when one Crag King took offense at another's claim to have raised a bigger pig. Much of the actual administration of their domains falls to human stewards, scribes and Speakers of the [[Church of Holy Flesh]], who must exercise considerable discretion when advising their kings.
 
 _"'_Feed ye the rootpig, feed ye the sow, Little'un can wait fer his supper now. King comes down when the bell tolls three, An' if there be no pork, he'll eat you n' me."_ – common hogsong amongst the peasants
 
 ![The surface of Duvall|422](https://rhodesoatman-oss.github.io/iron-marches/z_assets/duvall-surface.jpg)
 
-Most Duvallians spend their lives mining, cultivating enormous tubers or raising hogs. They wear heavy woolen cloaks and layered linens, often bearing the colors of their Crag King. Many never leave their crag in their whole misirable lives.
+Most Duvallians spend their lives mining, cultivating enormous tubers or raising hogs. Duvallians wear heavy woolen cloaks and layered linens bearing the colors of their Crag King. Generations of peasants may live and die within the same valley, seldom traveling beyond their lord's domain.
+
+> *One haf' for the priest, one haf' for the King,*\
+> *And what have we left but a song to sing?*
+>
+> \- Duvallian peasant song
 
 The Outlander cities of Briarhart and Tovek Canyon are exceptions to the feudal character of Duvall. Briarhart lies hidden among the colossal thorns of the Dire Wilds, while the industrial districts of Tovek Canyon cling to the walls of a great chasm, connected by mining lifts, suspended railways and bridges.
 
-Duvall has significant mineral wealth, but that is not the reason it is by far the most economically important moon in the Iron Marches. Its greatest contribution to Bastion is abhuman population of Oni themselves - nearly all bred and born Ogryn on the world are shipped to slag pits, construction caps, and warfronts all over Bastion. While precious few citizens have heard of the Ion Marches, most have seen an ogre. 
+Despite its considerable mineral wealth, Duvall owes its economic importance to the Oni. The vast majority of ogryn born upon the moon are taken under the [[Tithe]] and shipped to slag pits, construction camps and warfronts throughout Bastion. Though precious few citizens of Bastion have heard of the Iron Marches, most have seen an ogryn.
 
-The Crag Kings rule their petty kingdoms, believing that their breeding programs and giving their children up to tithe ships is what keeps them above the puny humans, not knowing the true resource of the world is them.
+The Crag Kings believe their privileges over the human population are secured through the maintenance of their breeding stock and the delivery of their children to Bastion. They have little understanding of why Bastion has preserved their kingdoms.
 
 
 > 

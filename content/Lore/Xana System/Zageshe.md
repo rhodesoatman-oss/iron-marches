@@ -55,7 +55,7 @@ title: Zageshe
 
 **Zageshe** possesses perhaps the most extraordinary biosphere of the [[Iron Marches]]. Forests of colossal fungi, clubmosses and brilliantly colored vegetation rise from its warm waters. Great Sagamoths gather among the fruiting bodies, Zangaflies dart between the trees, and colossal Krakakoakrabs lumber through the wetlands like wandering islands. After sundown, bioluminescent organisms illuminate the waterways. Seasonal blooms can transform entire stretches of swamp.
 
-The beauty of Zageshe belies its dangers. Poisonous vegetation, parasites, predatory insects and enormous Zagekodiles claim the lives of unwary travelers. Venturing into the wilderness without a local guide is considered almost certain death, and even experienced Zageshi exercise considerable caution when entering unfamiliar waters.
+Poisonous vegetation, parasites, predatory insects and enormous Zagekodiles claim the lives of unwary travelers. Without a local guide, a journey into the swamps is almost invariably fatal, and even experienced Zageshi exercise considerable caution when entering unfamiliar waters.
 
 Much of the population lives in small communities of timber houses raised high upon stilts. During the floods, longboats pull up alongside their verandas. Elsewhere, villages occupy the immense nests of Pagoda termites, whose elaborately patterned towers resemble ancient temples of carved brickwork. Families tend fungal gardens, cultivate living building materials and maintain the breeding grounds of wild insects whose annual migrations may sustain entire villages. Little fungoid xenos known as Pores wander freely through settlements, occasionally attaching themselves to particular households or boat crews for years.
 
@@ -63,7 +63,7 @@ Much of the population lives in small communities of timber houses raised high u
 
 – Zageshi proverb.
 
-Knowledge of the swamp is passed down through generations of practical instruction. A cultivator may bring an apprentice along for an entire season before explaining the purpose of a particular task. The Zageshi are remarkably modest about their accomplishments, and one may know a person for years without discovering the extent of their expertise. Courtesy, restraint and the preservation of good relations within their communities are greatly valued.
+Knowledge of the swamp is passed down through generations of cultivation and careful observation. The Zageshi seldom boast of their accomplishments, and an outlander may know someone for years before discovering that they are an accomplished cultivator, navigator or scholar of the swamp.
 
 ![[Zageshe Surface.jpg]]
 
@@ -76,11 +76,11 @@ A local sect of the Order of Sentience understands the biosphere of Zageshe as a
 
 – Verse of the Natural Machine.
 
-Zageshi saints are depicted with enormous eyes, fangs and terrible faces resembling the more fearsome creatures of the swamp. Similar masks are fashioned for the dead before their bodies are committed to sacred wetlands. The Zageshi believe that all the departed become aspects of the Machine God, and that these fearsome faces lend strength and protection to their souls.
+Zageshi saints are depicted with enormous eyes, fangs and terrible faces resembling the more fearsome creatures of the swamp. Similar masks are fashioned for the dead before their bodies are committed to sacred wetlands. As the departed lose their individual humanity and become aspects of the Machine God, these fearsome faces are said to lend their souls strength and protection.
 
 *Your gentle face was enough for us.*\
 *We give you a fiercer face for eternity.*
 
 – Zageshi funerary blessing.
 
-Most outlanders conduct their business aboard Canopy, the orbital city from which House Rookwood administers the moon. The family's considerable wealth derives from the export of Zageshe's biological resources. Successive Czars have restricted commercial harvesting, recognizing how quickly unrestricted extraction would exhaust those resources. Offworld enterprises remain dependent upon the knowledge and cooperation of local cultivators, allowing the Zageshi to preserve much of their way of life despite the considerable value of their world to [[Bastion]].
+Most outlanders conduct their business aboard Canopy, the orbital city from which House Rookwood administers the moon. The family's considerable wealth derives from the export of medicines, toxins, industrial reagents and other biological products. Successive Czars have restricted commercial harvesting, recognizing how quickly unrestricted extraction would exhaust the resources of the swamp. The Zageshi themselves have little appetite for excessive wealth, but their knowledge is indispensable to those who seek it. House Rookwood relies upon their cooperation, and in return the natives have largely been permitted to live without Bastion's interference.

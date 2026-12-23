@@ -57,7 +57,11 @@ title: Tsagualsa
 > 
 > **Void access** · Orbital refueling station; no established surface voidports
 
-**Tsagualsa** is the least populated of the inhabited moons of Xana. Thousands of little islands and towering sea stacks rise from its cold seas, many crowned by ancient monuments and stone villages. Rainbows are a remarkably common sight beneath the luminous North Ring, and great colonies of seabirds nest along the cliffs overlooking the kelp forests in the clear deep oceans below.
+**Tsagualsa** is the least populated of the inhabited moons of Xana. Thousands of little islands and towering sea stacks rise from its cold seas, many crowned by ancient monuments and stone villages. Rainbows are remarkably common beneath the luminous North Ring. Great colonies of seabirds nest along the cliffs, overlooking the kelp forests visible beneath the clear coastal waters.
+
+> *O sea, thou hast worn away the names of our fathers, yet their works endure.*
+>
+> \- Traditional Tsagualsan verse
 
 Most Tsagualsans live and die within sight of the island upon which they were born. They keep goats, fish the coastal waters and cultivate little gardens sheltered behind stone walls. There are no cities on Tsagualsa, and the customs and dialects of neighboring islands can differ considerably. Nearly everyone learns something of masonry, and even the smallest villages are home to beautifully carved stonework.
 
@@ -74,4 +78,4 @@ _May there be a place for thee in the Wall._
 
 The arrival of Bastion's tithe vessels is a rare and sacred occasion. Those chosen to depart believe they have been called to lay stones upon the Great Wall itself. Many of Tsagualsa's finest craftsmen have left the moon without ever understanding the nature of the civilization they were taken to serve.
 
-Most voidfarers who pass Tsagualsa see little more than Tsa North Stop, the ramshackle refueling station in orbit above it. Wealthy Marchers occasionally visit the surface to admire its monuments and scenery, as do the rare dignitaries and visitors from the more populous worlds of the sector Nocturnus. Bastion has made little effort to modernize the islanders, and under its designation as an Eden World, Tsagualsa remains much as it was before reintegration.
+Most voidfarers passing Tsagualsa see little more than Tsa North Stop, the ramshackle refueling station in orbit above it. Wealthy Marchers occasionally visit the surface to admire its monuments and scenery, as do the rare dignitaries from the more populous worlds of Nocturnus. Beyond these visits and the collection of its craftsmen, Bastion has made little use of Tsagualsa, and the islands remain much as they were before reintegration.
