@@ -38,7 +38,7 @@
 
 The [[The Tribunal|Tribunal]] sits in the Gunsteel Palace on HIVE, the capital of Bastion. Its twelve seats are held by heads of great orders and societies and by prominent members of the High Synod. Some seats have belonged to the same offices for millennia. The twin popes have always held two. Other seats change hands often, and there is plenty of political backstabbing over who gets to sit in them.
 
-The worlds, however, are run by individual Czars appointed by their local Synods.
+The worlds, however, are run by individual Czars appointed by their [[Royal Synod|local Synods]].
 
 A Czar can govern their fief by any laws of their own making, so long as they keep order and deliver the [[Tithe]]. More often than not, a Czar rules as a tyrant. The sector’s Governor Emeritus holds them to their duties to Bastion, and the [[The Inquisition|Inquisition]] keeps a harsh eye on their rule.
 

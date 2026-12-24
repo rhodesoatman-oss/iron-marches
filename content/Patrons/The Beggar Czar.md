@@ -11,7 +11,7 @@ title: "The Beggar Czar"
 > **Recruitment Pools** · [[02. Warband#Bastion Armada|Bastion Armada]] and [[02. Warband#Outlanders|Outlanders]]\
 > **Roster Limit** · 4 Beasts
 
-Czar Tolumune Gaerhart rules over Tsagualsa, a beautiful but impoverished fief of scattered islands and ancient stone monuments. As Czar of the second-poorest fief in the Marches, she commands little respect among her peers in the Synod. Unable to match their wealth, Gaerhart has cultivated an extensive network of spies and informants, taking particular interest in the private affairs of her rivals.
+Czar Tolumune Gaerhart rules over Tsagualsa, a beautiful but impoverished fief of scattered islands and ancient stone monuments. As Czar of the second-poorest fief in the Marches, she commands little respect among her peers in the [[Royal Synod|Synod]]. Unable to match their wealth, Gaerhart has cultivated an extensive network of spies and informants, taking particular interest in the private affairs of her rivals.
 
 Gaerhart sponsors warbands to supplement the meagre revenues of her fief and advance her family's interests throughout the Marches. An avid huntswoman, she pays handsomely for rare beasts and trophies, though information concerning the affairs of her fellow Czars is often of greater value to her.
 

@@ -38,7 +38,7 @@ The immeasurable expanses of the Wierd are in perpetual turmoil. Whole landscape
 
 Through the power of God, the dreams and beliefs of Man take form in the Wierd. Places which have long since vanished from the material world endure Behind the Curtain, as do those which have existed for generations only in the imagination of Man.
 
-An unguarded glimpse Behind the Curtain is enough to shatter the minds of most men. Alien thoughts and memories crowd the mind, and the distinctions between the senses break down. Those possessed of a strong soul may retain their reason, though the very brightness of their souls attracts the [[The Unborn|daemons of the Wierd]].
+An unguarded glimpse Behind the Curtain is enough to shatter the minds of most men. Alien thoughts and memories crowd the mind, and the distinctions between the senses break down. Those possessed of a strong soul may retain their reason, though the very brightness of their souls attracts the [[Daemons|daemons of the Wierd]].
 
 It is thought that the very distances of the material universe may be folded upon themselves Behind the Curtain. Journeys that would take conventional vessels thousands of years can be accomplished in moments aboard the [[Void Rail]]. Beyond the ancient workings of the [[Voidbreakers]] and the rails they lay, Man knows no means of safely traversing the Wierd. To attempt such passage by any other means is heresy.
 

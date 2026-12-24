@@ -27,7 +27,7 @@ title: Lore Index
 
 ##### -- Government --
 
-[[Tithe|The Tithe]] · [[Tithe#The Ordinariat|The Ordinariat]]
+[[Royal Synod]] · [[Tithe|The Tithe]] · [[Tithe#The Ordinariat|The Ordinariat]]
 
 ##### -- Military --
 

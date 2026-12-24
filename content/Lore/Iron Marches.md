@@ -33,6 +33,8 @@ The **Iron Marches** lie at the outer edge of [[Bastion]]’s [[Nocturnus Sector
 
 ### Xana System
 
+The Marches' [[Royal Synod]] sits at [[Phall]] and appoints the Czars who govern the moons.
+
 - **Inner Ring** · [[Lore/Xana System/Ibadi|Ibadi]] · [[Lore/Xana System/Gheistos|Gheistos]] · [[Lore/Xana System/Maada|Maada]]
 - **Axial Ring** · [[Lore/Xana System/Phall|Phall]] · [[Lore/Xana System/Duvall|Duvall]] · [[Lore/Xana System/Trebizond|Trebizond]]
 - **North Ring** · [[Lore/Xana System/Tsagualsa|Tsagualsa]] · [[Lore/Xana System/Tetehuekan|Tetehuekan]] · [[Lore/Xana System/Sarsota|Sarsota]] · [[Lore/Xana System/Blackwater|Blackwater]]

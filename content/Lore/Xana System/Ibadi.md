@@ -36,7 +36,7 @@
 > 
 > **Orbital position** · Inner Ring
 > 
-> **Satellites** · [[Lore/Xana System/Gheistos|Gheistos]]
+> **Satellites** · [[Lore/Xana System/Gheistos|Gheistos]] (in far orbit of Ibadi)
 > 
 > **Climate** · [[World Classification#Torrid|Torrid]] – Sandstone deserts, deep canyons and seasonal floods
 > 

@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore/Church of Holy Flesh.md",
+                "file": "Lore/Xana System/Konstantin.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Church of Holy Flesh"
+              "title": "Konstantin"
             }
           }
         ],
@@ -260,12 +260,24 @@
       "obsidian-local-images-plus:Local Images Plus  0.20.6\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "b384086823e34334",
+  "active": "6b1dac9dbed6d7e0",
   "lastOpenFiles": [
+    "Lore/Daemons.md",
+    "Lore/Xana System/Maada.md",
+    "Lore/Xana System/Phall.md",
+    "Lore/Xana System/Sarsota.md",
+    "Lore/Xana System/Tetehuekan.md",
+    "Lore/Xana System/Trebizond.md",
+    "Lore/Xana System/Tsagualsa.md",
+    "Lore/Xana System/Ursh.md",
+    "Lore/Xana System/Wyldwood.md",
+    "Lore/Xana System/Zageshe.md",
+    "z_assets/Zageshe Surface.jpg",
+    "z_assets/Zageshe Orbital.jpg",
+    "Lore/Church of Holy Flesh.md",
     "Lore/The Wierd.md",
     "Lore/Voidbreakers.md",
     "Lore/Church of the Machine God.md",
-    "Lore/Church of Holy Flesh.md",
     "Lore/Technochurch.md",
     "Lore/Prime Directive.md",
     "Lore/Thirteen Pillars.md",
@@ -278,18 +290,8 @@
     "04. Campaign.md",
     "Archeotech.md",
     "Lore/Lore Index.md",
-    "Patrons/Inquisitor of the Marches.md",
-    "Lore/Xana System/Antioch.md",
-    "02. Warband.md",
-    "Patrons/Gaerhart Family.md",
-    "Patrons/The Beggar Czar.md",
-    "Patrons/Magos of Illumination.md",
-    "Patrons/Corsair Lord.md",
-    "Patrons/Archbishop of the Marches.md",
-    "01. Battle Rules.md",
     "z_assets/Isolde Ratspyke.jpg",
     "z_assets/Archmagos Anaximander.jpg",
-    "Lore/Black Crowns.md",
     "z_assets/Tolumune Gaerhart.jpg",
     "Lore/Xana System",
     "z_assets/Archbishop Severian Malchus.jpg",
@@ -297,8 +299,6 @@
     "z_assets/maada orbital.jpg",
     "z_assets/HIVE Orbital.jpg",
     "z_assets/HIVE Surface.png",
-    "z_assets/HIVE Surface.jpg",
-    "z_assets/Choleria Orbital.jpg",
     "Lore/Habitations",
     "z_assets",
     "Lore"
