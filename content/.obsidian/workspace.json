@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore/Xana System/Konstantin.md",
+                "file": "Lore/Lore Index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Konstantin"
+              "title": "Lore Index"
             }
           }
         ],
@@ -262,6 +262,8 @@
   },
   "active": "6b1dac9dbed6d7e0",
   "lastOpenFiles": [
+    "index.md",
+    "Lore/Xana System/Konstantin.md",
     "Lore/Daemons.md",
     "Lore/Xana System/Maada.md",
     "Lore/Xana System/Phall.md",
@@ -288,8 +290,6 @@
     "Scenarios/The Mark.md",
     "03. Scenarios.md",
     "04. Campaign.md",
-    "Archeotech.md",
-    "Lore/Lore Index.md",
     "z_assets/Isolde Ratspyke.jpg",
     "z_assets/Archmagos Anaximander.jpg",
     "z_assets/Tolumune Gaerhart.jpg",

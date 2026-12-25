@@ -9,21 +9,11 @@ title: Lore Index
 └────────────────────────────────────────┘
 ```
 
-[[Introduction to the Setting]] · [[Iron Marches]] · [[Bastion]]
+[[Introduction to the Setting]] is here again, a basic intro I HOPE can give an overview. [[Bastion]] is about the vast human civilization that ALL of this shit is encompassed. [[Iron Marches]] is the isolated system all the stories will take part in, far away from the action
 
-[[#-- Bastion Atlas --|Bastion Atlas]] · [[#-- Government --|Government]] · [[#-- Military --|Military]] · [[#-- Faith --|Faith]] · [[#-- Technology & Travel --|Technology & Travel]] · [[#-- The Wierd --|The Wierd]] · [[#-- Reference --|Reference]]
+**Browse by subject**
 
-##### -- Bastion Atlas --
-
-**Xana System**
-
-- **Inner Ring** · [[Lore/Xana System/Ibadi|Ibadi]] · [[Lore/Xana System/Gheistos|Gheistos]] · [[Lore/Xana System/Maada|Maada]]
-- **Axial Ring** · [[Lore/Xana System/Phall|Phall]] · [[Lore/Xana System/Duvall|Duvall]] · [[Lore/Xana System/Trebizond|Trebizond]]
-- **North Ring** · [[Lore/Xana System/Tsagualsa|Tsagualsa]] · [[Lore/Xana System/Tetehuekan|Tetehuekan]] · [[Lore/Xana System/Sarsota|Sarsota]] · [[Lore/Xana System/Blackwater|Blackwater]]
-- **Orientus Ring** · [[Lore/Xana System/Ursh|Ursh]] · [[Lore/Xana System/Konstantin|Konstantin]] · [[Lore/Xana System/Zageshe|Zageshe]] · [[Lore/Xana System/Wyldwood|Wyldwood]]
-- **Far Ring** · [[Lore/Xana System/Brimstone|Brimstone]] · [[Lore/Xana System/Antioch|Antioch]]
-
-**Urs Sector** · [[HIVE]] · [[Choleria]]
+[[#-- Government --|Government]] · [[#-- Military --|Military]] · [[#-- Faith --|Faith]] · [[#-- Technology & Travel --|Technology & Travel]] · [[#-- The Wierd --|The Wierd]] · [[#-- Reference --|Reference]] · [[#-- Bastion Atlas --|Bastion Atlas]]
 
 ##### -- Government --
 
@@ -50,3 +40,15 @@ title: Lore Index
 ##### -- Reference --
 
 [[Currency & Chits]] · [[Time & The Hivian Calendar|Hivian Calendar]] · [[World Classification]]
+
+##### -- Bastion Atlas --
+
+**Xana System**
+
+- **Inner Ring** · [[Lore/Xana System/Ibadi|Ibadi]] · [[Lore/Xana System/Gheistos|Gheistos]] · [[Lore/Xana System/Maada|Maada]]
+- **Axial Ring** · [[Lore/Xana System/Phall|Phall]] · [[Lore/Xana System/Duvall|Duvall]] · [[Lore/Xana System/Trebizond|Trebizond]]
+- **North Ring** · [[Lore/Xana System/Tsagualsa|Tsagualsa]] · [[Lore/Xana System/Tetehuekan|Tetehuekan]] · [[Lore/Xana System/Sarsota|Sarsota]] · [[Lore/Xana System/Blackwater|Blackwater]]
+- **Orientus Ring** · [[Lore/Xana System/Ursh|Ursh]] · [[Lore/Xana System/Konstantin|Konstantin]] · [[Lore/Xana System/Zageshe|Zageshe]] · [[Lore/Xana System/Wyldwood|Wyldwood]]
+- **Far Ring** · [[Lore/Xana System/Brimstone|Brimstone]] · [[Lore/Xana System/Antioch|Antioch]]
+
+**Urs Sector** · [[HIVE]] · [[Choleria]]
