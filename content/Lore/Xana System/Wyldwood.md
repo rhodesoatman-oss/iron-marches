@@ -2,6 +2,28 @@
 title: Wyldwood
 ---
 
+> [!moon] Wyldwood
+>
+> **Designations** · [[World Classification#Bane World|Bane World]], [[World Classification#Production World|Production World]] (Agriculture, Extraction, Labor)
+>
+> **Orbital position** · Orientus Ring
+>
+> **Climate** · [[World Classification#Cholaric|Cholaric]]
+>
+> **Population** · ~26,000,000
+>
+> **Civilization** · [[World Classification#Industrial|Industrial]]
+>
+> **Czar** · Godfrey Van Aulden
+>
+> **Primary authority** · Priest-Caliph
+>
+> **Primary exports** · Foodstuffs, industrial hardwoods, fuel, labor
+>
+> **Tithe** · [[Tithe#The Colors of the Tithe|White Tithe]]
+>
+> **Void access** · Black Station, Nulburn and Ashwall
+
 **Wyldwood** takes its name from the immense forest that occupies most of the moon's principal continent, surrounded by the strangely colored waters of the Vinegar Sea. The works of Man are confined largely to the southern fifth of the continent, behind a great fortified wall known as the Palisade. Beyond it, the Curtain is thin, and the oppressive influence of the [[The Wierd|Wierd]] upon the wilderness is known to the superstitious and often paranoid inhabitants as the Threwd.
 
 Those who spend too long in the wilderness suffer headaches, despair and eventually madness. Men who lose their minds to the Threwd wander the forest as Broken Men, and even the dead are known to rise as Whytes. In places, the forest itself grows monstrous. These corrupted stretches of woodland, known as Wodes, are distinguished by their crimson leaves, flesh-like bark and trees which bleed when cut. Wodes occasionally appear even among the cultivated lands south of the Palisade.
