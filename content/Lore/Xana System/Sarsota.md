@@ -17,14 +17,14 @@ title: Sarsota
 >
 > ARCHIVE MOUNTED.
 
-{FILE ID}.............. —
+{FILE ID}.............. -
 {SUBJECT}.............. Sarsota
 {DOCUMENT TYPE}........ General Reference
 {CLASSIFICATION}....... Civil Reference
 {SECURITY LEVEL}....... Public
 ```
 
-*[Exterior image — a colossal rusted mining platform adrift in the void, bristling with ancient industrial machinery, salvaged engines and moored corsair vessels.]*
+*[Exterior image - a colossal rusted mining platform adrift in the void, bristling with ancient industrial machinery, salvaged engines and moored corsair vessels.]*
 
 
 
@@ -49,7 +49,7 @@ Deep within the flooded mining works lies the city itself. Colorful lanterns and
 
 
 
-*[Interior image — a dark underground canal city within an ancient mining chamber, illuminated by colorful lanterns, tavern windows and reflected light upon the water. Small boats pass beneath rusted industrial gantries.]*
+*[Interior image - a dark underground canal city within an ancient mining chamber, illuminated by colorful lanterns, tavern windows and reflected light upon the water. Small boats pass beneath rusted industrial gantries.]*
 
 
 
@@ -57,7 +57,7 @@ Much of the wealth that passes through these establishments comes from the spoil
 
 > *Drink up, lads. It was another man's fortune yesterday.*
 >
-> — Sarsotan drinking toast.
+> \- Sarsotan drinking toast.
 
 The promise of such fortunes, and of escape from the authorities of Bastion, draws many to Sarsota. Those who arrive without the protection of a crew are particularly vulnerable to being pressganged aboard a vessel or put to work in the yards. Some seek refuge in the deserted workings beyond the city, where failing life support and the creatures said to inhabit the old Templar machinery make survival precarious.
 
@@ -67,7 +67,7 @@ The lords of the Sultain Corsairs hold territory within Sarsota, though their au
 
 > *No man shall draw upon another within Sarsota, whether he be lord, captain or common hand. Let their quarrel be settled in the void.*
 >
-> — The Corsair Code.
+> \- The Corsair Code.
 
 A man drawing a pistol in a crowded drinking house may find himself beaten to death by its patrons. Beyond Sarsota, the rival fleets are considerably less restrained in the settling of their grievances.
 

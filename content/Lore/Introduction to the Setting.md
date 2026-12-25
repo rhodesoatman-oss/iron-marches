@@ -1,6 +1,6 @@
 # **Introduction to the Setting**
 
-The worlds of Man are many, and none yet know their number. Upon one, whole mountain ranges have been hewn away to house the great engines of mankind; upon others, men still work iron with fire and bellows. There are those born aboard vast voidships, never to see home and hearth — and there are dark stone kingdoms of sword and shield that will never know of the works of Man set amongst our stars. All are part of [[Bastion]], and all are part of the Prime Directive of Man.
+The worlds of Man are many, and none yet know their number. Upon one, whole mountain ranges have been hewn away to house the great engines of mankind; upon others, men still work iron with fire and bellows. There are those born aboard vast voidships, never to see home and hearth - and there are dark stone kingdoms of sword and shield that will never know of the works of Man set amongst our stars. All are part of [[Bastion]], and all are part of the Prime Directive of Man.
 
 
 

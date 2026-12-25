@@ -26,7 +26,7 @@ title: The Tithe
 
 The Tithe is the tribute owed by the worlds of [[Bastion]]. It may be paid in food, fuel, raw materials, manufactured goods or human lives. Some worlds owe entire regiments to Bastion's [[Militant]], whilst others supply the laborers who build its cities, work its factories and crew its ships.
 
-It is the responsibility of every [[Czar]] to see that the Tithe of their fief is paid in full. How they procure it from their subjects is largely their own concern.
+It is the responsibility of every [[Royal Synod#Fiefs and Czars|Czar]] to see that the Tithe of their fief is paid in full. How they procure it from their subjects is largely their own concern.
 
 ## The Ordinariat
 
@@ -58,5 +58,7 @@ A Black Tithe is rarely imposed except as punishment or in times of extraordinar
 The Governor Emeritus of each sector is charged with ensuring that its Czars fulfill their obligations. The collection of tribute may be overseen by one of Bastion's great [[Black Crowns]], with smaller tithe ships carrying goods and laborers to wherever they are required.
 
 The customs surrounding the Tithe vary enormously between worlds. On [[Ibadi]], those chosen by lot compete in the seasonal Triumphs, the losers surrendering their freedom to Bastion. On [[Maada]], slave-catching ships descend upon villages and river barges to seize the people owed by their rulers. Elsewhere, to be chosen for service to Bastion is considered a sacred honor.
+
+Of all that a world can give, Bastion counts the lives of its people among its most precious offerings.
 
 Those taken into slavery by the tithe ships are never seen or heard from again by the people they leave behind.

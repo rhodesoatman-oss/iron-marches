@@ -54,6 +54,4 @@ Against the greatest threats to its worlds, Bastion can call on the [[Sanguine L
 
 Bastion grew along the [[Void Rail|routes]] laid by its Voidbreakers. This still is what connects Bastion and allows its existence, and without them, Bastion could not exist. 
 
-Bastion still sends ships in search of human worlds clustered in sectors. An expedition can arrive after centuries and find people who know the First of the [[Thirteen Pillars]] from [[Black Books]] of their own. *Life is the [[Prime Directive]].* Bastion takes this to mean that the future of humanity is THEIR common undertaking. 
-
-Without technology and faith, the people and spirit of the hundred worlds would be lost, as well - or at least that is the message of this immense ship that humanity sails on. The institutions and actions of Bastion, however cruel or unjustified, are said to be justified by there being no other way forward. This is the Bastion of humanity.
+Bastion still sends its ships in search of the lost peoples of Man. An expedition may voyage for centuries before it comes upon an inhabited world. Yet when its people go ashore, they may hear the First of the [[Thirteen Pillars]] spoken by men whose ancestors never knew Bastion. These men have kept [[Black Books]] of their own, and from them have learned the same words. *Life is the [[Prime Directive]].* From this recognition Bastion takes its charge to gather the scattered worlds of Man.

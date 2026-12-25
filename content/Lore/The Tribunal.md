@@ -33,7 +33,7 @@ Appointments are governed by ancient precedent, political agreements and a vote 
 
 ## **Authority**
 
-Each of the Twelve possesses extraordinary authority throughout Bastion. They may revoke the fiefs of Czars, appoint governors, requisition armies and issue decrees binding upon the worlds of Bastion. Individual Inquisitors also possess a comparable remit, though few command the wealth, prestige or political influence of a member of the Tribunal.
+Each of the Twelve possesses extraordinary authority throughout Bastion. They may revoke the fiefs of [[Royal Synod#Fiefs and Czars|Czars]], appoint governors, requisition armies and issue decrees binding upon the worlds of Bastion. Individual Inquisitors also possess a comparable remit, though few command the wealth, prestige or political influence of a member of the Tribunal.
 
 
 

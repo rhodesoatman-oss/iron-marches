@@ -18,14 +18,14 @@ title: Phall
 >
 > ARCHIVE MOUNTED.
 
-{FILE ID}.............. —
+{FILE ID}.............. -
 {SUBJECT}.............. Phall
 {DOCUMENT TYPE}........ General Reference
 {CLASSIFICATION}....... Civil Reference
 {SECURITY LEVEL}....... Public
 ```
 
-*[Orbital image — an asteroid almost entirely engulfed by a colossal industrial hive, crowned by spires and surrounded by enormous void receiving docks.]*
+*[Orbital image - an asteroid almost entirely engulfed by a colossal industrial hive, crowned by spires and surrounded by enormous void receiving docks.]*
 
 
 
@@ -47,7 +47,7 @@ The highest spires belong to the royal families, whose estates boast gardens of 
 
 
 
-*[Street-level image — overcrowded industrial streets beneath layers of habitation, iron walkways, exposed pipes and hanging cables. Workers pass the railing of a colossal heat sink shaft.]*
+*[Street-level image - overcrowded industrial streets beneath layers of habitation, iron walkways, exposed pipes and hanging cables. Workers pass the railing of a colossal heat sink shaft.]*
 
 
 
@@ -59,7 +59,7 @@ People from every moon of the Marches live on Phall. Entire neighborhoods preser
 
 > *They'll dock your last pay for the coffin.*
 >
-> — Common Phallian saying.
+> \- Common Phallian saying.
 
 #### **-- The Royal Families and Guild Houses --**
 
@@ -87,8 +87,8 @@ Among the cargo received at the docks are the people tithed from the moons. Thos
 
 
 
-*[Receiving docks image — immense freight halls, cargo machinery, chained laborers and crowded slave pens, overseen by Armada provosts as commercial activity continues around them.]*
+*[Receiving docks image - immense freight halls, cargo machinery, chained laborers and crowded slave pens, overseen by Armada provosts as commercial activity continues around them.]*
 
 > *The gentlemen of the spires of Phall are greatly offended by the very notion of keeping slaves. Their servants assure me of this.*
 >
-> — From an outlander's account of Phall.
+> \- From an outlander's account of Phall.

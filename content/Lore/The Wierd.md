@@ -48,7 +48,7 @@ The human soul exists in both Flesh and the Wierd. Upon death it is released fro
 
 God dwells deep Behind the Curtain. Through devotion to the [[Prime Directive|Plan]], the soul may attain the strength to endure the Wierd and reach Him. In Conglomeration with God, Man gains the power to aid the living from beyond the death of his Flesh. Through the Saints, God may even take Flesh among us once more.
 
-The soul is particularly vulnerable in the moments following its release from Flesh. For this reason, Speakers of the [[Church of Holy Flesh|Church of Flesh]] attend the dying with prayer and song, sounding the deathbell to call upon God to receive the departing soul.
+At the hour of death a Speaker of the [[Church of Holy Flesh|Church of Flesh]] sings beside the bed. When the dying draw their last breath, the Speaker sounds the deathbell. Its voice calls upon God to receive the soul as it passes Behind the Curtain, where it is most vulnerable to the things that prey upon the dead.
 
 #### **-- The Thinning of the Curtain --**
 
