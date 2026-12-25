@@ -2,27 +2,18 @@
 title: Iron Marches
 ---
 
+## Setting
+
+This is the **[[Lore/Introduction to the Setting|Introduction to the Setting]]**. S' hopefully gonna teach you what is cool and unique about this sci-fi style world. All of anything i write will be set in the dark and isolated **[[Lore/Iron Marches|Iron Marches]]**, so read that it has cool moons. The **[[Lore/Lore Index|Lore Index]]** should work like a wiki and be categorized and everything, so if yer curious about anything or like reading lore look at that!
+
 ## Wargame
-- [[01. Battle Rules|Battle Rules]]
-- [[02. Warband|Warbands & Patrons]]
-- [[03. Scenarios|Scenarios]]
-- [[04. Campaign|Campaign]]
-- [[05. Battlefield Setup|Battlefield Setup]]
-- [[Keywords|Keywords]]
-- [[Basic Shop|Basic Shop]]
-- [[Smuggler's Shop|Smuggler's Shop]]
+
+- **Play** · [[01. Battle Rules|Battle Rules]] · [[02. Warband|Warbands & Patrons]] · [[03. Scenarios|Scenarios]] · [[04. Campaign|Campaign]] · [[05. Battlefield Setup|Battlefield Setup]]
+- **Reference** · [[Keywords|Keywords]] · [[Basic Shop|Basic Shop]] · [[Smuggler's Shop|Smuggler's Shop]]
 
 ### Patrons
 
-[[Patrons/Archbishop of the Marches|Archbishop of the Marches]] · [[Patrons/Corsair Lord|Corsair Lord]] · [[Patrons/The Beggar Czar|The Beggar Czar]] · [[Patrons/Magos of Illumination|Archmagos of Illumination]]
-
-[[Patrons/Inquisitor of the Marches|Inquisitor of the Marches]]
-
-## Setting
-
-- [[Lore/Iron Marches|Iron Marches]]
-- [[Lore/Bastion|Bastion]]
-- [[Lore/Lore Index|Lore Index]]
+[[Patrons/Archbishop of the Marches|Archbishop of the Marches]] · [[Patrons/Corsair Lord|Corsair Lord]] · [[Patrons/The Beggar Czar|The Beggar Czar]] · [[Patrons/Magos of Illumination|Archmagos of Illumination]] · [[Patrons/Inquisitor of the Marches|Inquisitor of the Marches]]
 
 ## Xana System
 

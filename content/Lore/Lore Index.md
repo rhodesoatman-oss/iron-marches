@@ -9,7 +9,7 @@ title: Lore Index
 └────────────────────────────────────────┘
 ```
 
-[[Iron Marches]] · [[Bastion]]
+[[Introduction to the Setting]] · [[Iron Marches]] · [[Bastion]]
 
 [[#-- Bastion Atlas --|Bastion Atlas]] · [[#-- Government --|Government]] · [[#-- Military --|Military]] · [[#-- Faith --|Faith]] · [[#-- Technology & Travel --|Technology & Travel]] · [[#-- The Wierd --|The Wierd]] · [[#-- Reference --|Reference]]
 
@@ -27,7 +27,7 @@ title: Lore Index
 
 ##### -- Government --
 
-[[Royal Synod]] · [[Tithe|The Tithe]] · [[Tithe#The Ordinariat|The Ordinariat]]
+[[The Tribunal]] · [[Royal Synod]] · [[The Inquisition]] · [[Tithe|The Tithe]] · [[Tithe#The Ordinariat|The Ordinariat]]
 
 ##### -- Military --
 
@@ -41,11 +41,11 @@ title: Lore Index
 
 ##### -- Technology & Travel --
 
-[[Void Rail]] · [[Voidbreakers]]
+[[Void Rail]] · [[Voidbreakers]] · [[Recitants]]
 
 ##### -- The Wierd --
 
-[[The Wierd]]
+[[The Wierd]] · [[Daemons]]
 
 ##### -- Reference --
 
