@@ -1,6 +1,6 @@
 # **Introduction to the Setting**
 
-The worlds of Man are many, and none yet know their number. Upon one, whole mountain ranges have been hewn away to house the great engines of mankind; upon others, men still work iron with fire and bellows. There are those born aboard vast voidships, never to see home and hearth - and there are dark stone kingdoms of sword and shield that will never know of the works of Man set amongst our stars. All are part of [[Bastion]], and all are part of the Prime Directive of Man.
+The worlds of Man are many, and none yet know their number. Upon one, whole mountain ranges have been hewn away to house the great engines of mankind; upon others, men still work iron with fire and bellows. There are those born aboard vast voidships, never to see home and hearth. There are dark stone kingdoms of sword and shield where the Czar still rules from his fathers’ keep, and the only ships in the sky are those that come for the Tithe. All are part of [[Bastion]], and all are part of the Prime Directive of Man.
 
 
 
@@ -16,7 +16,7 @@ From the peasant who gives his sons to the passing [[Tithe|tithe-ships]] of Bast
 
 
 
-The fruits of Conglomeration are all about us. Knowledge once held by a precious few is taught to millions of children. On feast days the streets fill with song, great tables are laid in the halls of the Flesh, and the names of our dead are spoken amongst the living. In our pleasures as much as in our labors we serve the Plan, for it is in our despair that the Heretic finds purchase.
+The fruits of Conglomeration are all about us. Knowledge once held by a precious few is taught to millions of children. In the [[Church of the Machine God|Houses of Comprehension]], we bring the machines we live by and learn to mend them together. On feast days the streets fill with song, great tables are laid in the [[Church of Holy Flesh|halls of the Flesh]], and the names of our dead are spoken amongst the living. In our pleasures as much as in our labors we serve the Plan, for it is in our despair that the Heretic finds purchase.
 
 
 
@@ -24,7 +24,7 @@ It is through the very realm in which the Heretic dwells that the distant worlds
 
 
 
-Here dwell the daemons that trouble our dreams, covet our Flesh and prey upon our dead. In Conglomeration we find the strength to endure the Wierd upon death and join those of our forebears who guide us from Behind the Curtain.
+Here dwell the [[Daemons|daemons]] that trouble our dreams, covet our Flesh and prey upon our dead. In Conglomeration we find the strength to endure the Wierd upon death and join those of our forebears who guide us from Behind the Curtain.
 
 
 
