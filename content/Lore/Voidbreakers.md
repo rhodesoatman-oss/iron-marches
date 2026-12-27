@@ -52,7 +52,7 @@ Sanctioned Wierds search the distant reaches of the void for concentrations of h
 
 Centuries pass between embarkation and landfall. Children born aboard grow old and are buried there, as are their descendants. By the time the docks open, those going ashore have never lived anywhere but the ship.
 
-Voidbreakers carry entire fleets within their docks, with larger warships berthed against their exterior. Eleven Chapters of the [[Void Crusaders]] serve aboard the two vessels, securing their landings and protecting the settlers as they establish themselves upon the newly encountered worlds. Orders of knights descended from these detachments endure long after the Voidbreaker has departed.
+Voidbreakers carry entire fleets within their docks, with larger warships berthed against their exterior. Eleven Chapters of the Void Crusaders serve aboard the two vessels, securing their landings and protecting the settlers as they establish themselves upon the newly encountered worlds. Orders of knights descended from these detachments endure long after the Voidbreaker has departed.
 
 Millions go ashore to establish the institutions of Bastion and construct a terminus for the Void Rail. Once the line opens, preparations begin for another pilgrimage.
 

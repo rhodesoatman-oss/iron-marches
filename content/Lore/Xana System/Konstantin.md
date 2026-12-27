@@ -53,7 +53,7 @@ title: Konstantin
 
 Once second only to [[Duvall]] in the wealth it yielded to Bastion, Konstantin is today an impoverished agricultural world. Its seemingly endless steppes are littered with the rusting remains of great extraction engines, abandoned settlements and solitary churches. Little remains of the immense grey-pine forests which once covered much of the moon.
 
-Konstantin's mineral wealth attracted considerable interest from [[Thule]], particularly following the discovery of trace deposits of [[Melanchite]]. The pursuit of this exceedingly valuable metal saw entire forests felled and vast stretches of the moon excavated over successive centuries. As the mines exhausted the last of the known deposits, the Thulians gradually withdrew their operations from Konstantin, leaving much of its industrial infrastructure to rust.
+Konstantin's mineral wealth attracted considerable interest from Thule, particularly following the discovery of trace deposits of Melanchite. The pursuit of this exceedingly valuable metal saw entire forests felled and vast stretches of the moon excavated over successive centuries. As the mines exhausted the last of the known deposits, the Thulians gradually withdrew their operations from Konstantin, leaving much of its industrial infrastructure to rust.
 
 Much of the old industrial railway network remains operational. Travelers arriving in Velamentov pass through enormous rail yards, beneath disused smokestacks and between largely vacant concrete housing blocks. The city's gilded church domes remain remarkably well maintained.
 

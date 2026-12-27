@@ -23,7 +23,7 @@ Appointments are governed by ancient precedent, political agreements and a vote 
 | Lord Militant               | [[Militant]]                             |
 | High Lord Inquisitor        | [[The Inquisition]]                      |
 | Tech-Messiah of Efficiency  | [[Tithe#The Ordinariat\|The Ordinariat]] |
-| Dragon Lord                 | [[Iron Drakes]]                          |
+| Dragon Lord                 | Iron Drakes                          |
 | Head of the Communarus      | [[Recitants]]                            |
 | Lord Plebian                | Representative of the common people      |
 | Merchant Lord of Archaos    | Interstellar commerce                    |

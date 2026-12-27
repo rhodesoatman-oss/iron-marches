@@ -57,7 +57,7 @@ Speakers tend the dying with prayer and song. A small bell is rung beside the dy
 > 
 > \- Deathbell inscription
 
-**Chiurgions** are ordained healers trained on the cathedral worlds of the [[Sanctum Sector]]. They take on operations, difficult births, and illnesses ordinary Speakers cannot treat.
+**Chiurgions** are ordained healers trained on the cathedral worlds of the Sanctum Sector. They take on operations, difficult births, and illnesses ordinary Speakers cannot treat.
 
 A **Bishop** may oversee a temple, a hospital, or a pilgrimage. An **Archbishop** oversees several houses across a region, a world, or a sector.
 

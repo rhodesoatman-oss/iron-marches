@@ -40,7 +40,7 @@ Ozmerdus of [[Choleria]] devised the Void Rail in 0.312 from knowledge recovered
 
 Only two vessels in the service of Bastion are capable of laying Void Rail: the [[Voidbreakers]] *Spark of Comprehension* and *Directed Motion*.
 
-Sanctioned Wierds survey the distant reaches of space for concentrations of human habitation, seeking worlds that would take tens of thousands of years to reach aboard conventional voidships. Even aboard a Voidbreaker these voyages take millennia. Whole generations of settlers are born and buried aboard these continental vessels, accompanied by almost the entire Legion of [[Void Crusaders]], charged with their defense.
+Sanctioned Wierds survey the distant reaches of space for concentrations of human habitation, seeking worlds that would take tens of thousands of years to reach aboard conventional voidships. Even aboard a Voidbreaker these voyages take millennia. Whole generations of settlers are born and buried aboard these continental vessels, accompanied by almost the entire Legion of Void Crusaders, charged with their defense.
 
 Immense, jointed arms of black steel trail behind each Voidbreaker. When unfurled, they curl towards one another to contain a singularity. As the vessel advances, the singularity cuts a passage through the Curtain separating material space from the [[The Wierd|Wierd]]. Through this passage, trains cross in days the distances that took the Voidbreaker centuries to traverse.
 
@@ -50,7 +50,7 @@ Before trains can travel a newly laid line, a terminus must be constructed at it
 
 Great orbital rings accelerate departing trains and decelerate those arriving, drawing their power from stations the size of cities built near dense stars.
 
-Worlds served by these rings are designated [[World Classification#Gate World|Gate Worlds]]. [[Nox]] is the railhead for the Iron Marches, beyond which ships continue under their own power via [[Maktoura]].
+Worlds served by these rings are designated [[World Classification#Gate World|Gate Worlds]]. [[Nox]] is the railhead for the Iron Marches, beyond which ships continue under their own power via Maktoura.
 
 #### **-- Crossing --**
 

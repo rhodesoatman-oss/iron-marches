@@ -21,10 +21,10 @@ All Void Rail traffic between the inner sectors and the frontier passes through 
 
 | Destination                 | Passage |
 | --------------------------- | ------- |
-| [[Dacia Sector\|Dacia]]     | 3 days  |
-| [[Thule]]                   | 2 days  |
-| [[Elyse Sector\|Arnor]]     | 3 days  |
-| [[Caliban Sector\|Cargath]] | 5 days  |
+| Dacia     | 3 days  |
+| Thule                   | 2 days  |
+| Arnor     | 3 days  |
+| Cargath | 5 days  |
 | [[HIVE]] via Dacia          | 5 days  |
 
 **Void passage**
@@ -91,7 +91,7 @@ The Templars seeded the moons of Xana with human populations and cultivated dist
 - **Orientus Ring** · [[Ursh]], [[Konstantin]], [[Zageshe]], [[Wyldwood]]
 - **Far Ring** · [[Brimstone]], [[Antioch]]
 
-Beyond Xana lies [[Utumno]], the Purple Watcher, the last known planet before the Deep Void.
+Beyond Xana lies Utumno, the Purple Watcher, the last known planet before the Deep Void.
 
 #### **-- Incorporation into Bastion --**
 
@@ -111,4 +111,4 @@ Many of the old ruling dynasties have been stripped of their estates and offices
 
 
 
-The [[Iron Drakes]] maintain a considerable presence in Nocturnus, where remnants of the rebellion have yet to be extinguished.
+The Iron Drakes maintain a considerable presence in Nocturnus, where remnants of the rebellion have yet to be extinguished.

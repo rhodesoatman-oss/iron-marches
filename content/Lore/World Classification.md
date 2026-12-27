@@ -60,7 +60,7 @@ A world situated at the outer reaches of established Bastion civilization.
 
 ### Eden World
 
-A world whose natural environment is subject to deliberate preservation. The designation derives from [[Eden]].
+A world whose natural environment is subject to deliberate preservation. The designation derives from Eden.
 
 ### Sealed World
 

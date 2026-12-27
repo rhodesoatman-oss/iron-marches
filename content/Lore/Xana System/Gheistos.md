@@ -53,4 +53,4 @@ Beyond the halls accessible to pilgrims lie the guarded archives, workshops and 
 
 Archmagos Anaximander of the Order of Illumination governs Gheistos independently of the [[Royal Synod]] at [[Phall]]. The Order of Comprehension oversees much of its teaching and scholarship, while Illumination and Conglomeration command considerable political influence within the Marches.
 
-Much of the Church's scholarship concerns the Fall and the lost purpose for which the Templars settled the moons of Xana. Its clergy employ [[Ratcatchers]] to recover machinery, records and artifacts from the ruins scattered throughout the system. The rights to excavate these sites and claim the works of the Templars are a frequent source of contention between the Church and the Royal Synod.
+Much of the Church's scholarship concerns the Fall and the lost purpose for which the Templars settled the moons of Xana. Its clergy employ Ratcatchers to recover machinery, records and artifacts from the ruins scattered throughout the system. The rights to excavate these sites and claim the works of the Templars are a frequent source of contention between the Church and the Royal Synod.

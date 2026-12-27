@@ -21,7 +21,7 @@
 
 ```
 
-The Black Books are the center of all human knowledge and the bedrock of faith. On every human world Bastion has recontacted, people drew the knowledge they built their civilizations on from these ancient databases. The black cubes and monoliths predate the empire and every one of them seems to have once held the same immense horde of knowledge. Every Book's data has been hurt and corrupted by time, and what can still be read differs from one Book to the next. The core is never corrupted, and is the heart of what makes our society. It holds [[Languages|High Cant]] and the First Pillar.
+The Black Books are the center of all human knowledge and the bedrock of faith. On every human world Bastion has recontacted, people drew the knowledge they built their civilizations on from these ancient databases. The black cubes and monoliths predate the empire and every one of them seems to have once held the same immense horde of knowledge. Every Book's data has been hurt and corrupted by time, and what can still be read differs from one Book to the next. The core is never corrupted, and is the heart of what makes our society. It holds [[Language|High Cant]] and the First Pillar.
 
 *Life is the Prime Directive.*
 

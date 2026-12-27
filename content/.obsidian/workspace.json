@@ -260,8 +260,12 @@
       "obsidian-local-images-plus:Local Images Plus  0.20.6\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "6b1dac9dbed6d7e0",
+  "active": "b384086823e34334",
   "lastOpenFiles": [
+    "Lore/Language.md",
+    "Lore/Sanguinary Code.md",
+    "Lore/Sanguine Legions.md",
+    "z_assets/sanguine-legions.png",
     "index.md",
     "Lore/Xana System/Konstantin.md",
     "Lore/Daemons.md",
@@ -287,9 +291,6 @@
     "Lore/Void Rail.md",
     "Lore/Bastion Army.md",
     "Lore/Xana System/Blackwater.md",
-    "Scenarios/The Mark.md",
-    "03. Scenarios.md",
-    "04. Campaign.md",
     "z_assets/Isolde Ratspyke.jpg",
     "z_assets/Archmagos Anaximander.jpg",
     "z_assets/Tolumune Gaerhart.jpg",
@@ -298,7 +299,6 @@
     "z_assets/Choleria Surface.jpg",
     "z_assets/maada orbital.jpg",
     "z_assets/HIVE Orbital.jpg",
-    "z_assets/HIVE Surface.png",
     "Lore/Habitations",
     "z_assets",
     "Lore"

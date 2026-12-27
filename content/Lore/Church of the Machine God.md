@@ -72,11 +72,11 @@ An Order’s checkers mark its people and their work.
 | Order              | Focus                                                                             | Checkers                | Badge                               | Planefactorum                             |
 | ------------------ | --------------------------------------------------------------------------------- | ----------------------- | ----------------------------------- | ----------------------------------------- |
 | **Comprehension**  | Doctrine, education and theological understanding of the Prime Directive.         | Black and white         | An open book                        | [[Choleria]]                              |
-| **Illumination**   | Recovery of lost Comprehension, archeotech and the works of ancient Man.          | Deep blue and white     | A lamp with its shutter open        | [[Ithkos]]                                |
-| **Conglomeration** | The union of Man and his creations through cybernetics and automata.              | Black and metallic grey | A steel hand bearing an eye         | [[Thule]]                                 |
-| **Efficiency**     | Administration, logistics and the direction of humanity’s labor towards the Plan. | Black and verdigris     | Three arrows passing through a gate | [[Sanctum Sector#Mordenkein\|Mordenkein]] |
-| **Sentience**      | The improvement of Flesh through biology, genetic manipulation and augmentation.  | Deep red and verdigris  | A white vertebra                    | [[Cerbnograd]]                            |
-| **Motion**         | Invention, engineering and the advancement of humanity through its works.         | Yellow and green        | A radiant axle                      | [[Ozmerdus]]                              |
+| **Illumination**   | Recovery of lost Comprehension, archeotech and the works of ancient Man.          | Deep blue and white     | A lamp with its shutter open        | Ithkos                                |
+| **Conglomeration** | The union of Man and his creations through cybernetics and automata.              | Black and metallic grey | A steel hand bearing an eye         | Thule                                 |
+| **Efficiency**     | Administration, logistics and the direction of humanity’s labor towards the Plan. | Black and verdigris     | Three arrows passing through a gate | Mordenkein |
+| **Sentience**      | The improvement of Flesh through biology, genetic manipulation and augmentation.  | Deep red and verdigris  | A white vertebra                    | Cerbnograd                            |
+| **Motion**         | Invention, engineering and the advancement of humanity through its works.         | Yellow and green        | A radiant axle                      | Ozmerdus                              |
 
 The Orders compete for archeotech, industrial contracts and new inventions, and guard much of their Comprehension from one another. What constitutes Tech Heresy can differ considerably between Orders.
 

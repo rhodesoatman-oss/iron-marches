@@ -37,7 +37,7 @@ title: Choleria
 >
 > |              | |
 > | ------------ | --- |
-> | Sector       | [[Urs Sector]] |
+> | Sector       | Urs Sector |
 > | Star         | Soghrum |
 > | Civilization | [[World Classification#Civilized\|Civilized]] |
 > | Designation  | [[World Classification#Planefactorum\|Planefactorum]], [[World Classification#Gate World\|Gate World]] |

@@ -37,7 +37,7 @@ title: HIVE
 >
 > |              |                                                                               |
 > | ------------ | ----------------------------------------------------------------------------- |
-> | Sector       | [[Urs Sector]]                                                                |
+> | Sector       | Urs Sector                                                                |
 > | Star         | Urs                                                                           |
 > | Civilization | [[World Classification#Civilized\|Civilized]]                                 |
 > | Designation  | [[World Classification#Hive World\|Hive World]], [[World Classification#Gate World\|Gate World]] |
