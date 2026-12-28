@@ -4,81 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "32f1bf5dce293025",
+        "id": "b6ed64e4d670d082",
         "type": "tabs",
         "children": [
           {
-            "id": "0612b220dc42cb32",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "ee3b854c0c8161ab",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "c1e439a795c7595b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lore/Bastion.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Bastion"
-            }
-          },
-          {
-            "id": "576a1c4f8fba48ac",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lore/Technochurch.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Technochurch"
-            }
-          },
-          {
-            "id": "45ff391bb03a8bab",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "04. Campaign.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "04. Campaign"
-            }
-          },
-          {
-            "id": "6b1dac9dbed6d7e0",
+            "id": "5673202f6523399a",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -91,8 +21,7 @@
               "title": "Introduction to the Setting"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "vertical"
@@ -260,8 +189,16 @@
       "obsidian-local-images-plus:Local Images Plus  0.20.6\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "6b1dac9dbed6d7e0",
+  "active": "5673202f6523399a",
   "lastOpenFiles": [
+    "Lore/HIVE.md",
+    "Lore/Daemons.md",
+    "Lore/Currency & Chits.md",
+    "Lore/Church of the Machine God.md",
+    "Lore/Church of Holy Flesh.md",
+    "Lore/Bastion.md",
+    "Lore/The Weird.md",
+    "Lore/Introduction to the Setting.md",
     "Lore/Lore Index.md",
     "Lore/Language.md",
     "Lore/Sanguinary Code.md",
@@ -269,7 +206,6 @@
     "z_assets/sanguine-legions.png",
     "index.md",
     "Lore/Xana System/Konstantin.md",
-    "Lore/Daemons.md",
     "Lore/Xana System/Maada.md",
     "Lore/Xana System/Phall.md",
     "Lore/Xana System/Sarsota.md",
@@ -281,16 +217,9 @@
     "Lore/Xana System/Zageshe.md",
     "z_assets/Zageshe Surface.jpg",
     "z_assets/Zageshe Orbital.jpg",
-    "Lore/Church of Holy Flesh.md",
-    "Lore/The Wierd.md",
     "Lore/Voidbreakers.md",
-    "Lore/Church of the Machine God.md",
     "Lore/Technochurch.md",
     "Lore/Prime Directive.md",
-    "Lore/Thirteen Pillars.md",
-    "Lore/Bastion.md",
-    "Lore/Void Rail.md",
-    "Lore/Bastion Army.md",
     "z_assets/Isolde Ratspyke.jpg",
     "z_assets/Archmagos Anaximander.jpg",
     "z_assets/Tolumune Gaerhart.jpg",

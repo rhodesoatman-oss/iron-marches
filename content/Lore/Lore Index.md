@@ -35,7 +35,7 @@ title: Lore Index
 
 ##### -- The Wierd --
 
-[[The Wierd]] · [[Daemons]]
+[[The Weird]] · [[Daemons]]
 
 ##### -- Reference --
 

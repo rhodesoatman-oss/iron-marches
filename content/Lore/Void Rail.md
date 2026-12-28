@@ -32,7 +32,7 @@ title: Void Rail
 {CHECKSUM}............. <0xXXXXXXXXXXXXXXXXXXXX>
 ```
 
-The **Void Rail** is a network of passages cut through the [[The Wierd|Wierd]], along which immense trains carry people, freight and entire voidships between the distant star systems of Bastion.
+The **Void Rail** is a network of passages cut through the [[The Weird|Wierd]], along which immense trains carry people, freight and entire voidships between the distant star systems of Bastion.
 
 Ozmerdus of [[Choleria]] devised the Void Rail in 0.312 from knowledge recovered from the HIVE Monolith. The first train reached [[HIVE]] in 0.387, reducing a crossing of nearly seventy years to mere minutes.
 
@@ -42,7 +42,7 @@ Only two vessels in the service of Bastion are capable of laying Void Rail: the 
 
 Sanctioned Wierds survey the distant reaches of space for concentrations of human habitation, seeking worlds that would take tens of thousands of years to reach aboard conventional voidships. Even aboard a Voidbreaker these voyages take millennia. Whole generations of settlers are born and buried aboard these continental vessels, accompanied by almost the entire Legion of Void Crusaders, charged with their defense.
 
-Immense, jointed arms of black steel trail behind each Voidbreaker. When unfurled, they curl towards one another to contain a singularity. As the vessel advances, the singularity cuts a passage through the Curtain separating material space from the [[The Wierd|Wierd]]. Through this passage, trains cross in days the distances that took the Voidbreaker centuries to traverse.
+Immense, jointed arms of black steel trail behind each Voidbreaker. When unfurled, they curl towards one another to contain a singularity. As the vessel advances, the singularity cuts a passage through the Curtain separating material space from the [[The Weird|Wierd]]. Through this passage, trains cross in days the distances that took the Voidbreaker centuries to traverse.
 
 #### **-- Gates --**
 

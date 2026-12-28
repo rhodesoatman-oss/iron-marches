@@ -20,7 +20,7 @@ The fruits of Conglomeration are all about us. Knowledge once held by a precious
 
 
 
-It is through the very realm in which the Heretic dwells that the distant worlds of Man have been brought together. The great trains of the [[Void Rail]] pass Behind the Curtain, through the ever-shifting realm of human souls and nightmares known as the [[The Wierd|Wierd]], making in days journeys that would otherwise take millennia.
+It is through the very realm in which the Heretic dwells that the distant worlds of Man have been brought together. The great trains of the [[Void Rail]] pass Behind the Curtain, through the ever-shifting realm of human souls and nightmares known as the [[The Weird|Wierd]], making in days journeys that would otherwise take millennia.
 
 
 

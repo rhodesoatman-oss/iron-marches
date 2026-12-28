@@ -64,7 +64,7 @@ A world whose natural environment is subject to deliberate preservation. The des
 
 ### Sealed World
 
-A world placed under interdiction, also commonly referred to as a Forbidden World. This designation includes worlds lost to the [[The Wierd|Weird]].
+A world placed under interdiction, also commonly referred to as a Forbidden World. This designation includes worlds lost to the [[The Weird|Weird]].
 
 ### Dead World
 

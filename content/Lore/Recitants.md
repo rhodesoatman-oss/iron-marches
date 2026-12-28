@@ -40,7 +40,7 @@ Their service is overseen by the Communarus, whose head currently holds a seat u
 
 #### **-- The Flesh --**
 
-To withstand continual exposure to the [[The Wierd|Wierd]], Recitants undergo carefully directed mutation. Their mature bodies resemble grotesquely overgrown infants, with vestigial limbs, distended ribcages and enormous heads and throats. Swollen folds of pale Flesh obscure their eyes and noses. They spend their lives suspended in tanks of amber fluid.
+To withstand continual exposure to the [[The Weird|Wierd]], Recitants undergo carefully directed mutation. Their mature bodies resemble grotesquely overgrown infants, with vestigial limbs, distended ribcages and enormous heads and throats. Swollen folds of pale Flesh obscure their eyes and noses. They spend their lives suspended in tanks of amber fluid.
 
 
 

@@ -29,11 +29,11 @@
 {CHECKSUM}............. <0xXXXXXXXXXXXXXXXXXXXX>
 ```
 
-The daemons of the [[The Wierd|Wierd]] are the souls of the damned, grown monstrous through the consumption of their fellow dead. Countless souls have been devoured by the greatest among them, yet it is the Flesh of the living that they covet. In Flesh they may indulge once more in the very evils that damned them.
+The daemons of the [[The Weird|weird]] are the souls of the damned, grown monstrous through the consumption of their fellow dead. Countless souls have been devoured by the greatest among them, yet it is the Flesh of the living that they covet. In Flesh they may indulge once more in the very evils that damned them.
 
 
 
-Some theologians regard the daemons of the Wierd as the servants of the **Heretic Behind the Curtain**, while others hold them to be His innumerable aspects.
+Some theologians regard the daemons of the weird as the servants of the **Heretic Behind the Curtain**, while others hold them to be His innumerable aspects.
 
 #### **-- Daemonic Influence --**
 

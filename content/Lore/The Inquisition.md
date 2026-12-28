@@ -60,7 +60,7 @@ They are often divided over the very nature of the Plan itself. Where one Inquis
 
 #### **-- Heresy and the Wierd --**
 
-Among the foremost duties of the Inquisition is the destruction of [[Daemons]] and the persecution of those who commune with the [[The Wierd|Wierd]]. Though all Inquisitors pursue such heresies, those who devote themselves particularly to this work are commonly known as **witchhunters**.
+Among the foremost duties of the Inquisition is the destruction of [[Daemons]] and the persecution of those who commune with the [[The Weird|Wierd]]. Though all Inquisitors pursue such heresies, those who devote themselves particularly to this work are commonly known as **witchhunters**.
 
 
 

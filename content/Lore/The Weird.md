@@ -18,7 +18,7 @@ title: The Wierd
 > ARCHIVE MOUNTED.
 
 {FILE ID}.............. BX-XXX
-{SUBJECT}.............. The Wierd
+{SUBJECT}.............. The wierd
 {DOCUMENT TYPE}........ General Reference
 {CLASSIFICATION}....... Civil Reference
 {SECURITY LEVEL}....... Public
@@ -32,9 +32,9 @@ title: The Wierd
 {CHECKSUM}............. <0xXXXXXXXXXXXXXXXXXXXX>
 ```
 
-The **Wierd** is a realm of thought and spirit which exists alongside the material universe, unbound by the laws of time and matter. The division between these two realms is known as the **Curtain**, though its nature remains the subject of religious and scholarly dispute.
+The **wierd** is a realm of thought and spirit which exists alongside the material universe, unbound by the laws of time and matter. The division between these two realms is known as the **Curtain**, though its nature remains the subject of religious and scholarly dispute.
 
-The immeasurable expanses of the Wierd are in perpetual turmoil. Whole landscapes take form and dissolve, and neither the size nor shape of its inhabitants is subject to the laws of the material world.
+The immeasurable expanses of the wierd are in perpetual turmoil. Whole landscapes take form and dissolve, and neither the size nor shape of any matter within is subject to the laws of the material world.
 
 Through the power of God, the dreams and beliefs of Man take form in the Wierd. Places which have long since vanished from the material world endure Behind the Curtain, as do those which have existed for generations only in the imagination of Man.
 
@@ -52,7 +52,7 @@ At the hour of death a Speaker of the [[Church of Holy Flesh|Church of Flesh]] s
 
 #### **-- The Thinning of the Curtain --**
 
-The influence of the Wierd upon the material world varies from place to place and over time. Its ebb and flow is commonly called the **Weirdtide**.
+The influence of the Wierd upon the material world varies from place to place and over time. Its ebb and flow is commonly called the **wierdtide**.
 
 Where the Curtain is thin, disturbances of sleep, madness and unnatural alterations to the Flesh become increasingly common. Daemons may torment the living through their dreams and visions, or possess their Flesh, driving the soul from its own body. More terrible still are manifestations, in which daemons pass bodily through the Curtain and bring ruin upon the works of Man. Such manifestations can leave unnatural creatures and mutations in their wake.
 
