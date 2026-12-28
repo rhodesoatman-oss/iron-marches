@@ -12,11 +12,11 @@ Man is divine in Conglomeration. Through the teachings of one another, the Compr
 
 
 
-From the peasant who gives his sons to the passing [[Tithe|tithe-ships]] of Bastion to the artificer who labors his whole life upon a single great engine, each man has his part in the Plan. Few will live to see the completion of their labors, just as few know the names of the dead whose labors sustain them.
+From the peasant who gives his sons to the passing [[Tithe|tithe-ships]] of Bastion to the artificer who labors his whole life upon a single great engine, each man has a part in the Plan. We are not individuals in the Prime Directive, and God's works will streach out much past our contributions.
 
 
 
-The fruits of Conglomeration are all about us. Knowledge once held by a precious few is taught to millions of children. In the [[Church of the Machine God|Houses of Comprehension]], we bring the machines we live by and learn to mend them together. On feast days the streets fill with song, great tables are laid in the [[Church of Holy Flesh|halls of the Flesh]], and the names of our dead are spoken amongst the living. In our pleasures as much as in our labors we serve the Plan, for it is in our despair that the Heretic finds purchase.
+The fruits of Conglomeration are all about us. Knowledge once held by a precious few is taught to every child of Bastion. In the [[Church of the Machine God|Houses of Comprehension]], we bring our holy machines and fix them with ritual and knowldege from our. On feast days the streets fill with song, great tables are laid in the [[Church of Holy Flesh|halls of the Flesh]], and the names of our dead are spoken amongst the living. In our pleasures as much as in our labors we serve the Plan, for it is in our despair that the Heretic finds purchase.
 
 
 

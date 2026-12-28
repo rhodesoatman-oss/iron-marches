@@ -52,6 +52,6 @@ Against the greatest threats to its worlds, Bastion can call on the [[Sanguine L
 
 ##### -- Eternal Purpose --
 
-Bastion grew along the [[Void Rail|routes]] laid by its Voidbreakers. This still is what connects Bastion and allows its existence, and without them, Bastion could not exist. 
+Bastion grew along the [[Void Rail|routes]] laid by its Voidbreakers. Without those routes, Bastion could not exist.
 
 Bastion still sends its ships in search of the lost peoples of Man. An expedition may voyage for centuries before it comes upon an inhabited world. Yet when its people go ashore, they may hear the First of the [[Thirteen Pillars]] spoken by men whose ancestors never knew Bastion. These men have kept [[Black Books]] of their own, and from them have learned the same words. *Life is the [[Prime Directive]].* From this recognition Bastion takes its charge to gather the scattered worlds of Man.
