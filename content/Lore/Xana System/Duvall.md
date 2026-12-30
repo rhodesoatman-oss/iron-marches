@@ -37,7 +37,7 @@ title: Duvall
 > 
 > **Designations** · [[World Classification#Production World|Production World]] (Extraction, Labor)
 > 
-> **Orbital position** · Axial Ring
+> **Orbital position** · [[Lore/Xana System/index#The Axial Ring|Axial Ring]], III
 > 
 > **Climate** · [[World Classification#Vernal|Vernal]] - Rain-soaked crags, barren hills, muddy valleys and Dire Brambles
 > 

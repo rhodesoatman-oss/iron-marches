@@ -30,7 +30,7 @@ title: Sarsota
 
 **Sector / System** · [[Nocturnus Sector]] / Xana System\
 **Body** · Templar mining platform\
-**Location** · Mobile, outer reaches of the North Ring, principally along the Backchannel between [[Blackwater]] and [[Tetehuekan]]\
+**Location** · Mobile, outer reaches of the [[Lore/Xana System/index#The North Ring|North Ring]], principally along the Backchannel between [[Blackwater]] and [[Tetehuekan]]\
 **Population** · \~500,000 (estimated)\
 **Jurisdiction** · Outside Bastion administration\
 **Authority** · Sultain Corsairs
@@ -65,7 +65,7 @@ The promise of such fortunes, and of escape from the authorities of Bastion, dra
 
 The lords of the Sultain Corsairs hold territory within Sarsota, though their authority depends largely upon the strength of their fleets and the loyalty of their crews. There is no common government or police force, but even the most powerful lords are expected to observe the Code.
 
-> *No man shall draw upon another within Sarsota, whether he be lord, captain or common hand. Let their quarrel be settled in the void.*
+> *None shall draw upon another within Sarsota, whether lord, captain or common hand. Let their quarrel be settled in the void.*
 >
 > \- The Corsair Code.
 

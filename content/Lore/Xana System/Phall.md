@@ -33,7 +33,7 @@ title: Phall
 **Body** · Asteroid\
 **Designation** · Hive City\
 **Civilization** · Civilized\
-**Location** · Between [[Maada]] and [[Duvall]]\
+**Location** · [[Lore/Xana System/index#The Axial Ring|Axial Ring]], between [[Maada]] and [[Duvall]]\
 **Population** · \~300,000,000\
 **Jurisdiction** · Royal Synod
 

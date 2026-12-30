@@ -43,7 +43,7 @@ title: Lore Index
 
 ##### -- Bastion Atlas --
 
-**Xana System**
+**[[Lore/Xana System/index|Xana System]]**
 
 - **Inner Ring** · [[Lore/Xana System/Ibadi|Ibadi]] · [[Lore/Xana System/Gheistos|Gheistos]] · [[Lore/Xana System/Maada|Maada]]
 - **Axial Ring** · [[Lore/Xana System/Phall|Phall]] · [[Lore/Xana System/Duvall|Duvall]] · [[Lore/Xana System/Trebizond|Trebizond]]

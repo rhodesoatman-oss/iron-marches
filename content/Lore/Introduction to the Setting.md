@@ -1,6 +1,6 @@
 # **Introduction to the Setting**
 
-The worlds of Man are many, and none yet know their number. Upon one, whole mountain ranges have been hewn away to house the great engines of mankind; upon others, men still work iron with fire and bellows. There are those born aboard vast voidships, never to see home and hearth. There are dark stone kingdoms of sword and shield where the Czar still rules from his fathers’ keep, and the only ships in the sky are those that come for the Tithe. All are part of [[Bastion]], and all are part of the Prime Directive of Man.
+The worlds of Man are many, and none yet know their number. Upon one, whole mountain ranges have been hewn away to house the great engines of mankind; upon others, smiths still work iron with fire and bellows. There are those born aboard vast voidships, never to see home and hearth. There are dark stone kingdoms of sword and shield where the Czar still rules from an ancestral keep, and the only ships in the sky are those that come for the Tithe. All are part of [[Bastion]], and all are part of the Prime Directive of Man.
 
 
 
@@ -12,7 +12,7 @@ Man is divine in Conglomeration. Through the teachings of one another, the Compr
 
 
 
-From the peasant who gives his sons to the passing [[Tithe|tithe-ships]] of Bastion to the artificer who labors his whole life upon a single great engine, each man has a part in the Plan. We are not individuals in the Prime Directive, and God's works will streach out much past our contributions.
+From the peasant who gives up their children to the passing [[Tithe|tithe-ships]] of Bastion to the artificer who labors a lifetime upon a single great engine, we all have a part in the Plan. We are not individuals in the Prime Directive, and God's works will streach out much past our contributions.
 
 
 

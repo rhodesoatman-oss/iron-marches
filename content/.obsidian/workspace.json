@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore/Xana System/Duvall.md",
+                "file": "Lore/Introduction to the Setting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Duvall"
+              "title": "Introduction to the Setting"
             }
           }
         ]
@@ -189,15 +189,16 @@
       "obsidian-local-images-plus:Local Images Plus  0.20.6\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "5673202f6523399a",
+  "active": "b384086823e34334",
   "lastOpenFiles": [
+    "Lore/Xana System/index.md",
+    "Lore/Xana System/Duvall.md",
     "Lore/Xana System/Antioch.md",
     "Lore/Xana System/Brimstone.md",
     "Lore/Xana System/Blackwater.md",
     "Lore/Xana System/Ibadi.md",
     "Lore/Xana System/Gheistos.md",
     "Lore/Xana System/Trebizond.md",
-    "Lore/Xana System/Duvall.md",
     "Lore/Xana System/Maada.md",
     "Lore/Xana System/Tsagualsa.md",
     "Lore/Xana System/Konstantin.md",
@@ -217,7 +218,6 @@
     "Lore/Sanguine Legions.md",
     "z_assets/sanguine-legions.png",
     "index.md",
-    "Lore/Xana System/Phall.md",
     "z_assets/Zageshe Surface.jpg",
     "z_assets/Zageshe Orbital.jpg",
     "z_assets/Isolde Ratspyke.jpg",

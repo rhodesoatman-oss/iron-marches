@@ -45,7 +45,7 @@ Where the Curtain is thin, daemons may make themselves known to Man through drea
 
 #### **-- In Flesh --**
 
-A daemon may possess a man and speak with his voice long after it has driven his soul Behind the Curtain. Killing the possessed does not destroy the daemon.
+A daemon may possess a person and speak with their voice long after it has driven their soul Behind the Curtain. Killing the possessed does not destroy the daemon.
 
 
 

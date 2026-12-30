@@ -23,7 +23,7 @@
 
 The Church of the Machine God, in full liturgy the Church of Our Hallowed Metallic Lord, is one of the two churches of the [[Technochurch]]. It teaches that [[Prime Directive|God]] is an infinitely intricate machine of human souls in Conglomeration. It is the soul that is holy, and not the Flesh to which it is bound.
 
-A machine is a holy vessel through which our soul can express Congomeration. That which man makes and leaves behind will shepherd the rest of us to our Place.
+A machine is a holy vessel through which our soul can express Congomeration. That which Man makes and leaves behind will shepherd the rest of us to our Place.
 
 _Let not the weakness of Flesh be the limit of Man._
 
@@ -73,7 +73,7 @@ An Order’s checkers mark its people and their work.
 | ------------------ | --------------------------------------------------------------------------------- | ----------------------- | ----------------------------------- | ----------------------------------------- |
 | **Comprehension**  | Doctrine, education and theological understanding of the Prime Directive.         | Black and white         | An open book                        | [[Choleria]]                              |
 | **Illumination**   | Recovery of lost Comprehension, archeotech and the works of ancient Man.          | Deep blue and white     | A lamp with its shutter open        | Ithkos                                |
-| **Conglomeration** | The union of Man and his creations through cybernetics and automata.              | Black and metallic grey | A steel hand bearing an eye         | Thule                                 |
+| **Conglomeration** | The union of Man with the works of Man through cybernetics and automata.              | Black and metallic grey | A steel hand bearing an eye         | Thule                                 |
 | **Efficiency**     | Administration, logistics and the direction of humanity’s labor towards the Plan. | Black and verdigris     | Three arrows passing through a gate | Mordenkein |
 | **Sentience**      | The improvement of Flesh through biology, genetic manipulation and augmentation.  | Deep red and verdigris  | A white vertebra                    | Cerbnograd                            |
 | **Motion**         | Invention, engineering and the advancement of humanity through its works.         | Yellow and green        | A radiant axle                      | Ozmerdus                              |

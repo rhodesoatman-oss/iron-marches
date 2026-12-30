@@ -34,7 +34,7 @@
 > 
 > **Designations** · [[World Classification#Production World|Production World]] (Manufacture, Labor)
 > 
-> **Orbital position** · Inner Ring
+> **Orbital position** · [[Lore/Xana System/index#The Inner Ring|Inner Ring]], I
 > 
 > **Satellites** · [[Lore/Xana System/Gheistos|Gheistos]] (in far orbit of Ibadi)
 > 

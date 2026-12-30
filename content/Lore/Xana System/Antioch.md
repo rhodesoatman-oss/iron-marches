@@ -35,7 +35,7 @@ title: Antioch
 
 > [!moon] Antioch\
 > **Designations** · None\
-> **Orbital position** · Far Ring, XIII\
+> **Orbital position** · [[Lore/Xana System/index#The Far Ring|Far Ring]], XIII\
 > **Climate** · Brumic\
 > **Population** · \~750,000 (provisional)\
 > **Civilization** · [[World Classification#Feudal|Feudal]]\
@@ -45,7 +45,7 @@ title: Antioch
 > **Tithe** · None\
 > **Void access** · No permanent ports
 
-Antioch is the last and most isolated of the thirteen inhabited moons of the [[Iron Marches]]. Though some sixteen days distant through the Void, Utumno is visible even by day, a small purple eye watching over the moon's immense grey plains. Low banks of violet fog gather about the ruins of ancient fortifications, rusted war machines and great outcroppings of purple crystal. The colossal spiral fortress surrounding Templatourus dominates the southern hemisphere, where much of the military might of the Templars was once concentrated.
+Antioch is the last and most isolated of the thirteen inhabited moons of the [[Iron Marches]]. Though some sixteen days distant through the Void, [[Lore/Xana System/index#Beyond Xana|Utumno]] is visible even by day, a small purple eye watching over the moon's immense grey plains. Low banks of violet fog gather about the ruins of ancient fortifications, rusted war machines and great outcroppings of purple crystal. The colossal spiral fortress surrounding Templatourus dominates the southern hemisphere, where much of the military might of the Templars was once concentrated.
 
 
 

@@ -26,12 +26,12 @@ title: Gheistos
 
 **Sector / System** · [[Nocturnus Sector]] / Xana System\
 **Body** · Retired Templar Explorator Ark\
-**Location** · Far orbit of [[Ibadi]]\
+**Location** · Far orbit of [[Ibadi]] ([[Lore/Xana System/index#The Inner Ring|Inner Ring]])\
 **Population** · \~1,000,000\
 **Jurisdiction** · [[Church of the Machine God]]\
 **Authority** · Archmagos Anaximander
 
-**Gheistos** is an ancient Templar Explorator Ark and the seat of the Church of the Machine God in the Iron Marches. It sits in far orbit of [[Ibadi]], where it greets voidfarers arriving along the Glittering Road. Though most ships continue to the ports of Ibadi, Gheistos is their first sight of the Marches.
+**Gheistos** is an ancient Templar Explorator Ark and the seat of the Church of the Machine God in the Iron Marches. It sits in far orbit of [[Ibadi]], where it greets voidfarers arriving along the [[Lore/Xana System/index#The Inner Ring|Glittering Road]]. Though most ships continue to the ports of Ibadi, Gheistos is their first sight of the Marches.
 
 From a distance it looks like a shattered cathedral of glass, mirrors and steel. The light of the surrounding stars catches upon its great domes, spires and observatory lenses. Entire sections of the ancient Ark hang apart from its hull, joined to one another by immense enclosed bridges.
 

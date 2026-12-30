@@ -37,6 +37,8 @@ title: Konstantin
 >
 > **Designations** · [[World Classification#Production World|Production World]]
 >
+> **Orbital position** · [[Lore/Xana System/index#The Orientus Ring|Orientus Ring]], IX
+>
 > **Climate** · [[World Classification#Brumic|Brumic]] - Cold agricultural plains, depleted mining regions and remnants of taiga forests
 >
 > **Population** · Approximately 14,000,000

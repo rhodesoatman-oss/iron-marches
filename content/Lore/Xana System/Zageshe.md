@@ -37,6 +37,8 @@ title: Zageshe
 >
 > **Designations** · [[World Classification#Production World|Production World]] (Biological Resources), [[World Classification#Eden World|Eden World]]
 >
+> **Orbital position** · [[Lore/Xana System/index#The Orientus Ring|Orientus Ring]], X
+>
 > **Climate** · [[World Classification#Cholaric|Cholaric]] - Verdant wetlands, flooded forests and colossal fungal groves
 >
 > **Population** · 14,000,000 (600,000 aboard Canopy)

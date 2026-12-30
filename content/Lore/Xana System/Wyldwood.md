@@ -6,7 +6,7 @@ title: Wyldwood
 >
 > **Designations** · [[World Classification#Bane World|Bane World]], [[World Classification#Production World|Production World]] (Agriculture, Extraction, Labor)
 >
-> **Orbital position** · Orientus Ring
+> **Orbital position** · [[Lore/Xana System/index#The Orientus Ring|Orientus Ring]], XI
 >
 > **Climate** · [[World Classification#Cholaric|Cholaric]]
 >

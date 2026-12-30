@@ -77,7 +77,7 @@ The Aurelian now houses the greater part of Shalim's industry. Its refineries pr
 - **Shalim V** · Crater mines supplying the Aurelian.
 - **Shalim VI** · Dark outer planet covered in nitrogen glaciers.
 
-#### **-- Xana System --**
+#### **-- [[Lore/Xana System/index|Xana System]] --**
 
 The thirteen inhabited moons of Xana receive their light from the distant stars of the Nativity Cluster, reflected from the pale giant and its rings.
 
@@ -85,11 +85,11 @@ The thirteen inhabited moons of Xana receive their light from the distant stars 
 
 The Templars seeded the moons of Xana with human populations and cultivated distinct cultures for purposes now largely forgotten. Bastion has preserved much of their work, and the [[Tithe|tithe-ships]] of the [[Iron Marches]] depart laden with slaves raised from childhood for specialized labor and war.
 
-- **Inner Ring** · [[Ibadi]], [[Gheistos]], [[Maada]]
-- **Axial Ring** · [[Phall]], [[Duvall]], [[Trebizond]]
-- **North Ring** · [[Tsagualsa]], [[Tetehuekan]], [[Sarsota]], [[Blackwater]]
-- **Orientus Ring** · [[Ursh]], [[Konstantin]], [[Zageshe]], [[Wyldwood]]
-- **Far Ring** · [[Brimstone]], [[Antioch]]
+- **[[Lore/Xana System/index#The Inner Ring|Inner Ring]]** · [[Ibadi]], [[Gheistos]], [[Maada]]
+- **[[Lore/Xana System/index#The Axial Ring|Axial Ring]]** · [[Phall]], [[Duvall]], [[Trebizond]]
+- **[[Lore/Xana System/index#The North Ring|North Ring]]** · [[Tsagualsa]], [[Tetehuekan]], [[Sarsota]], [[Blackwater]]
+- **[[Lore/Xana System/index#The Orientus Ring|Orientus Ring]]** · [[Ursh]], [[Konstantin]], [[Zageshe]], [[Wyldwood]]
+- **[[Lore/Xana System/index#The Far Ring|Far Ring]]** · [[Brimstone]], [[Antioch]]
 
 Beyond Xana lies Utumno, the Purple Watcher, the last known planet before the Deep Void.
 

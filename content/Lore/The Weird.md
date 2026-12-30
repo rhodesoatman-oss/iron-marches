@@ -38,7 +38,7 @@ The immeasurable expanses of the weird are in perpetual turmoil. Whole landscape
 
 Through the power of God, the dreams and beliefs of Man take form in the weird. Places which have long since vanished from the material world endure Behind the Curtain, as do those which have existed for generations only in the imagination of Man.
 
-An unguarded glimpse Behind the Curtain is enough to shatter the minds of most men. Alien thoughts and memories crowd the mind, and the distinctions between the senses break down. Those possessed of a strong soul may retain their reason, though the very brightness of their souls attracts the [[Daemons|daemons of the weird]].
+An unguarded glimpse Behind the Curtain is enough to shatter the minds of most who look. Alien thoughts and memories crowd the mind, and the distinctions between the senses break down. Those possessed of a strong soul may retain their reason, though the very brightness of their souls attracts the [[Daemons|daemons of the weird]].
 
 It is thought that the very distances of the material universe may be folded upon themselves Behind the Curtain. Journeys that would take conventional vessels thousands of years can be accomplished in moments aboard the [[Void Rail]]. Beyond the ancient workings of the [[Voidbreakers]] and the rails they lay, Man knows no means of safely traversing the weird. To attempt such passage by any other means is heresy.
 
@@ -46,7 +46,7 @@ It is thought that the very distances of the material universe may be folded upo
 
 The human soul exists in both Flesh and the weird. Upon death it is released from Flesh and left to wander among the innumerable daemons that dwell Behind the Curtain. Many souls are devoured shortly after death, while others prey upon their fellow dead and become daemons themselves.
 
-God dwells deep Behind the Curtain. Through devotion to the [[Prime Directive|Plan]], the soul may attain the strength to endure the weird and reach Him. In Conglomeration with God, Man gains the power to aid the living from beyond the death of his Flesh. Through the Saints, God may even take Flesh among us once more.
+God dwells deep Behind the Curtain. Through devotion to the [[Prime Directive|Plan]], the soul may attain the strength to endure the weird and reach Him. In Conglomeration with God, the faithful dead gain the power to aid the living. Through the Saints, God may even take Flesh among us once more.
 
 At the hour of death a Speaker of the [[Church of Holy Flesh|Church of Flesh]] sings beside the bed. When the dying draw their last breath, the Speaker sounds the deathbell. Its voice calls upon God to receive the soul as it passes Behind the Curtain, where it is most vulnerable to the things that prey upon the dead.
 

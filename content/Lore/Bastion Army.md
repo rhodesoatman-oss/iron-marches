@@ -6,7 +6,7 @@ The Bastion Army is the branch of the [[Militant]] charged with waging war upon 
 
 #### **-- The Regiments --**
 
-All civilized worlds owe fighting regiments to the Army as part of their [[Tithe]]. A regiment at full strength numbers some eight hundred men, including its officers, engineers, medics and those responsible for its machines and provisions.
+All civilized worlds owe fighting regiments to the Army as part of their [[Tithe]]. A regiment at full strength numbers some eight hundred soldiers, including its officers, engineers, medics and those responsible for its machines and provisions.
 
 Regiments bring arms, armour and vehicles from their founding worlds and receive further equipment from the Army. Though bound by common military regulations, they retain their own uniforms, customs and traditions of warfare.
 

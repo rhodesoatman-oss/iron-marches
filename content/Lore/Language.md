@@ -12,7 +12,7 @@ Everyone in [[Bastion]] speaks Cant. Even human civilizations that have spent mi
 
 #### **-- Local speech & writing --**
 
-Every world has its own accents, expressions and turns of phrase. A man's speech can betray his homeworld and station in life, but even a peasant from an isolated feudal world can make himself understood on [[HIVE]]. To speak proper High Cant is a mark of education.
+Every world has its own accents, expressions and turns of phrase. A speaker’s accent can betray their homeworld and station in life, but even a peasant from an isolated feudal world can make themselves understood on [[HIVE]]. To speak proper High Cant is a mark of education.
 
 
 

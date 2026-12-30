@@ -38,7 +38,7 @@ title: Maada
 > 
 > **Designations** · [[World Classification#Production World|Production World]] (Agriculture, Labor)
 > 
-> **Orbital position** · Inner Ring
+> **Orbital position** · [[Lore/Xana System/index#The Inner Ring|Inner Ring]], II
 > 
 > **Climate** · [[World Classification#Vernal|Vernal]] - Vast grasslands, seasonal wetlands and immense river systems
 > 

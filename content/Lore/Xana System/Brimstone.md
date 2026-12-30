@@ -35,7 +35,7 @@ title: Brimstone
 
 > [!moon] Brimstone\
 > **Designations** · None\
-> **Orbital position** · Far Ring, XII\
+> **Orbital position** · [[Lore/Xana System/index#The Far Ring|Far Ring]], XII\
 > **Climate** · Torrid\
 > **Population** · \~3,000,000 (provisional)\
 > **Civilization** · [[World Classification#Primitive|Primitive]]\
@@ -74,4 +74,4 @@ Czar Casimir de Vries resides upon [[Phall]] and has never visited his fief. Bri
 
 
 
-Whatever work the Templars undertook upon the moon lies largely beneath its volcanic rock. Earthquakes occasionally expose remnants of their installations, and it is in pursuit of these that the few Ratcatchers willing to brave the Brimstone Scramble come to the moon. No extensive survey of the surface has ever been undertaken.
+Whatever work the Templars undertook upon the moon lies largely beneath its volcanic rock. Earthquakes occasionally expose remnants of their installations, and it is in pursuit of these that the few Ratcatchers willing to brave the [[Lore/Xana System/index#Black Ash Belt|Black Ash Scramble]] come to the moon. No extensive survey of the surface has ever been undertaken.

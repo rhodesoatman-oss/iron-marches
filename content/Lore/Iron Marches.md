@@ -31,15 +31,15 @@
 
 The **Iron Marches** lie at the outer edge of [[Bastion]]’s [[Nocturnus Sector]], where thirteen inhabited moons orbit the gas giant Xana. One of the more isolated systems in Bastion, each moon here has a unique culture molded to create something for Bastion, but for what has been lost to time. Most cultures in the Marches are and were created to be low-tech, with little Bastion technology in everyday use, but each moon is different.
 
-### Xana System
+### [[Lore/Xana System/index|Xana System]]
 
 The Marches' [[Royal Synod]] sits at [[Phall]] and appoints the Czars who govern the moons.
 
-- **Inner Ring** · [[Lore/Xana System/Ibadi|Ibadi]] · [[Lore/Xana System/Gheistos|Gheistos]] · [[Lore/Xana System/Maada|Maada]]
-- **Axial Ring** · [[Lore/Xana System/Phall|Phall]] · [[Lore/Xana System/Duvall|Duvall]] · [[Lore/Xana System/Trebizond|Trebizond]]
-- **North Ring** · [[Lore/Xana System/Tsagualsa|Tsagualsa]] · [[Lore/Xana System/Tetehuekan|Tetehuekan]] · [[Lore/Xana System/Sarsota|Sarsota]] · [[Lore/Xana System/Blackwater|Blackwater]]
-- **Orientus Ring** · [[Lore/Xana System/Ursh|Ursh]] · [[Lore/Xana System/Konstantin|Konstantin]] · [[Lore/Xana System/Zageshe|Zageshe]] · [[Lore/Xana System/Wyldwood|Wyldwood]]
-- **Far Ring** · [[Lore/Xana System/Brimstone|Brimstone]] · [[Lore/Xana System/Antioch|Antioch]]
+- **[[Lore/Xana System/index#The Inner Ring|Inner Ring]]** · [[Lore/Xana System/Ibadi|Ibadi]] · [[Lore/Xana System/Gheistos|Gheistos]] · [[Lore/Xana System/Maada|Maada]]
+- **[[Lore/Xana System/index#The Axial Ring|Axial Ring]]** · [[Lore/Xana System/Phall|Phall]] · [[Lore/Xana System/Duvall|Duvall]] · [[Lore/Xana System/Trebizond|Trebizond]]
+- **[[Lore/Xana System/index#The North Ring|North Ring]]** · [[Lore/Xana System/Tsagualsa|Tsagualsa]] · [[Lore/Xana System/Tetehuekan|Tetehuekan]] · [[Lore/Xana System/Sarsota|Sarsota]] · [[Lore/Xana System/Blackwater|Blackwater]]
+- **[[Lore/Xana System/index#The Orientus Ring|Orientus Ring]]** · [[Lore/Xana System/Ursh|Ursh]] · [[Lore/Xana System/Konstantin|Konstantin]] · [[Lore/Xana System/Zageshe|Zageshe]] · [[Lore/Xana System/Wyldwood|Wyldwood]]
+- **[[Lore/Xana System/index#The Far Ring|Far Ring]]** · [[Lore/Xana System/Brimstone|Brimstone]] · [[Lore/Xana System/Antioch|Antioch]]
 
 ##### -- The Templar fiefs --
 

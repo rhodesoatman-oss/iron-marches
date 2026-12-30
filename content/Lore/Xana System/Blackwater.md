@@ -37,7 +37,7 @@ title: Blackwater
 >
 > **Designations** · [[World Classification#Production World|Production World]] (Extraction)
 >
-> **Orbital position** · North Ring
+> **Orbital position** · [[Lore/Xana System/index#The North Ring|North Ring]], VII
 >
 > **Climate** · [[World Classification#Torrid|Torrid]] - Shallow muddy seas, mangrove islands and persistent humid weather
 >
