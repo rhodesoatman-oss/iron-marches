@@ -22,7 +22,7 @@ The winner rolls 1 extra Loot Die in Exploration.
 
 1. **Lucky Haul.** Play the standard scenario.
 
-2. **Double or Nothing.** Place 4 extra Caches. When a fighter opens a Cache, roll 1D6 without modifiers instead of making the usual search roll. On a 1–5, the fighter gains 1 Exposure. On a 6, their warband immediately wins. Opening the last Cache wins the battle automatically, without a roll.
+2. **Double or Nothing.** Place 4 extra Caches. When a fighter opens a Cache, roll 1D6 without modifiers instead of making the usual search roll. On a 1-5, the fighter gains 1 Exposure. On a 6, their warband immediately wins. Opening the last Cache wins the battle automatically, without a roll.
 
 3. **The Key.** Place a locked strongbox at the center in place of the shared exit. Search the Caches as usual to find the key instead of the haul. If the carrier goes Out of Action, drop the key as you would the haul. The carrier wins the battle for their warband by spending an Action in base contact with the strongbox.
 

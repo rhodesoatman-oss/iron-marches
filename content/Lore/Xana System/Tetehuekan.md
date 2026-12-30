@@ -39,7 +39,7 @@ title: Tetehuekan
 >
 > **Orbital position** · North Ring
 >
-> **Climate** · [[World Classification#Brumic|Brumic]] – Glacial fjords, volcanic mountains, temperate forests and storm-lashed seas
+> **Climate** · [[World Classification#Brumic|Brumic]] - Glacial fjords, volcanic mountains, temperate forests and storm-lashed seas
 >
 > **Population** · 9,000,000
 >
@@ -68,7 +68,7 @@ Tetehueki drinking halls are renowned for their music, feasts and competitive st
 *If there's a bastard born who can do it better,*\
 *Let him come and outdrink me.*
 
-– Traditional Tetehueki drinking verse.
+\- Traditional Tetehueki drinking verse.
 
 ![[tetehuekan-surface.jpg|340]]
 

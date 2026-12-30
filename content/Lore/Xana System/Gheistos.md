@@ -39,7 +39,7 @@ From a distance it looks like a shattered cathedral of glass, mirrors and steel.
 >
 > \- From a pilgrim's account of the Iron Marches.
 
-The catastrophe that shattered the Ark occurred during the age of the Templars, though its cause remains unknown. After the Fall, the Church took possession of Gheistos and kept it in service until some five centuries ago.
+The catastrophe that shattered the Ark occurred during the age of the Templars, though its cause remains unknown. 
 
 #### **-- Life aboard the Ark --**
 

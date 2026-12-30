@@ -15,11 +15,11 @@
 >
 > ARCHIVE MOUNTED.
 
-{FILE ID}.............. —
+{FILE ID}.............. -
 {SUBJECT}.............. Sanguinary Code
 {DOCUMENT TYPE}........ Legion Code
-{CLASSIFICATION}....... —
-{SECURITY LEVEL}....... —
+{CLASSIFICATION}....... -
+{SECURITY LEVEL}....... -
 
 ```
 

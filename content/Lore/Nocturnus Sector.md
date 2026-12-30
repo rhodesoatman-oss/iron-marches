@@ -2,7 +2,7 @@
 
 **Capital** · [[Nox]]\
 **Gate World** · [[Nox]]\
-**Systems** · Nocturnus–Pegasus, Shalim, Xana\
+**Systems** · Nocturnus-Pegasus, Shalim, Xana\
 **Population** · Approximately 31.5 billion\
 **Bastion Arrival** · 5.786\
 **Incorporation** · 5.830
@@ -43,7 +43,7 @@ All Void Rail traffic between the inner sectors and the frontier passes through 
 
 ## **Systems & Worlds**
 
-#### **-- Nocturnus–Pegasus System --**
+#### **-- Nocturnus-Pegasus System --**
 
 Nocturnus, the poisoned star, forms a close binary with the faint star Pegasus. Its worlds are bathed in deadly radiation, and the civilizations that have endured here have each found different means of sheltering themselves from its light.
 

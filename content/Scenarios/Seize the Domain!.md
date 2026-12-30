@@ -18,7 +18,7 @@ The winner takes up to 3 Fortune from the losing warband.
 
 1. **Seize the Domain!** Play the standard scenario.
 
-2. **First Footing.** At the end of each Turn, tick off the Objectives your warband controls. Once either warband has ticked off 4 or more, whoever has more wins. Play on at 4–4. Draw at 5–5.
+2. **First Footing.** At the end of each Turn, tick off the Objectives your warband controls. Once either warband has ticked off 4 or more, whoever has more wins. Play on at 4-4. Draw at 5-5.
 
 3. **Enemy Ground.** Place 3 Objectives: one at the center and one in each warband’s deployment zone. Your rival’s home Objective counts as 3 Objectives when you control it. The center and your own home Objective each count as 1. At the end of each Turn, you win if your total is at least 3 and higher than your rival’s. Play on if tied.
 

@@ -39,7 +39,7 @@ title: Blackwater
 >
 > **Orbital position** · North Ring
 >
-> **Climate** · [[World Classification#Torrid|Torrid]] – Shallow muddy seas, mangrove islands and persistent humid weather
+> **Climate** · [[World Classification#Torrid|Torrid]] - Shallow muddy seas, mangrove islands and persistent humid weather
 >
 > **Population** · 5,500,000
 >
@@ -55,7 +55,7 @@ title: Blackwater
 >
 > **Void access** · Regular industrial freight traffic servicing Bastion's fuel installations
 
-**Blackwater** lies beneath an almost unbroken blanket of dark grey cloud. Scattered mangrove islands rise from its warm, muddy seas, but there is little solid land upon the moon. The moon is one of the principal sources of black fuel in the [[Iron Marches]], and its inhabitants are renowned sailors, shipwrights and pirates.
+**Blackwater** is a world of shallow dark sea, lying beneath an eternal warm blanket of dark grey cloud. Scattered mangrove islands rise from its warm, muddy seas, but there is little solid land upon the moon. The moon is one of the principal sources of black fuel in the [[Iron Marches]], and its inhabitants are renowned sailors, shipwrights and pirates.
 
 The natives spend much of their lives aboard wooden sailing vessels, though imported engines and rusty motorboats are common among the clan fleets. Ships frequently bear the salt-mummified remains of their former captains as figureheads, kept aboard for good fortune. The bones of dead crewmen adorn their vessels.
 
@@ -64,7 +64,7 @@ The natives spend much of their lives aboard wooden sailing vessels, though impo
 *Got no legs but he's first into Luskan,*\
 *Our dear old captain's home again.*
 
-– Traditional Blackwater sailors' song.
+\- Traditional Blackwater sailors' song.
 
 Luskan, the City of Sails, is an immense gathering of ships and barges lashed together. Some vessels have remained there for generations, their decks planted with gardens and their hulls entangled in the roots of mangroves. Whole neighborhoods sail away when the visiting fleets depart. The sound of accordions, fiddles and clattering percussion carries across the water from crowded drinking decks, markets and fighting pits.
 
@@ -81,6 +81,6 @@ Feuds between the fleets frequently end in bloodshed. In their aftermath come th
 *Take his rings and take his boots,*\
 *And send his bones to Luskan.*
 
-– Corpsemen's working song.
+\- Corpsemen's working song.
 
 The Dark Spot, the only truly deep region of Blackwater's oceans, is the subject of innumerable hunting tales and sailors' superstitions. Oil rigs and derricks crowd the edges of its turbulent waters, worked largely by laborers brought from [[Phall]]. Native captains guide prospectors to new claims and supply the platforms with provisions, though many refuse to venture over the deepest waters themselves. Outside its fuel installations, [[Bastion]] exercises remarkably little authority over the moon.

@@ -16,8 +16,8 @@ The Attacker wins when all 3 Objectives are marked. The Defender wins if the Att
 
 ### `// Twists (1D6)`
 
-**1–2 · Siege.** Play the standard scenario.
+**1-2 · Siege.** Play the standard scenario.
 
-**3–4 · Last Redoubt.** Put 1 Objective inside a keep with one way in. The Attacker must mark the other 2 Objectives before taking this one.
+**3-4 · Last Redoubt.** Put 1 Objective inside a keep with one way in. The Attacker must mark the other 2 Objectives before taking this one.
 
-**5–6 · Undermined.** Before deployment, the Attacker secretly marks one section of wall. An Attacker in base contact with it can spend an Action to open a breach. Leave it open for the rest of the battle.
+**5-6 · Undermined.** Before deployment, the Attacker secretly marks one section of wall. An Attacker in base contact with it can spend an Action to open a breach. Leave it open for the rest of the battle.

@@ -31,7 +31,7 @@ A **tick** lasts about six minutes. A **shift** is 240 ticks, about one (24 hr) 
 
 > [!example]- Reading a Hivian date
 >
-> **089 – 10.027, Tick 127**
+> **089 - 10.027, Tick 127**
 >
 > *The 127th tick of the 89th shift in year 10,027.*
 

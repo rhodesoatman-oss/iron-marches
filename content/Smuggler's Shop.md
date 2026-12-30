@@ -8,12 +8,12 @@ Roll 1D12 each time a warband visits the Smuggler’s Shop. The shop has its ful
 
 | D12 | Stock |
 | ---: | --- |
-| **1–2** | **Picked Clean.** Only weapons costing 6 Fortune or less, shields, and consumables are in stock. |
+| **1-2** | **Picked Clean.** Only weapons costing 6 Fortune or less, shields, and consumables are in stock. |
 | **3** | **No Heavy Freight.** [[Keywords#^heavy\|HEAVY]] equipment is out of stock. |
 | **4** | **No Heavy Freight.** [[Keywords#^heavy\|HEAVY]] equipment is out of stock. |
 | **5** | **Armour Lot.** Take 2 Fortune off your first suit of armour or shield. The Thulian Pattern Reaper and Nox Longrifle are out of stock. |
 | **6** | **Factory Rejects.** Take 2 Fortune off your first weapon with [[Keywords#^unreliable\|UNRELIABLE]]. |
-| **7–8** | Full stock. |
+| **7-8** | Full stock. |
 | **9** | **Powder Crate.** Take one free Grenade. Grenades cost 1 Fortune this visit. |
 | **10** | **Mixed Lot.** Take 2 Fortune off your first weapon or 1 Fortune off your first consumable. Choose one discount. |
 | **11** | **Loose Kit.** Take a free consumable with your first purchase. |

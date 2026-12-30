@@ -37,7 +37,7 @@ title: Konstantin
 >
 > **Designations** · [[World Classification#Production World|Production World]]
 >
-> **Climate** · [[World Classification#Brumic|Brumic]] – Cold agricultural plains, depleted mining regions and remnants of taiga forests
+> **Climate** · [[World Classification#Brumic|Brumic]] - Cold agricultural plains, depleted mining regions and remnants of taiga forests
 >
 > **Population** · Approximately 14,000,000
 >
@@ -60,7 +60,7 @@ Much of the old industrial railway network remains operational. Travelers arrivi
 *Every winter I ask the Lord for a coffin.*\
 *Every spring He sends me back to the fields.*
 
-– Konstantinian peasant saying.
+\- Konstantinian peasant saying.
 
 Beyond Velamentov, most Konstantinians live in small agricultural villages. Horse-drawn carts share muddy roads with antiquated tractors, while communal heating and agricultural machinery are often maintained using parts scavenged from abandoned extraction sites.
 
@@ -77,4 +77,4 @@ Before the arrival of the Thulians, the forests of Konstantin were infamous for 
 *Keep your silence, let it call,*\
 *Let it scratch upon the wall.*
 
-– Konstantinian nursery rhyme.
+\- Konstantinian nursery rhyme.

@@ -40,8 +40,8 @@ Each warband wins if at least half of the fighters it deployed, including reinfo
 
 ### `// Twists (1D6)`
 
-**1–2 · Last Lift.** Play the standard scenario.
+**1-2 · Last Lift.** Play the standard scenario.
 
-**3–4 · Reinforcements.** Each warband deploys at least 5 fighters, or its whole crew if it has fewer. The rest start in reserve. At the start of each Turn, each warband must bring in one reserve if it has any left. Place a Cliff Stalker at the lift. It acts with the other creatures.
+**3-4 · Reinforcements.** Each warband deploys at least 5 fighters, or its whole crew if it has fewer. The rest start in reserve. At the start of each Turn, each warband must bring in one reserve if it has any left. Place a Cliff Stalker at the lift. It acts with the other creatures.
 
-**5–6 · The Pay Chest.** Replace both salvage crates with one strongbox in an empty corner. Spend an Action in base contact to pick it up. The carrier can’t Dash and drops it if taken Out of Action. If you get it aboard, roll **3 extra Loot Dice** in your next Exploration.
+**5-6 · The Pay Chest.** Replace both salvage crates with one strongbox in an empty corner. Spend an Action in base contact to pick it up. The carrier can’t Dash and drops it if taken Out of Action. If you get it aboard, roll **3 extra Loot Dice** in your next Exploration.

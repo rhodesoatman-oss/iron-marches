@@ -37,7 +37,7 @@ title: Zageshe
 >
 > **Designations** · [[World Classification#Production World|Production World]] (Biological Resources), [[World Classification#Eden World|Eden World]]
 >
-> **Climate** · [[World Classification#Cholaric|Cholaric]] – Verdant wetlands, flooded forests and colossal fungal groves
+> **Climate** · [[World Classification#Cholaric|Cholaric]] - Verdant wetlands, flooded forests and colossal fungal groves
 >
 > **Population** · 14,000,000 (600,000 aboard Canopy)
 >
@@ -61,7 +61,7 @@ Much of the population lives in small communities of timber houses raised high u
 
 *The greedy fisherman must eventually learn to eat his net.*
 
-– Zageshi proverb.
+\- Zageshi proverb.
 
 Knowledge of the swamp is passed down through generations of cultivation and careful observation. The Zageshi seldom boast of their accomplishments, and an outlander may know someone for years before discovering that they are an accomplished cultivator, navigator or scholar of the swamp.
 
@@ -74,13 +74,13 @@ A local sect of the Order of Sentience understands the biosphere of Zageshe as a
 *How many roots reach into the dark*\
 *To bring us our morning meal?*
 
-– Verse of the Natural Machine.
+\- Verse of the Natural Machine.
 
 Zageshi saints are depicted with enormous eyes, fangs and terrible faces resembling the more fearsome creatures of the swamp. Similar masks are fashioned for the dead before their bodies are committed to sacred wetlands. As the departed lose their individual humanity and become aspects of the Machine God, these fearsome faces are said to lend their souls strength and protection.
 
 *Your gentle face was enough for us.*\
 *We give you a fiercer face for eternity.*
 
-– Zageshi funerary blessing.
+\- Zageshi funerary blessing.
 
 Most outlanders conduct their business aboard Canopy, the orbital city from which House Rookwood administers the moon. The family's considerable wealth derives from the export of medicines, toxins, industrial reagents and other biological products. Successive Czars have restricted commercial harvesting, recognizing how quickly unrestricted extraction would exhaust the resources of the swamp. The Zageshi themselves have little appetite for excessive wealth, but their knowledge is indispensable to those who seek it. House Rookwood relies upon their cooperation, and in return the natives have largely been permitted to live without Bastion's interference.

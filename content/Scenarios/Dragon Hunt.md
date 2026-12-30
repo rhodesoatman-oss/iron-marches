@@ -36,8 +36,8 @@ When the Dragon loses its final Life, the warband that took the most Lives wins.
 
 ### `// Twists (1D6)`
 
-**1–2 · Dragon Hunt.** Play the standard scenario.
+**1-2 · Dragon Hunt.** Play the standard scenario.
 
-**3–4 · Peasants.** Place 6 Peasants more than 8″ from the Dragon and more than 6″ from each other and either deployment zone. A fighter in base contact with a Peasant can spend an Action to move them up to 3″ toward a battlefield edge. If the Peasant reaches the edge, remove them and give that fighter’s warband 3 Fortune. If nobody hit the Dragon this Turn, it picks the closest Peasant as prey. If there are none left, it picks the closest fighter.
+**3-4 · Peasants.** Place 6 Peasants more than 8″ from the Dragon and more than 6″ from each other and either deployment zone. A fighter in base contact with a Peasant can spend an Action to move them up to 3″ toward a battlefield edge. If the Peasant reaches the edge, remove them and give that fighter’s warband 3 Fortune. If nobody hit the Dragon this Turn, it picks the closest Peasant as prey. If there are none left, it picks the closest fighter.
 
-**5–6 · Old Wounds.** The Dragon starts on its second Life.
+**5-6 · Old Wounds.** The Dragon starts on its second Life.

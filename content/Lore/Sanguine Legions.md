@@ -15,11 +15,11 @@
 >
 > ARCHIVE MOUNTED.
 
-{FILE ID}.............. —
+{FILE ID}.............. -
 {SUBJECT}.............. Sanguine Legions
 {DOCUMENT TYPE}........ General Reference
-{CLASSIFICATION}....... —
-{SECURITY LEVEL}....... —
+{CLASSIFICATION}....... -
+{SECURITY LEVEL}....... -
 
 ```
 
