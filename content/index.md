@@ -4,7 +4,9 @@ title: Iron Marches
 
 ## Setting
 
-This is the **[[Lore/Introduction to the Setting|Introduction to the Setting]]**. S' hopefully gonna teach you what is cool and unique about this sci-fi style world. All of anything i write will be set in the dark and isolated **[[Lore/Iron Marches|Iron Marches]]**, so read that it has cool moons. The **[[Lore/Lore Index|Lore Index]]** should work like a wiki and be categorized and everything, so if yer curious about anything or like reading lore look at that!
+This is the **[[Lore/Introduction to the Setting|Introduction to the Setting]]**. S' hopefully gonna teach you what is cool and unique about this sci-fi style world. All of anything i write will be set in the dark and isolated **[[Lore/Iron Marches|Iron Marches]]**, so read that it has cool moons. 
+
+The **[[Lore/Lore Index|Lore Index]]** should work like a wiki and be categorized and everything, so if yer curious about anything or like reading lore look at that! LOOK
 
 ## Wargame
 
