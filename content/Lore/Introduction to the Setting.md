@@ -1,6 +1,10 @@
 # **Introduction to the Setting**
 
-The worlds of Man are many, and none yet know their number. Upon one, whole mountain ranges have been hewn away to house the great engines of mankind; upon others, smiths still work iron with fire and bellows. There are those born aboard vast voidships, never to see home and hearth. There are dark stone kingdoms of sword and shield where the Czar still rules from an ancestral keep, and the only ships in the sky are those that come for the Tithe. All are part of [[Bastion]], and all are part of the Prime Directive of Man.
+The worlds of Man are many, and none yet know their number. Upon some, whole mountain ranges have been hewn away to house the great engines of Man. Upon others, kingdoms still wage their wars with sword and spear, beneath skies crossed only by the tithe-ships of Bastion. There are peoples who have lived aboard the same voidships for a thousand years.
+
+
+
+Across the Hundred Worlds of Bastion, the twin Churches of the [[Technochurch]] teach that Man is divine in Conglomeration.
 
 
 
@@ -8,27 +12,27 @@ The worlds of Man are many, and none yet know their number. Upon one, whole moun
 
 
 
-Man is divine in Conglomeration. Through the teachings of one another, the Comprehension of our forebears and the works of the living, we draw ever closer to Illumination and the fulfilment of the [[Prime Directive|Plan]]. No man is God alone.
+Beneath the checkered banners of the Machine Church, people bring their machinery to be mended together. This same priesthood tends ancient engines whose workings are no longer understood. In the halls of Holy Flesh, children play amongst the reliquaries of Saints. Even the bones of the faithful dead are worked into the tools and machinery of the living.
 
 
 
-From the peasant who gives up their children to the passing [[Tithe|tithe-ships]] of Bastion to the artificer who labors a lifetime upon a single great engine, we all have a part in the Plan. We are not individuals in the Prime Directive, and God's works will streach out much past our contributions.
+Upon death the soul passes Behind the Curtain, into the Wierd, where the dreams of Man take form and the dead are preyed upon. Dreamless sleep is holy, and where the Curtain grows thin, nightmares may take Flesh.
 
 
 
-The fruits of Conglomeration are all about us. Knowledge once held by a precious few is taught to every child of Bastion. In the [[Church of the Machine God|Houses of Comprehension]], we bring our holy machines and fix them with ritual and knowldege from our. On feast days the streets fill with song, great tables are laid in the [[Church of Holy Flesh|halls of the Flesh]], and the names of our dead are spoken amongst the living. In our pleasures as much as in our labors we serve the Plan, for it is in our despair that the Heretic finds purchase.
+It is through this very realm that the great trains of the Void Rail pass between the stars, their windows shuttered and their bells sounding throughout the crossing. They carry whole regiments to wars that began centuries before their soldiers were born. The oldest of these bear the names and colours of worlds upon which none of their living soldiers have ever set foot.
 
 
 
-It is through the very realm in which the Heretic dwells that the distant worlds of Man have been brought together. The great trains of the [[Void Rail]] pass Behind the Curtain, through the ever-shifting realm of human souls and nightmares known as the [[The Weird|Wierd]], making in days journeys that would otherwise take millennia.
+To overcome those enemies against whom these armies could not prevail, Man created the Sanguine Angels, who surrender their own humanity and their place in the hereafter in defence of Man.
 
 
 
-Here dwell the [[Daemons|daemons]] that trouble our dreams, covet our Flesh and prey upon our dead. In Conglomeration we find the strength to endure the Wierd upon death and join those of our forebears who guide us from Behind the Curtain.
+Not all the wars of Bastion are fought against the xenos. It is amongst the holiest charges of Bastion to seek out the lost peoples of Man. On some worlds its coming is the fulfilment of ancient prophecy; on others, the reunion of Man has been dearly bought in blood.
 
 
 
-The hand of fellowship has yet to reach many of the worlds of Man. It is amongst the holiest of Bastion's charges to seek out their lost peoples. On many worlds its coming is heralded as the fulfilment of ancient prophecy, its great ships received with jubilation. On others, the reunion of mankind has been dearly bought in blood.
+Few will live to see the completion of their labors, just as few know the names of the dead whose labors sustain them.
 
 
 
