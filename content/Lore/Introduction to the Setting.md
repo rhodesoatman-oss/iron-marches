@@ -24,7 +24,7 @@ It is through this very realm that the great trains of the Void Rail pass betwee
 
 
 
-To overcome those enemies against whom these armies could not prevail, Man created the Sanguine Angels, who surrender their own humanity and their place in the hereafter in defence of Man.
+To overcome those enemies against whom these armies could not prevail, Man created the [[Sanguine Legions|Sanguine Angels]], who surrender their own humanity and their place in the hereafter in defence of Man.
 
 
 

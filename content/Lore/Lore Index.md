@@ -21,7 +21,7 @@ title: Lore Index
 
 ##### -- Military --
 
-[[Militant|The Militant]] · [[Bastion Army]] · [[Bastion Armada]] · [[Black Crowns]]
+[[Militant|The Militant]] · [[Bastion Army]] · [[Bastion Armada]] · [[Black Crowns]] · [[Sanguine Legions]] · [[Sanguinary Code]]
 
 ##### -- Faith --
 
@@ -35,11 +35,11 @@ title: Lore Index
 
 ##### -- The Wierd --
 
-[[The Weird]] · [[Daemons]]
+[[The Weird]] · [[Daemons]] · [[Witch Tears]]
 
 ##### -- Reference --
 
-[[Currency & Chits]] · [[Time & The Hivian Calendar|Hivian Calendar]] · [[World Classification]]
+[[Currency & Chits]] · [[Time & The Hivian Calendar|Hivian Calendar]] · [[World Classification]] · [[Language]]
 
 ##### -- Bastion Atlas --
 
@@ -52,3 +52,5 @@ title: Lore Index
 - **Far Ring** · [[Lore/Xana System/Brimstone|Brimstone]] · [[Lore/Xana System/Antioch|Antioch]]
 
 **Urs Sector** · [[HIVE]] · [[Choleria]]
+
+**[[Nocturnus Sector]]**

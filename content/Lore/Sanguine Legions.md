@@ -31,7 +31,7 @@ Their Angels are chosen from amongst the children of humanity and transformed th
 
 The first Angels were created beneath Mount Ererat on [[HIVE]] in 1.843, through the combined knowledge of the twin Churches of the [[Technochurch]]. The ancient genetic material from which the Churches fashioned the first gene-seed remains among their guarded secrets.
 
-The Angels led the Great Crusade for sixteen centuries. It was at Dacia that the Crusade met its end, in a war between the faithful and the Traitor Legions. The Angels turned upon one another with all the weapons and engines of war that had brought the first sectors of Man under the dominion of HIVE. Half a dozen worlds were ravaged, their populations and industries devastated, and the strength of several Legions lost.
+The Angels led the Great Crusade for sixteen centuries. It was at Dacia that the Crusade met its end, in a war between the most faithful. The Angels turned upon one another with all the weapons and engines of war that had brought the first sectors of Man under the dominion of HIVE. Half a dozen worlds were ravaged, and the strength of several Legions lost.
 
 At the Council at Jabir in 3.530, the surviving Angels were divided into three Legions, each with its own sacred charge. Distinct lineages of gene-seed were cultivated to further the purposes of each Legion.
 
@@ -43,7 +43,7 @@ Under the thirteen oaths of the [[Sanguinary Code]], the Angels were bound to th
 - **II · Void Crusaders** - Sworn to the reunification of humanity. Much of the Second accompanies the [[Voidbreakers]] upon their voyages.
 - **III · Cataphractii** - Sworn to the eternal defence of the worlds of Man. For centuries much of their strength has been committed to the Arachnid Wars of An'Thul.
 - **IV · Iron Drakes** - Raised during the Pandaemonium to put down heresy and rebellion throughout Bastion.
-- **V · Hounds of Ash** - Sworn to seek out and destroy the enemies of Man.
+- **V · Hounds of Ash** - Raised to keep disparate worlds safe with war, they are sworn to seek out and destroy the enemies of Man.
 - **VI · Steel Legion** - Raised under the patronage of the Machine Church, particularly its Order of Conglomeration. The Legion was all but destroyed following its rebellion in the Wars of Envy.
 
 #### **-- The Raising of Angels --**

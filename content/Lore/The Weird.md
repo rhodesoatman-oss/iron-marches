@@ -70,6 +70,6 @@ Prolonged exposure marks the Flesh of the witch. Bones elongate and grow brittle
 
 In reaching through the Curtain, a weird weakens the barrier that protects Man from the daemons of the weird. A witch who loses control may find their Flesh possessed, or open a passage through which a daemon can manifest bodily. Even the death of a witch can precipitate such a manifestation.
 
-It is for this reason that witchcraft is punishable by death, and that great religious precautions are observed in the imprisonment and execution of witches.
+It is for this reason that witchcraft is punishable by death, and that great religious precautions are observed in the imprisonment and [[Witch Tears|execution of witches]].
 
 The Technochurch has sanctioned certain ancient institutions whose practitioners are permitted to exercise their disciplines under strict religious rites. Among these are the [[Recitants]], through whom Man is able to communicate across the vast distances between the sectors of Bastion.

@@ -63,7 +63,7 @@ The keeping of these ancient works is the occupation of much of the population. 
 
 
 
-The Antiochans wear long cloaks over simple tunics and gowns, often decorated with colored braid and embroidery. Their speech is exceedingly courteous, preserving forms of Cant unfamiliar even to much of the modern clergy of Bastion. They extend what little hospitality they can afford to visiting Ratcatchers and will sometimes guide them through the ruins, though those who carry away relics without permission are regarded as thieves from the Templar household.
+The Antiochans wear long cloaks over simple tunics and gowns, often decorated with colored braid and embroidery. Their speech is exceedingly courteous, preserving forms of [[Language|Cant]] unfamiliar even to much of the modern clergy of Bastion. They extend what little hospitality they can afford to visiting Ratcatchers and will sometimes guide them through the ruins, though those who carry away relics without permission are regarded as thieves from the Templar household.
 
 > *The lamp is trimmed, the bed is made,*\
 > *The dust from off thy threshold laid.*\
