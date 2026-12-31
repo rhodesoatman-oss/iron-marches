@@ -37,7 +37,7 @@ title: Tetehuekan
 >
 > **Designations** · [[World Classification#Production World|Production World]] (Agriculture, Labor)
 >
-> **Orbital position** · [[Lore/Xana System/index#The North Ring|North Ring]], VI
+> **Orbital position** · [[Lore/Xana System/index#The North Ring|North Ring]], V
 >
 > **Climate** · [[World Classification#Brumic|Brumic]] - Glacial fjords, volcanic mountains, temperate forests and storm-lashed seas
 >

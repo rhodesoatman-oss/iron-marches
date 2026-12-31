@@ -86,7 +86,7 @@ Amongst the lesser bodies of the Axial Ring are the Quarreling Brothers, a pair 
 - [[Blackwater]]
 - [[Sarsota]] (mobile mining platform)
 
-The freight of the North Ring passes through Blackwater and Ursh on its way to the Axial Ring. Ships approaching from Ibadi or Maada must brave Shatterpoint to reach Tsa North Stop above Tsagualsa before continuing to Tetehuekan.
+The freight of the North Ring passes through Blackwater and Xiakusa on its way to the Axial Ring. Ships approaching from Ibadi or Maada must brave Shatterpoint to reach Tsa North Stop above Tsagualsa before continuing to Tetehuekan.
 
 Amongst the moons of the North Ring is Old One-Eye, so named by the Tetehueki for the enormous crater upon its surface.
 
@@ -96,7 +96,7 @@ Asteroids and the wreckage of ancient Templar works lie scattered along the appr
 
 The corsairs of Sarsota conceal their vessels amongst the asteroids, silently detaching themselves from the rocks as merchant ships pass nearby. The Armada has struggled to pursue the corsair fleets into Shatterpoint, where their pilots know passages inaccessible to larger warships.
 
-The Shatterfield Scramble offers a shortcut between Duvall and Blackwater. Merchant captains prefer the longer voyage through Ursh, leaving the Scramble to corsairs and Ratcatchers.
+The Shatterfield Scramble offers a shortcut between Duvall and Blackwater. Merchant captains prefer the longer voyage through Xiakusa, leaving the Scramble to corsairs and Ratcatchers.
 
 | Passage | Name | Time |
 | --- | --- | --- |
@@ -106,27 +106,27 @@ The Shatterfield Scramble offers a shortcut between Duvall and Blackwater. Merch
 | [[Tsagualsa]] - [[Blackwater]] | Gull's Reach | 12-16 h |
 | [[Tetehuekan]] - [[Blackwater]] | Sarsota Run | 6-8 h |
 | [[Duvall]] - [[Blackwater]] | Shatterfield Scramble | 16-24 h |
-| [[Blackwater]] - [[Ursh]] | Backwater Road | 18-24 h |
+| [[Blackwater]] - [[Xiakusa]] | Backwater Road | 18-24 h |
 
 ## The Orientus Ring
 
-- [[Ursh]]
+- [[Xiakusa]]
 - [[Konstantin]]
 - [[Zageshe]]
 - [[Wyldwood]]
 
 The merchant fleets of Trebizond maintain the principal commercial passages into the Orientus Ring. Cargoes from its four moons are traded in the ports of Trebizond before being carried onward to Phall and the other moons of Xana.
 
-Ursh receives freight from the North Ring and is the last moon with established voidports on the voyage to the Far Ring.
+Xiakusa receives freight from the North Ring and is the last moon with established voidports on the voyage to the Far Ring.
 
 | Passage | Name | Time |
 | --- | --- | --- |
-| [[Duvall]] - [[Ursh]] | Hammer Run | 12-18 h |
-| [[Trebizond]] - [[Ursh]] | Tribute Road | 8-12 h |
+| [[Duvall]] - [[Xiakusa]] | Hammer Run | 12-18 h |
+| [[Trebizond]] - [[Xiakusa]] | Tribute Road | 8-12 h |
 | [[Trebizond]] - [[Konstantin]] | Rust Road | 10-14 h |
 | [[Trebizond]] - [[Zageshe]] | Perfumer's Road | 10-14 h |
 | [[Trebizond]] - [[Wyldwood]] | Tallow Road | 14-18 h |
-| [[Ursh]] - [[Zageshe]] | Stillstream Run | 6-8 h |
+| [[Xiakusa]] - [[Zageshe]] | Stillstream Run | 6-8 h |
 | [[Zageshe]] - [[Wyldwood]] | Reedtrail | 6-10 h |
 | [[Wyldwood]] - [[Konstantin]] | Lamplighter's Road | 8-12 h |
 
@@ -141,7 +141,7 @@ Neither Brimstone nor Antioch possesses established voidports. There is little t
 
 Between the Orientus and Far Rings lies a field of black asteroids and abrasive mineral dust. The rocks reflect so little light that even immense bodies can escape the notice of a pilot, while the dust scours the hulls and observation lenses of passing vessels.
 
-The origin of the Black Ash Belt is unknown. Ratcatchers bound for Brimstone make their crossing from Ursh along the Black Ash Scramble.
+The origin of the Black Ash Belt is unknown. Ratcatchers bound for Brimstone make their crossing from Xiakusa along the Black Ash Scramble.
 
 ### The Watchstones
 
@@ -157,7 +157,7 @@ During severe Weirdtides, the machinery and hulls of ships passing through the N
 
 | Passage | Name | Time |
 | --- | --- | --- |
-| [[Ursh]] - [[Brimstone]] | Black Ash Scramble | 36-48 h |
+| [[Xiakusa]] - [[Brimstone]] | Black Ash Scramble | 36-48 h |
 | [[Brimstone]] - [[Antioch]] | Witch's Reach | 36-60 h |
 
 ## Beyond Xana

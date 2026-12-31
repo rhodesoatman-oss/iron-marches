@@ -37,7 +37,7 @@ title: Trebizond
 >
 > **Designations** · -
 >
-> **Orbital position** · [[Lore/Xana System/index#The Axial Ring|Axial Ring]], IV
+> **Orbital position** · [[Lore/Xana System/index#The Axial Ring|Axial Ring]], VIII
 >
 > **Climate** · [[World Classification#Cholaric|Cholaric]] - Temperate seas, warm coastlines and alpine highlands
 >

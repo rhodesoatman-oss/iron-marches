@@ -88,7 +88,7 @@ The Templars seeded the moons of Xana with human populations and cultivated dist
 - **[[Lore/Xana System/index#The Inner Ring|Inner Ring]]** · [[Ibadi]], [[Gheistos]], [[Maada]]
 - **[[Lore/Xana System/index#The Axial Ring|Axial Ring]]** · [[Phall]], [[Duvall]], [[Trebizond]]
 - **[[Lore/Xana System/index#The North Ring|North Ring]]** · [[Tsagualsa]], [[Tetehuekan]], [[Sarsota]], [[Blackwater]]
-- **[[Lore/Xana System/index#The Orientus Ring|Orientus Ring]]** · [[Ursh]], [[Konstantin]], [[Zageshe]], [[Wyldwood]]
+- **[[Lore/Xana System/index#The Orientus Ring|Orientus Ring]]** · [[Xiakusa]], [[Konstantin]], [[Zageshe]], [[Wyldwood]]
 - **[[Lore/Xana System/index#The Far Ring|Far Ring]]** · [[Brimstone]], [[Antioch]]
 
 Beyond Xana lies Utumno, the Purple Watcher, the last known planet before the Deep Void.

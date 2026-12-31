@@ -38,7 +38,7 @@ The Marches' [[Royal Synod]] sits at [[Phall]] and appoints the Czars who govern
 - **[[Lore/Xana System/index#The Inner Ring|Inner Ring]]** · [[Lore/Xana System/Ibadi|Ibadi]] · [[Lore/Xana System/Gheistos|Gheistos]] · [[Lore/Xana System/Maada|Maada]]
 - **[[Lore/Xana System/index#The Axial Ring|Axial Ring]]** · [[Lore/Xana System/Phall|Phall]] · [[Lore/Xana System/Duvall|Duvall]] · [[Lore/Xana System/Trebizond|Trebizond]]
 - **[[Lore/Xana System/index#The North Ring|North Ring]]** · [[Lore/Xana System/Tsagualsa|Tsagualsa]] · [[Lore/Xana System/Tetehuekan|Tetehuekan]] · [[Lore/Xana System/Sarsota|Sarsota]] · [[Lore/Xana System/Blackwater|Blackwater]]
-- **[[Lore/Xana System/index#The Orientus Ring|Orientus Ring]]** · [[Lore/Xana System/Ursh|Ursh]] · [[Lore/Xana System/Konstantin|Konstantin]] · [[Lore/Xana System/Zageshe|Zageshe]] · [[Lore/Xana System/Wyldwood|Wyldwood]]
+- **[[Lore/Xana System/index#The Orientus Ring|Orientus Ring]]** · [[Lore/Xana System/Xiakusa|Xiakusa]] · [[Lore/Xana System/Konstantin|Konstantin]] · [[Lore/Xana System/Zageshe|Zageshe]] · [[Lore/Xana System/Wyldwood|Wyldwood]]
 - **[[Lore/Xana System/index#The Far Ring|Far Ring]]** · [[Lore/Xana System/Brimstone|Brimstone]] · [[Lore/Xana System/Antioch|Antioch]]
 
 ##### -- The Templar fiefs --

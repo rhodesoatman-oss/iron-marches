@@ -37,7 +37,7 @@ title: Tsagualsa
 > 
 > **Designations** · [[World Classification#Eden World|Eden World]]
 > 
-> **Orbital position** · [[Lore/Xana System/index#The North Ring|North Ring]], V
+> **Orbital position** · [[Lore/Xana System/index#The North Ring|North Ring]], IV
 > 
 > **Orbital installations** · Tsa North Stop
 > 
