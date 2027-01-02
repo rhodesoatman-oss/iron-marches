@@ -10,11 +10,11 @@ The tithe is still due.
 
 **Location** - [[Duvall]]
 
-| Patron                                                           | 0 Fame                            | 3 Fame                                               |
-| ---------------------------------------------------------------- | --------------------------------- | ---------------------------------------------------- |
-| Tithe Office                                                     | [[02. Warband#^dragoon\|Dragoon]] | [[Patrons/Inquisitor of the Marches#Gaoler\|Gaoler]] |
-| Czar Thuratar Mudd                                               | [[#^house-guard\|House Guard]]    | [[02. Warband#^abhuman-labourer\|Abhuman Labourer]]  |
-| [[Patrons/Archbishop of the Marches\|Archbishop of the Marches]] | [[02. Warband#^tender\|Tender]]   | [[02. Warband#^flagellant\|Flagellant]]              |
+| Patron | 0 Fame | 3 Fame |
+| --- | --- | --- |
+| Provost Harl Vetch | [[02. Warband#^dragoon\|Dragoon]] | [[Patrons/Inquisitor of the Marches#Gaoler\|Gaoler]] |
+| Czar Thuratar Mudd | [[#^house-guard\|House Guard]] | [[02. Warband#^abhuman-labourer\|Abhuman Labourer]] |
+| [[Patrons/Archbishop of the Marches\|Archbishop of the Marches]] | [[02. Warband#^tender\|Tender]] | [[02. Warband#^flagellant\|Flagellant]] |
 
 After winning a Climax, hand in all recovered Oni for 3 Fortune each.
 
@@ -43,18 +43,22 @@ After winning a Climax, hand in all recovered Oni for 3 Fortune each.
 
 **Duvallian Oni** - Great Club (Simple Weapon), [[Keywords#^strong|STRONG]], [[Keywords#^bash|BASH (2)]].
 
+### Local Terrain
+
+**Dire Brambles** - Difficult Terrain. Feral Hogs and Boars treat them as Open Terrain. ^dire-brambles
+
 ## `// Jobs`
 
 Use the [[Expedition Campaign]] rules.
 
-| Job                                                     | Unlock                                  | Objective                                          |
-| ------------------------------------------------------- | --------------------------------------- | -------------------------------------------------- |
-| [[#^wreck\|The Wreck]]                                  | Opening job                             | Search the wreckage and recover the baby Oni.      |
-| [[#^stolen-stock\|Stolen Stock]]                        | Play The Wreck.                         | Rescue Oni from the hog pens.                      |
-| [[#^toll-keep\|The Toll Keep]]                          | Play Stolen Stock.                      | Recover Oni and seize the tollkeeper's records.    |
-| [[#^cutting-a-deal\|Cutting a Deal]]                    | An enemy escapes with an Oni.           | Intercept the smugglers' wagon.                    |
-| [[#^strays\|Strays]]                                    | Play The Wreck.                         | Recover infants from the Dire Brambles.            |
-| [[#^briar-hunt\|The Briar Hunt]] (Climax)               | Recover 2 Oni in Strays.                | Kill the Briar Beast.                              |
+| Job | Unlock | Objective |
+| --- | --- | --- |
+| [[#^wreck\|The Wreck]] | Opening job | Search the wreckage and recover the Oni. |
+| [[#^stolen-stock\|Stolen Stock]] | Play The Wreck. | Rescue Oni from the hog pens. |
+| [[#^toll-keep\|The Toll Keep]] | Play Stolen Stock or Cutting a Deal. | Recover Oni and seize the tollkeeper's records. |
+| [[#^cutting-a-deal\|Cutting a Deal]] | An enemy escapes with an Oni. | Intercept the smugglers' wagon. |
+| [[#^strays\|Strays]] | Play The Wreck. | Recover infants from the Dire Brambles. |
+| [[#^briar-hunt\|The Briar Hunt]] (Climax) | Recover 2 Oni in Strays. | Kill the Briar Beast. |
 | [[#^crag-king-castle\|The Crag King's Castle]] (Climax) | Recover the records from The Toll Keep. | Seize three castle objectives and recover the Oni. |
 
 Spend 4 Info to unlock either Climax.
@@ -103,6 +107,12 @@ Remove the marker after searching. There are 2 infants. If the number of unsearc
 
 Carry the infants off either edge touching your deployment zone. The battle ends when both have left the battlefield or the expedition breaks or withdraws.
 
+### Spoils
+
+**Loot Dice** - 1D6.
+
+**Table** - [[Expedition Campaign#Safe|Safe]] or [[Expedition Campaign#The Dire Wilds|The Dire Wilds]].
+
 
 
 
@@ -125,6 +135,12 @@ Set up a farmstead with two enclosed pens. Place an infant Oni in each. The expe
 ### Victory
 
 The expedition carries Oni off its starting edge. The opposition carries them off the opposite edge. The battle ends when both leave or the expedition breaks or withdraws.
+
+### Spoils
+
+**Loot Dice** - 2D6.
+
+**Table** - [[Expedition Campaign#The Fiefs|The Fiefs]].
 
 ### Twists (1D6 or choose)
 
@@ -169,6 +185,10 @@ Carry the Oni off the expedition's starting edge. The battle ends when both are 
 
 ### Spoils
 
+**Loot Dice** - 2D6.
+
+**Table** - [[Expedition Campaign#The Fiefs|The Fiefs]] or [[Expedition Campaign#Dangerous|Dangerous]].
+
 A fighter inside the tollhouse can spend an Action to take its records if no standing enemy is within 3″.
 
 Taking the records grants 2 Info and reveals [[#^crag-king-castle|The Crag King's Castle]].
@@ -211,6 +231,10 @@ The battle ends when both infants leave the battlefield or the expedition breaks
 
 ### Spoils
 
+**Loot Dice** - 2D6.
+
+**Table** - [[Expedition Campaign#Dangerous|Dangerous]] or [[Expedition Campaign#The Fiefs|The Fiefs]]. If no Oni are recovered, use [[Expedition Campaign#Misfortune|Misfortune]] instead.
+
 Gain 2 Info if the Smuggler Captain went Out of Action.
 
 
@@ -244,15 +268,17 @@ The expedition chooses an edge and deploys within 6″ of it. The opposition dep
 | ---: | ---: | ---: | ---: | ---: |
 | 7″ | - | +1 | 1 | 8 |
 
-[[Keywords#^beast|BEAST]], [[Keywords#^impact|IMPACT]].
-
-**Dire Brambles** - Difficult Terrain. Feral Hogs and Boars treat them as Open Terrain.
+[[Keywords#^beast|BEAST]], [[Keywords#^impact|IMPACT]]. ^feral-boar
 
 ### Victory
 
 Carry both Oni off the expedition's starting edge to win. The battle ends if the expedition breaks or withdraws.
 
 ### Spoils
+
+**Loot Dice** - 3D6.
+
+**Table** - [[Expedition Campaign#The Dire Wilds|The Dire Wilds]] or [[Expedition Campaign#Dangerous|Dangerous]].
 
 Recover both infants to reveal [[#^briar-hunt|The Briar Hunt]].
 
@@ -288,6 +314,10 @@ Treat Dire Brambles as Open Terrain.
 Kill the Briar Beast. Surviving Hogs scatter. The expedition loses if it breaks or withdraws.
 
 ### Spoils
+
+**Loot Dice** - 3D6.
+
+**Table** - If you killed the Beast, choose [[Expedition Campaign#The Dire Wilds|The Dire Wilds]] or [[Expedition Campaign#Dangerous|Dangerous]]. Otherwise use [[Expedition Campaign#Misfortune|Misfortune]].
 
 Gain 6 Fortune for killing the Beast.
 
@@ -329,5 +359,9 @@ A standing expedition fighter in base contact with an Objective can spend an Act
 The expedition wins when all 3 Objectives are marked. Recover 3 Oni. The opposition wins if the expedition breaks or withdraws.
 
 ### Spoils
+
+**Loot Dice** - 3D6.
+
+**Table** - If you won, choose [[Expedition Campaign#The Fiefs|The Fiefs]] or [[Expedition Campaign#Dangerous|Dangerous]]. Otherwise use [[Expedition Campaign#Misfortune|Misfortune]].
 
 Gain 5 Fortune if the Crag King went Out of Action.

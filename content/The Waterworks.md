@@ -8,11 +8,11 @@ Rival salvage crews have occupied the entrance to a buried Templar waterworks on
 
 **Location** - [[Ibadi]]
 
-| Patron | 0 Fame | 3 Fame |
-| --- | --- | --- |
-| [[Magos of Illumination\|Archmagos Anaximander]] | [[02. Warband#^manutech\|Manutech]] | [[Patrons/Magos of Illumination#Gun Servitor\|Gun Servitor]] |
-| Czar Mezzit Atah III | [[02. Warband#^ganger\|Ganger]] | [[02. Warband#^abhuman-labourer\|Abhuman Labourer]] |
-| Waterworks authority | [[02. Warband#^trapper\|Culvert Guide (Trapper)]] | [[#^dredger\|Dredger]] (10 Fortune) |
+| Patron                                           | 0 Fame                                            | 3 Fame                                                       |
+| ------------------------------------------------ | ------------------------------------------------- | ------------------------------------------------------------ |
+| [[Magos of Illumination\|Archmagos Anaximander]] | [[02. Warband#^manutech\|Manutech]]               | [[Patrons/Magos of Illumination#Gun Servitor\|Gun Servitor]] |
+| Czar Mezzit Atah III                             | [[02. Warband#^ganger\|Ganger]]                   | [[02. Warband#^abhuman-labourer\|Abhuman Labourer]]          |
+| Nahir Jassam (Salvage Merchant)                             | [[02. Warband#^trapper\|Culvert Guide (Trapper)]] | [[#^dredger\|Dredger]] (10 Fortune)                          |
 
 Restore the waterworks to gain 10 Fortune and roll once on the [[Archeotech]] table.
 
@@ -84,6 +84,12 @@ Once both controls are on, an expedition fighter in base contact with the lift c
 
 Lower the lift to win. The expedition loses if it breaks or withdraws.
 
+### Spoils
+
+**Loot Dice** - 2D6.
+
+**Table** - [[Expedition Campaign#The Sun|The Sun]] or [[Expedition Campaign#The Shade|The Shade]].
+
 
 
 
@@ -104,6 +110,12 @@ Place a sealed grate at the far end of a dry channel, with maintenance platforms
 An expedition fighter in base contact with the grate can spend an Action and pass a Risky Roll to open it if no standing enemy is within 3″. [[Keywords#^strong|STRONG]] grants 1 Boon.
 
 Open the grate to win. The expedition loses if it breaks or withdraws.
+
+### Spoils
+
+**Loot Dice** - 2D6.
+
+**Table** - [[Expedition Campaign#The Sun|The Sun]] or [[Expedition Campaign#Dangerous|Dangerous]].
 
 
 
@@ -143,6 +155,10 @@ Complete three purges to win. The expedition loses if it breaks or withdraws.
 
 ### Spoils
 
+**Loot Dice** - 2D6.
+
+**Table** - [[Expedition Campaign#The Shade|The Shade]] or [[Expedition Campaign#Dangerous|Dangerous]].
+
 Winning this job unlocks the Main Cistern. Reduce the Amalgamation to BOSS (2) in the Climax.
 
 
@@ -165,6 +181,10 @@ Build a battlefield with elevated platforms and connecting walkways. The expedit
 Get two expedition fighters off the opposite edge. The expedition loses if it breaks or withdraws.
 
 ### Spoils
+
+**Loot Dice** - 3D6.
+
+**Table** - If you won, choose [[Expedition Campaign#The Shade|The Shade]] or [[Expedition Campaign#Dangerous|Dangerous]]. Otherwise use [[Expedition Campaign#Misfortune|Misfortune]].
 
 Winning this job unlocks the Main Cistern. The expedition chooses its deployment edge in the Climax.
 
@@ -208,5 +228,9 @@ If the Amalgamation goes Out of Action, the waterworks begins to collapse. The e
 The battle ends when the waterworks collapses or no expedition fighters remain on the battlefield. Win if at least one expedition fighter escapes. The expedition loses if it breaks before the collapse.
 
 ### Spoils
+
+**Loot Dice** - 3D6.
+
+**Table** - [[Expedition Campaign#The Shade|The Shade]] if restored, [[Expedition Campaign#Dangerous|Dangerous]] if destroyed and you won, or [[Expedition Campaign#Misfortune|Misfortune]] if defeated.
 
 Both victories grant normal Climax rewards. Collect the contract payment if the waterworks was restored.

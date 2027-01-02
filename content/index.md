@@ -11,7 +11,7 @@ The **[[Lore/Lore Index|Lore Index]]** should work like a wiki and be categorize
 ## Wargame
 
 - **Play** · [[01. Battle Rules|Battle Rules]] · [[02. Warband|Warbands & Patrons]] · [[03. Scenarios|Scenarios]] · [[04. Campaign|Campaign]] · [[05. Battlefield Setup|Battlefield Setup]]
-- **Co-op** · [[Expedition Campaign]] · [[The Missing Tithe]]
+- **Co-op** · [[Expedition Campaign]] · [[The Missing Tithe]] · [[The Waterworks]]
 - **Reference** · [[Keywords|Keywords]] · [[Basic Shop|Basic Shop]] · [[Smuggler's Shop|Smuggler's Shop]] · [[Archeotech]]
 
 ### Patrons

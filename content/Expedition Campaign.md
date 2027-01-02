@@ -283,58 +283,147 @@ This tree is for [[Keywords#^beast|Beasts]].
 
 ### Exploration
 
-If you lost or gained a partial success, use Safe. If you won, pick Safe or Dangerous.
+Each job lists its Loot Dice and available Spoils tables. Choose one of those tables before rolling.
 
-Roll 3D6 Loot Dice, plus 1D6 for each Info spent. Add 2 Loot Dice if you won a Climax. Take the total in Fortune and read the result on your table.
+Roll the listed Loot Dice, plus 1D6 for each Info spent and 2D6 if you won a Climax. Take the total in Fortune and resolve the result on your chosen table.
 
-#### Safe Table
+[[#Safe]] · [[#Dangerous]] · [[#Misfortune]] · [[#The Fiefs]] · [[#The Dire Wilds]] · [[#The Sun]] · [[#The Shade]]
 
-| Roll | Result |
-| :---: | --- |
-| **3** | You recover the station’s seal. Gain 3 Info. Once, you can use the seal to take a 12 instead of rolling for Recruitment or Quartermaster Purchases. |
-| **4-5** | Take 1 extra Fortune. |
-| **6-8** | You recover the watch bill for the position. Gain 1 Info. |
-| **9** | Subtract 1 from enemy Reinforcement Rolls in the next job, to a minimum of 0. |
-| **10** | You restock from the site’s emergency supplies. Take a simple consumable of your choice. |
-| **11** | A dead drop has your warband’s name on it. Take 2 Info now, or leave a reply and gain 3 Info after your next battle. |
-| **12** | This Reinforce, you may reroll either your Quartermaster roll or your Recruitment Roll. Keep either result. |
-| **13** | You get the wounded back to shelter. One fighter misses one fewer battle. |
-| **14** | You get a favour from someone who knows the ground. Give 1 fighter [[Keywords#^pathfinder\|PATHFINDER (6)]] and another [[Keywords#^pathfinder\|PATHFINDER (10)]] for the next battle. |
-| **15** | A fence gives you shop credit for what you haul out. Get 6 Fortune in credit at the Smuggler’s Shop this Reinforce. You have access for this visit. Roll for stock as usual. Any unspent credit expires after Reinforce. |
-| **16** | The opposition chooses one ordinary starting enemy to leave out of the next job. |
-| **17** | You find the shift boss’s pay packets. Keep 5 extra Fortune, or deliver the wages and add 1 Loot Die to your next Exploration roll. |
-| **18** | You get one of your wounded to a proper surgery. Choose one fighter. Remove one injury and one Death Marker from them, if they have them. |
-| **19** | A field surgeon owes you a favor. Once, when you roll Dead in Aftermath, you can reroll it. Use the new result. |
-| **20** | One of the crews still on site is breaking up. One of their fighters is looking for new work. You may hire one Henchman from your expedition or Patron at normal cost without a Recruitment Roll. You can still make your usual Recruitment Roll. |
-| **21** | Give 2 XP to one fighter who can gain XP. They can spend it now. Gain 2 Info. |
-| **22** | You find a compartment missing from the plans. Gain 3 Info, or roll once on the [[Archeotech]] table. |
-| **23+** | You secure the main stores. Gain 4 Info and skip upkeep for the whole warband this Reinforce. You may make a second Recruitment Roll and hire one recruit for each successful roll. |
-
-#### Dangerous Table
+#### Safe
 
 | Roll | Result |
-| :---: | --- |
-| **3** | The floor gives way into a buried vault. Roll twice on the [[Archeotech]] table and keep one find. |
-| **4** | The haul goes under. Keep only 2 Fortune from this roll. |
+| ---: | --- |
+| **1-2** | Nothing extra. |
+| **3-4** | Search the dead. Gain 1 extra Fortune. |
+| **5-6** | A local tells you what they have seen. Gain 1 Info. |
+| **7-8** | Pay comes in supplies. Take a consumable from the [[Basic Shop]]. |
+| **9-10** | A household offers you lodging or coin. One fighter misses one fewer battle, or gain 2 extra Fortune. |
+| **11-12** | Someone puts in a word for you. Reroll either your Recruitment or Quartermaster Roll this Reinforce. Keep either result. |
+| **13-14** | You learn where a Rival can be found. Gain 4 extra Fortune or 2 Info, or choose an available Rival to appear in your next job without rolling. |
+| **15-16** | A local wants a share of the next haul. Hire one available Henchman at normal cost without a Recruitment Roll. You can still make your usual Recruitment Roll. |
+| **17-18** | A surgeon treats one of your wounded. Remove one injury and one Death Marker from one fighter. |
+| **19-20** | A fighter owes you their life. Hire one available Henchman for free. |
+| **21-22** | A veteran teaches you a few tricks. Split 4 XP among your fighters. They can spend it immediately. |
+| **23+** | Your Patron covers your expenses and sends word of fresh recruits. Gain 4 Info, skip upkeep and make a second Recruitment Roll this Reinforce. |
+
+#### Dangerous
+
+| Roll | Result |
+| ---: | --- |
+| **1-2** | You abandon the haul. Gain no Fortune from this roll. |
+| **3-4** | The haul goes under. Keep only 2 Fortune from this roll. |
 | **5** | Leave the haul and lose all Fortune from this roll, or keep it and leave one fighter who took part to guard it. They miss two extra battles. |
-| **6** | One of yours is cut off when you pull out. Choose one fighter who took part in the battle. They miss one extra battle. |
-| **7** | The gantry gives. One of yours is hanging on with one hand. Lose an equipped weapon worth at least 3 Fortune, or choose a fighter who took part to start their next battle with 3 Exposure. |
-| **8** | The locker’s welded shut. Leave it and gain 1 Info, or choose a fighter to cut it open and roll 1D6. On 1 they miss two extra battles. On 2-3 they miss one extra battle. On 4-6 take a Rivet Vest. |
-| **9** | You can hire a Henchman outside your expedition and Patron. Skip the Recruitment Roll and pay 1 extra Fortune. They arrive after the next battle. |
-| **10** | Someone else holds your way out and takes a cut of the haul. Lose 4 Fortune from this roll. |
-| **11** | Take the last Smoke Pot in the box, or give one fighter 1 XP for figuring out why the first one went off. |
+| **6** | One of yours is cut off when you pull out. Choose a participating fighter who would otherwise be available next battle. They miss that battle, or deploy them Down with 2 Exposure as close to its centre as possible instead of deploying them normally. |
+| **7** | Lose an equipped weapon worth at least 3 Fortune, or choose a fighter who took part to start their next battle with 3 Exposure. |
+| **8** | A trapped cache. Leave it and gain 1 Info, or choose a fighter and roll 1D6. On 1-2, roll on the Injury Table for that fighter. On 3-6, take a weapon worth up to 6 Fortune from the [[Smuggler's Shop]]. |
+| **9** | Hire a Henchman outside your available recruitment pools without a Recruitment Roll. Pay 1 extra Fortune. |
+| **10** | Someone else lays claim to your haul. Lose 4 Fortune from this roll, or keep it and add a surviving ordinary enemy from the last job or a local Henchman to your Rivals. |
+| **11** | A merchant offers gear on credit. Take an item worth up to 6 Fortune from the [[Smuggler's Shop]] or local stock. After the next battle, pay 3 Fortune or add a local Henchman to your Rivals. |
 | **12** | A salvage crew will cut you in if you leave a fighter to help clear the site. Pay 4 Fortune for a Crusade-Pattern Sub-Assault Rifle, or roll once on the [[Archeotech]] table. If you take either offer, choose one fighter to miss the next battle. |
 | **13** | You find a cache manifest. Take a Bolt-rifle now, or place a cache at the centre of the next battlefield. Either side can pick it up with an Action in base contact. Drop it if the carrier goes Out of Action. Carry it off an edge touching your deployment zone, or any edge if your zone touches none, to take a Breach Rifle and roll once on the [[Archeotech]] table. |
 | **14** | One of the crews clearing the site offers to lend you a gun for the next job. Take one Henchman from any Recruitment Pool for the next battle for free. Follow your roster limits. If they survive, you may pay their normal hire cost to keep them. |
-| **15** | The Gheistos Flamethrower is still warm. Take a Grenade, or take the weapon and choose a fighter to test it. Roll 1D3. They miss no battles on a 1, the next battle on a 2, or the next two battles on a 3. |
-| **16** | Three knocks under the floor. Gain 2 Info and leave, or pay 3 Fortune to dig and roll 1D6. On 1-2, roll once on the [[Archeotech]] table. On 3-4, roll twice. On 5-6, roll three times. Keep one find of your choice. |
-| **17** | Take an Arbitor Shotgun and two Grenades from the arms locker. You can send one fighter back for the pay safe. Roll 1D6. On 1-3, they miss two extra battles or roll on the Injury Table. You choose. On 4-6, take 8 extra Fortune. |
-| **18** | A defender is trapped in the armoury. Let them go for a Tower Shield and 2 Info, or hire them as a free Henchman from your expedition or Patron and take their Bolt-rifle. Follow your roster limits. |
+| **15** | Take a Grenade, or attempt to get a damaged Gheistos Flamethrower working. Choose a fighter and roll 1D6. On 1-2, lose the Flamethrower and roll on the Injury Table for that fighter. On 3-6, take the Flamethrower. |
+| **16** | Three knocks under the floor. Gain 2 Info and leave, or pay 3 Fortune to dig and roll 1D6. On 1-2, you unearth something hostile: the opposition player chooses a non-BOSS Beast or MACHINE from the expedition, or an ordinary enemy if neither is available. It arrives as extra opposition at the centre of the next battlefield at the start of Turn 2. On 3-4, roll twice on the [[Archeotech]] table. On 5-6, roll three times. Keep one find of your choice. |
+| **17** | Take an Arbitor Shotgun and two Grenades. You may also take a locked pay chest into the next battle. Choose a fighter to carry it; they cannot Dash. Drop it if they go Out of Action. Either side can recover it with an Action in base contact. If your crew still possesses it when the battle ends or carries it off the battlefield, gain 8 extra Fortune. |
+| **18** | You find someone trapped beneath the debris. Free them in exchange for a Tower Shield and 2 Info, or hire them as a free Henchman from your expedition or Patron and take their Bolt-rifle. |
 | **19** | You reach the supply cache before the retreating crew can empty it. Take Ceramic Fuseplate and 4 extra Fortune, or take 8 extra Fortune and skip upkeep for the whole warband this Reinforce. |
 | **20** | The salvage crew gives you first pick, or they’ll pay you to leave the find intact. Take a Breach Rifle and a Rivet Vest, take 12 extra Fortune, or roll twice on the [[Archeotech]] table and keep one result. |
-| **21** | Split 5 XP among fighters who can gain XP. They can spend it now. |
-| **22** | The aid post is still stocked. Remove one Death Marker from each of up to two fighters and take the guard’s Arbitor Shotgun. |
-| **23+** | You reach the main stores before the site comes down. Strip them for 24 extra Fortune, or cut the trapped crew out first and come away with 12 extra Fortune, 2 Info, and one free recruit from your expedition or Patron if you have room. You can instead haul out the sealed cargo and take 10 extra Fortune plus two rolls on the [[Archeotech]] table. Keep both finds. |
+| **21** | Split 5 XP among fighters who can gain XP. They can spend it immediately. Or give one of those fighters [[Keywords#^medic\|MEDIC]], [[Keywords#^pathfinder\|PATHFINDER (6)]] or [[Keywords#^bash\|BASH (2)]] permanently. |
+| **22** | You find a surgeon willing to operate. Remove one Death Marker from each of up to two fighters. |
+| **23+** | Choose one: take 24 extra Fortune; rescue a prisoner and gain a free recruit from your expedition or Patron, 12 extra Fortune and 2 Info; recover sealed cargo worth 10 extra Fortune and two rolls on the [[Archeotech]] table (keep both finds); or hire one of your Rivals for free, retaining their equipment and advances, and gain 12 extra Fortune. Usual recruitment limits apply. |
+
+#### Misfortune
+
+| Roll | Result |
+| ---: | --- |
+| **1-2** | Lose all Fortune from this roll. Roll on the Injury Table for one fighter. |
+| **3-4** | Robbed on the road. Lose half your Fortune, rounding down. Add a local Henchman to your Rivals. The first time you take this Rival Out of Action in a later battle, gain 2D6 extra Fortune. |
+| **5-6** | Lose two pieces of equipment or pay 4 Fortune. |
+| **7-8** | One fighter falls ill. They miss the next two battles, or pay 3 Fortune for treatment. |
+| **9-10** | Your informant sells you out. Spend 2 Info or the opposition receives one extra ordinary reinforcement on Turn 2 of your next job. Deploy it using that job’s reinforcement rules, or from the opposition’s starting edge if none are listed. |
+| **11-12** | Recruits refuse to accompany you. Skip your Recruitment Roll or pay 2 extra Fortune to hire a recruit. |
+| **13-14** | A merchant offers to buy your equipment. Sell up to three items for half their listed value, rounding up. |
+| **15-16** | One fighter narrowly escapes death. Roll on the Injury Table for them and give them 1 Luck. |
+| **17-18** | A former enemy seeks refuge with you. Hire one available Henchman for free. |
+| **19-20** | Your losses draw sympathy. Skip upkeep this Reinforce. |
+| **21-22** | Word of your ordeal spreads. Gain 2 Fame. |
+| **23+** | Against all odds. Give each Character 1 Luck. |
+
+### Duvall Spoils
+
+[[Duvall]]
+
+#### The Fiefs
+
+| Roll | Result |
+| ---: | --- |
+| **1-2** | The tollkeeper takes 2 Fortune. |
+| **3-4** | Take two Simple Weapons or a Briar Bill from a peasant militia's stores. |
+| **5-6** | A farmer offers a pig in payment. Hire a Tame Hog for 2 Fortune. |
+| **7-8** | A steward sells you his master's correspondence. Gain 2 Info. |
+| **9-10** | A household shelters your wounded. Two fighters miss one fewer battle each. |
+| **11-12** | Take a Duvall Gate Shield. |
+| **13-14** | A peasant buys their freedom with your help. Hire a Farmhand for free and gain 2 Info. |
+| **15-16** | The household armourer outfits one of your fighters. Take Simple Armour and a Heavy Weapon, or a Duvall Gate Shield and a Crag Hammer. |
+| **17-18** | A Crag King settles a debt in coin or flesh. Take 10 extra Fortune or hire a Duvallian Oni for half price. |
+| **19-20** | A Crag King offers your crew a place in his wrestling pit. Take 12 extra Fortune and 2 Info, or enter one fighter and roll 2D6 + Melee. STRONG grants 1 Boon. On 7+, gain 20 extra Fortune and give that fighter 2 XP. Otherwise roll on the Injury Table for them. |
+| **21-22** | Take a Tower Shield and Composite Armour from a castle armoury. |
+| **23+** | You loot a Crag King's treasury. Gain 20 extra Fortune and hire one local recruit for free. Add a [[The Missing Tithe#^duvallian-oni\|Duvallian Oni]] to your Rivals. |
+
+#### The Dire Wilds
+
+| Roll | Result |
+| ---: | --- |
+| **1-2** | Lost in the brambles. One fighter misses the next battle. |
+| **3-4** | Find the remains of a hunting party. Take a Simple Weapon and a Bolt-rifle. |
+| **5-6** | Sell a pair of boar tusks for 3 extra Fortune, or take Hog Bait. Consumable: Spend an Action to throw the bait to a point within 8″. Choose a visible enemy [[Keywords#^beast\|BEAST]] within 8″ of the bait. Move it up to its full Movement toward the bait. If it reaches the bait, it loses its next Action. |
+| **7-8** | Find an abandoned litter. Hire a Tame Hog for free. |
+| **9-10** | An old trapper shows you the paths between the thorns. Gain 2 Info. |
+| **11-12** | Give two fighters PATHFINDER (6) for the next battle. |
+| **13-14** | A trapper joins your expedition for free, or guides you through the wilds next job. If you use The Dire Wilds afterward, roll one extra Loot Die. |
+| **15-16** | A hunt yields enough meat to skip upkeep this Reinforce. Gain 4 extra Fortune from the hides. |
+| **17-18** | One fighter gains 2 XP and permanently gains [[Keywords#^pathfinder\|PATHFINDER (6)]]. |
+| **19-20** | Capture an enormous boar. Recruit a Feral Boar for free, using its [[The Missing Tithe#^feral-boar\|existing profile]], or sell it for 8 extra Fortune. |
+| **21-22** | Split 4 XP among your fighters and give one of them 1 Luck. |
+| **23+** | Uncover a buried stronghold. Gain 3 Info and roll twice on the [[Archeotech]] table. Keep both finds. |
+
+### Ibadi Spoils
+
+[[Ibadi]]
+
+#### The Sun
+
+| Roll | Result |
+| ---: | --- |
+| **1-2** | The next well is dry. Spend 2 Fortune on water. |
+| **3-4** | Take shelter in a caravanserai. One fighter misses one fewer battle. |
+| **5-6** | Gather spices following the Mother Rain. Gain 3 extra Fortune. |
+| **7-8** | A desert train carries you free of charge. Skip upkeep for two fighters this Reinforce. |
+| **9-10** | Wager up to 4 Fortune on the salt-flat races. Roll 1D6. On 1-3, lose it. On 4-6, double it. |
+| **11-12** | Hire a Trapper for free. |
+| **13-14** | A caravan guide shows you the old roads. Give two fighters PATHFINDER (6) for the next battle. |
+| **15-16** | A travelling merchant buys your findings. Gain 8 extra Fortune, 4 Info, or take a Portable Winch and Tool Roll. |
+| **17-18** | Recover cargo from a wagon swallowed by the sands. Take an Ibadi Rivet Gun and 4 extra Fortune, or a Portable Winch and 8 extra Fortune. |
+| **19-20** | A stranded caravaner offers payment for safe passage. Split 4 XP among eligible fighters, or take the caravaner into the next battle (Movement 6″, Armour 0, Grit 4, unarmed). Deploy and activate them with your crew; they cannot attack and do not count toward roster limits, opposition strength or Morale. If they leave by an edge opposite your starting zone, gain 12 extra Fortune and 2 Info. |
+| **21-22** | A merchant repays a debt of hospitality. Gain 10 extra Fortune and hire one local recruit for free. |
+| **23+** | Find a stranded spice convoy. Gain 16 extra Fortune for returning its cargo, or take 24 extra Fortune and add a [[02. Warband#^ganger\|Ganger]] to your Rivals. |
+
+#### The Shade
+
+| Roll | Result |
+| ---: | --- |
+| **1-2** | Lose 2 Fortune in a gambling house. |
+| **3-4** | Take two Spare Springs or a Tool Roll from a parts dealer. |
+| **5-6** | A workshop trades supplies for your scrap. Take a Mining Grav Gun. |
+| **7-8** | Wager up to 6 Fortune. Choose your odds before rolling 1D6: lose on 1-3 and double your stake on 4-6, or lose on 1-5 and win five times your stake on 6. |
+| **9-10** | Buy a Survey Automaton for 3 Fortune. |
+| **11-12** | An engineer offers to train you or modify your equipment. Give one fighter who can gain XP 2 XP, or permanently give one ranged weapon that does not already have it [[Keywords#^braced\|BRACED]]. |
+| **13-14** | Hire a Manutech for free. |
+| **15-16** | Someone sells you their competitor's secrets. Gain 4 Info. |
+| **17-18** | A machine specialist removes up to two Death Markers from a MACHINE fighter, or sells you an Ibadi Rivet Gun for 4 Fortune. |
+| **19-20** | Win a considerable purse at the gambling tables. Gain 12 extra Fortune, or recruit a modified Survey Automaton for free with [[Keywords#^wrench\|WRENCH (4)]] and 2 Armour Dice instead of its normal values. Usual roster limits apply. |
+| **21-22** | A shipwright pays for your salvage in equipment. Take Composite Armour and a Breach Rifle. |
+| **23+** | A bankrupt workshop is being sold off. Recruit a Salvage Automaton for free and roll twice on the [[Archeotech]] table. Keep both finds. |
 
 ## `// VII. Reinforce`
 
@@ -360,6 +449,31 @@ Roll 2D6 to see what’s for sale. You can spend Info to add 1D6.
 | **9+** | [[Smuggler's Shop]] |
 
 Sell two items for 1 Fortune.
+
+### Local Equipment
+
+While on a location, you can buy its local stock during Reinforce regardless of your Quartermaster Roll.
+
+#### Duvall
+
+| Item | Range | Rule | Hands | Fortune |
+| --- | --- | --- | --- | ---: |
+| Duvall Gate Shield | - | +1 Armour Die, [[Keywords#^stand\|STAND (1)]]. | One | 5 |
+| Heavy Weapon | Melee | [[Keywords#^heavy\|HEAVY]], [[Keywords#^brutal\|BRUTAL]]. | Two | 4 |
+| Tower Shield | - | +2 Armour Dice, [[Keywords#^heavy\|HEAVY]]. | One | 7 |
+| Briar Bill | Melee | Treat Dire Brambles as Open Terrain while equipped. | One | 2 |
+| Crag Hammer | Melee | [[Keywords#^heavy\|HEAVY]], [[Keywords#^bash\|BASH (3)]]. | Two | 4 |
+
+#### Ibadi
+
+| Item | Range | Rule | Hands | Fortune |
+| --- | --- | --- | --- | ---: |
+| Ibadi Rivet Gun | 12″ | [[Keywords#^penetrating\|PENETRATING]], [[Keywords#^ignores-armor\|IGNORES ARMOR]]. | Two | 9 |
+| Mining Grav Gun | 6″ | On a hit, move the target up to 2″ in any direction. | Two | 3 |
+| Rivet Vest | - | +1 Grit, +2 Armour Dice. | - | 10 |
+| Spare Spring | - | Consumable. When your gun jams or Breaks, spend this to keep it working. | - | 1 |
+| Tool Roll | - | Consumable. Spend an Action to clear 2 Exposure from an adjacent [[Keywords#^machine\|MACHINE]] fighter. | - | 2 |
+| Portable Winch | - | Cannot equip a suit of armour. When you hit an enemy, move them up to 2″ in any direction. If you already have [[Keywords#^wrench\|WRENCH]], increase its value by 2. | - | 5 |
 
 ### Upkeep
 
