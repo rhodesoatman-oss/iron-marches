@@ -1,4 +1,6 @@
-Archeotech
+---
+title: Archeotech
+---
 
 Roll one D6 for tens and one D6 for ones. Blank results are a table call.
 

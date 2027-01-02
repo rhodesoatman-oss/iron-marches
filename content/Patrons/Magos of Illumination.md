@@ -19,7 +19,7 @@ Obsessed with the acquisition and study of Archeotech, Anaximander sponsors warb
 
 **Excavation Rights** - Roll one extra Loot Die during [[04. Campaign#Exploration|Exploration]]. Subtract 3 from the total when collecting Fortune and consulting the Exploration table.
 
-**Salvage Rights** - After Exploration, check your Loot Dice for matches. On a pair, you may spend 2 Fortune from the haul to roll once on [[04. Campaign#Archeotech|Archeotech]]. On three or more of a kind, roll twice for free and keep one find. Use only your best match.
+**Salvage Rights** - After Exploration, check your Loot Dice for matches. On a pair, you may spend 2 Fortune from the haul to roll once on [[Archeotech]]. On three or more of a kind, roll twice for free and keep one find. Use only your best match.
 
 ### `// Rank I Recruitment`
 

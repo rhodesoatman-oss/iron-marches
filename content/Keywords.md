@@ -20,6 +20,8 @@ title: "Keywords"
 
 **BODYGUARD** - Once per Turn, when a Melee or Ranged Attack hits an adjacent ally, this fighter may take the hit instead. Resolve Exposure, Down and any Injury Roll against this fighter. ^bodyguard
 
+**BOSS (X)** - This fighter may Activate X times per Turn. ^boss
+
 **BRACED** - Gain 1 Boon on a Ranged Attack if this fighter hasn’t moved this Activation. ^braced
 
 **BRUTAL** - When you hit with this weapon, give the target 1 extra Exposure. ^brutal

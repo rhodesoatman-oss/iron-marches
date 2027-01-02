@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "index.md",
+                "file": "Lore/Iron Marches.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "Iron Marches"
             }
           }
         ]
@@ -191,10 +191,13 @@
   },
   "active": "5673202f6523399a",
   "lastOpenFiles": [
+    "The Missing Tithe.md",
+    "Expedition Campaign.md",
+    "Lore/Introduction to the Setting.md",
+    "index.md",
     "Lore/Sanguine Legions.md",
     "Lore/Nocturnus Sector.md",
     "Lore/Recitants.md",
-    "Lore/Introduction to the Setting.md",
     "Lore/Xana System/Xiakusa.md",
     "Lore/Xana System/index.md",
     "Lore/Xana System/Duvall.md",
@@ -214,9 +217,6 @@
     "Lore/Bastion Army.md",
     "Lore/Bastion.md",
     "Lore/HIVE.md",
-    "Lore/Currency & Chits.md",
-    "Lore/Church of Holy Flesh.md",
-    "Lore/Lore Index.md",
     "z_assets/sanguine-legions.png",
     "z_assets/Zageshe Surface.jpg",
     "z_assets/Zageshe Orbital.jpg",
