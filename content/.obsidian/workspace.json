@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore/Iron Marches.md",
+                "file": "The Missing Tithe.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Iron Marches"
+              "title": "The Missing Tithe"
             }
           }
         ]
@@ -191,8 +191,10 @@
   },
   "active": "5673202f6523399a",
   "lastOpenFiles": [
+    "The Waterworks.md",
     "The Missing Tithe.md",
     "Expedition Campaign.md",
+    "Lore/Iron Marches.md",
     "Lore/Introduction to the Setting.md",
     "index.md",
     "Lore/Sanguine Legions.md",
@@ -215,8 +217,6 @@
     "Lore/Daemons.md",
     "Lore/Choleria.md",
     "Lore/Bastion Army.md",
-    "Lore/Bastion.md",
-    "Lore/HIVE.md",
     "z_assets/sanguine-legions.png",
     "z_assets/Zageshe Surface.jpg",
     "z_assets/Zageshe Orbital.jpg",

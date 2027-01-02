@@ -4,13 +4,13 @@ title: Expedition Campaign
 
 ## `// Expeditions`
 
-**[[The Missing Tithe]]** - [[Duvall]]
+**[[Duvall]]** · [[The Missing Tithe]]
 
-[[The Missing Tithe#^wreck|The Wreck]] · [[The Missing Tithe#^stolen-stock|Stolen Stock]] · [[The Missing Tithe#^strays|Strays]] · [[The Missing Tithe#^toll-keep|The Toll Keep]] · [[The Missing Tithe#^cutting-a-deal|Cutting a Deal]] · [[The Missing Tithe#^briar-hunt|The Briar Hunt]] · [[The Missing Tithe#^crag-king-castle|The Crag King's Castle]]
+**[[Ibadi]]** · [[The Waterworks]]
 
 ## `// I. Beginning an Expedition`
 
-Choose an expedition and a Patron.
+Choose an expedition and one of its listed Patrons.
 
 ### Characters
 
@@ -35,7 +35,7 @@ Each Character starts with 0 XP and 1 Luck.
 
 Use [[01. Battle Rules]]. One player or GM controls the opposition.
 
-Keep one shared roster, equipment pool, Fortune and Info. Assign fighters to the players before each battle. Characters whose players control the opposition are assigned to the expedition players.
+Keep one shared roster, equipment pool, Fortune, Info and Fame. A new roster starts with 0 Fame. Assign fighters to the players before each battle. Characters whose players control the opposition are assigned to the expedition players.
 
 | Recruit type | Limit |
 | --- | ---: |
@@ -51,13 +51,33 @@ Characters do not count toward these limits.
 
 Spend 4 Fortune per starting Character at the [[Basic Shop]]. Pool this allowance and discard any unspent Fortune.
 
+### Record Your Roster
+
+**For each fighter**
+
+- Name and type (Character, Henchman, Brute, etc.)
+- Movement, Ranged, Melee, Armour and Grit
+- Equipment, keywords and abilities
+- Unspent XP and bought advances
+- Luck, Death Markers, injuries and battles to miss
+
+**For the expedition**
+
+- Expedition and Patron
+- Fortune, Info, Fame and spare equipment
+- Available and completed jobs
+- Contract objectives recovered and unclaimed rewards
+- Outstanding Spoils benefits
+
+Keep a separate list of Rivals with their fighter details.
+
 ### Jobs
 
 Play the opening job listed in the expedition.
 
 After each battle, choose your next job from those available in the expedition.
 
-The expedition may conclude between jobs. Collect its contract payment. Keep your roster, equipment, Fortune and Info for the next expedition. Record surviving Rivals from each expedition.
+The expedition may conclude between jobs. Keep your roster, equipment, Fortune, Info and Fame for the next expedition. Record surviving Rivals from each expedition.
 
 ## `// II. Rivals`
 
@@ -82,6 +102,10 @@ After each battle:
 3. Spoils
 4. Reinforce
 5. Job Selection
+
+### Fame
+
+Gain 1 Fame for each battle you fight, plus 1 if you win a Climax.
 
 ## `// IV. Aftermath`
 
@@ -129,7 +153,7 @@ If your Character misses a battle, control other expedition fighters.
 
 ## `// V. Advancement`
 
-Gain 1 XP for each battle you take part in, even if you go Out of Action. [[Keywords#^monster|Monsters]] get none.
+Gain 1 XP for each battle you take part in, even if you go Out of Action. [[Keywords#^monster|Monsters]] get none. Each participating Character gains 2 extra XP if you won a Climax.
 
 Each Character may buy one advance per campaign turn. Up to two other expedition fighters may buy one advance each. Unspent XP carries over. Advances bought immediately through Spoils are exempt.
 
@@ -261,7 +285,7 @@ This tree is for [[Keywords#^beast|Beasts]].
 
 If you lost or gained a partial success, use Safe. If you won, pick Safe or Dangerous.
 
-Roll 3D6 Loot Dice, plus 1D6 for each Info spent. Add 1 Loot Die if you won a Climax. Take the total in Fortune and read the result on your table.
+Roll 3D6 Loot Dice, plus 1D6 for each Info spent. Add 2 Loot Dice if you won a Climax. Take the total in Fortune and read the result on your table.
 
 #### Safe Table
 
@@ -316,7 +340,14 @@ Roll 3D6 Loot Dice, plus 1D6 for each Info spent. Add 1 Loot Die if you won a Cl
 
 ### Recruitment
 
-Roll 2D6 once per Reinforce. Add 3 if the last job was a defeat. On a `7+`, you can hire one recruit from the expedition's recruitment list or Patron. Pay their listed cost and follow the roster limits above.
+| Fame | Recruits unlocked |
+| ---: | --- |
+| 0 | Henchmen, Beasts |
+| 3 | Brutes |
+| 6 | Champions |
+| 10 | Monsters |
+
+Roll 2D6 once per Reinforce. Add 3 if the last job was a defeat. On a `7+`, you can hire one recruit from the expedition's recruitment list or Patron. Pay their listed cost. All hires follow the Fame and roster limits.
 
 ### Quartermaster Purchases
 

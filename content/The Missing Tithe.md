@@ -10,13 +10,21 @@ The tithe is still due.
 
 **Location** - [[Duvall]]
 
-| Patron | Additional recruit |
-| --- | --- |
-| Tithe Office | [[02. Warband#^dragoon\|Dragoon]] |
-| Czar Thuratar Mudd | [[02. Warband#^abhuman-labourer\|Abhuman Labourer]] |
-| Bishop of Holy Flesh | [[02. Warband#^tender\|Tender]] |
+| Patron                                                           | 0 Fame                            | 3 Fame                                               |
+| ---------------------------------------------------------------- | --------------------------------- | ---------------------------------------------------- |
+| Tithe Office                                                     | [[02. Warband#^dragoon\|Dragoon]] | [[Patrons/Inquisitor of the Marches#Gaoler\|Gaoler]] |
+| Czar Thuratar Mudd                                               | [[#^house-guard\|House Guard]]    | [[02. Warband#^abhuman-labourer\|Abhuman Labourer]]  |
+| [[Patrons/Archbishop of the Marches\|Archbishop of the Marches]] | [[02. Warband#^tender\|Tender]]   | [[02. Warband#^flagellant\|Flagellant]]              |
 
-Gain 3 Fortune per Oni recovered at the end of the expedition.
+After winning a Climax, hand in all recovered Oni for 3 Fortune each.
+
+**House Guard** · Henchman · 7 Fortune ^house-guard
+
+| Movement | Ranged | Melee | Armour | Grit |
+| --- | --- | --- | --- | --- |
+| 6″ | +0 | +0 | 1 | 5 |
+
+**Equipment** - Bolt-rifle and Simple Weapon.
 
 ### Local Recruits
 
@@ -24,31 +32,34 @@ Gain 3 Fortune per Oni recovered at the end of the expedition.
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Farmhand | Henchman | 3 | 6″ | −1 | +0 | 0 | 4 |
 | [[02. Warband#^trapper\|Trapper]] | Henchman | 3 | 6″ | +0 | +0 | 0 | 4 |
-| House Guard | Henchman | 7 | 6″ | +0 | +0 | 1 | 5 |
+| Tame Hog | Beast | 5 | 7″ | - | +0 | 0 | 6 |
+| [[#^duvallian-oni\|Duvallian Oni]] | Brute | 10 | 5″ | −1 | +1 | 1 | 10 |
 
 **Farmhand** - Simple Weapon.
 
 **Trapper** - [[Keywords#^pathfinder|PATHFINDER (3)]].
 
-**House Guard** - Bolt-rifle and Simple Weapon.
+**Tame Hog** - [[Keywords#^beast|BEAST]], [[Keywords#^impact|IMPACT]].
+
+**Duvallian Oni** - Great Club (Simple Weapon), [[Keywords#^strong|STRONG]], [[Keywords#^bash|BASH (2)]].
 
 ## `// Jobs`
 
-Use the [[Expedition Campaign]] rules. Open with [[#^wreck|The Wreck]].
+Use the [[Expedition Campaign]] rules.
 
-After The Wreck, the following jobs are available:
+| Job                                                     | Unlock                                  | Objective                                          |
+| ------------------------------------------------------- | --------------------------------------- | -------------------------------------------------- |
+| [[#^wreck\|The Wreck]]                                  | Opening job                             | Search the wreckage and recover the baby Oni.      |
+| [[#^stolen-stock\|Stolen Stock]]                        | Play The Wreck.                         | Rescue Oni from the hog pens.                      |
+| [[#^toll-keep\|The Toll Keep]]                          | Play Stolen Stock.                      | Recover Oni and seize the tollkeeper's records.    |
+| [[#^cutting-a-deal\|Cutting a Deal]]                    | An enemy escapes with an Oni.           | Intercept the smugglers' wagon.                    |
+| [[#^strays\|Strays]]                                    | Play The Wreck.                         | Recover infants from the Dire Brambles.            |
+| [[#^briar-hunt\|The Briar Hunt]] (Climax)               | Recover 2 Oni in Strays.                | Kill the Briar Beast.                              |
+| [[#^crag-king-castle\|The Crag King's Castle]] (Climax) | Recover the records from The Toll Keep. | Seize three castle objectives and recover the Oni. |
 
-- [[#^stolen-stock|Stolen Stock]]
-- [[#^strays|Strays]]
-- [[#^toll-keep|The Toll Keep]]
+Spend 4 Info to unlock either Climax.
 
-| Job | Unlock |
-| --- | --- |
-| [[#^cutting-a-deal\|Cutting a Deal]] | An enemy escapes with an Oni. |
-| [[#^briar-hunt\|The Briar Hunt]] | Recover 2 Oni in Strays. |
-| [[#^crag-king-castle\|The Crag King's Castle]] | Recover the records from The Toll Keep. |
-
-Spend 2 Info to unlock either Climax. Each job can be attempted once.
+After each job, choose another available job or conclude the expedition. Each job can be attempted once.
 
 **Carry an Oni** - Spend an Action in base contact with an infant Oni to pick them up. A fighter can carry 1 Oni and cannot Dash unless they have [[Keywords#^strong|STRONG]]. Drop them if the carrier goes Out of Action.
 
@@ -90,7 +101,7 @@ Remove the marker after searching. There are 2 infants. If the number of unsearc
 
 ### Victory
 
-Carry the infants off your own starting edge. The battle ends when both have left the battlefield or the expedition breaks or withdraws.
+Carry the infants off either edge touching your deployment zone. The battle ends when both have left the battlefield or the expedition breaks or withdraws.
 
 
 
@@ -211,11 +222,11 @@ Gain 2 Info if the Smuggler Captain went Out of Action.
 
 ### Setup
 
-Set up a muddy hillside with patches of Dire Brambles. Place 2 infant Oni within 6″ of the centre, at least 6″ apart. ^strays
+Set up a muddy hillside with patches of Dire Brambles. Place 2 infant Oni within 9″ of the centre, at least 12″ apart. ^strays
 
 The expedition chooses an edge and deploys within 6″ of it. The opposition deploys within 6″ of the other three edges.
 
-**Opposition** - 2 Feral Hogs plus 1 per expedition fighter.
+**Opposition** - 1 Feral Boar, 2 Feral Hogs plus 1 Feral Hog per expedition fighter.
 
 **Reinforcements 4+** - From Turn 2, unlimited Feral Hogs. Deploy them at any edge except the expedition's starting edge.
 
@@ -227,7 +238,15 @@ The expedition chooses an edge and deploys within 6″ of it. The opposition dep
 
 [[Keywords#^beast|BEAST]], [[Keywords#^impact|IMPACT]]. ^feral-hog
 
-**Dire Brambles** - Difficult Terrain. Feral Hogs treat them as Open Terrain.
+**Feral Boar**
+
+| Movement | Ranged | Melee | Armour | Grit |
+| ---: | ---: | ---: | ---: | ---: |
+| 7″ | - | +1 | 1 | 8 |
+
+[[Keywords#^beast|BEAST]], [[Keywords#^impact|IMPACT]].
+
+**Dire Brambles** - Difficult Terrain. Feral Hogs and Boars treat them as Open Terrain.
 
 ### Victory
 
